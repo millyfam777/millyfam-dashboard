@@ -2,8 +2,8 @@
   "symbol": "BRNX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-02T12:02:25.775473",
-  "bar_count": 286,
+  "generated_at": "2026-12-02T12:17:31.906471",
+  "bar_count": 289,
   "candles": [
     {
       "time": "2026-12-01T04:15:00",
@@ -2288,10 +2288,34 @@
     {
       "time": "2026-12-02T12:00:00",
       "open": 1.03,
-      "high": 1.03,
+      "high": 1.05,
+      "low": 1.03,
+      "close": 1.04,
+      "volume": 31
+    },
+    {
+      "time": "2026-12-02T12:05:00",
+      "open": 1.04,
+      "high": 1.06,
+      "low": 1.03,
+      "close": 1.05,
+      "volume": 94
+    },
+    {
+      "time": "2026-12-02T12:10:00",
+      "open": 1.05,
+      "high": 1.05,
       "low": 1.03,
       "close": 1.03,
-      "volume": 2
+      "volume": 10
+    },
+    {
+      "time": "2026-12-02T12:15:00",
+      "open": 1.03,
+      "high": 1.03,
+      "low": 1.02,
+      "close": 1.02,
+      "volume": 11
     }
   ]
 }
