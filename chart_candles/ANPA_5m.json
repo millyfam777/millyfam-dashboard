@@ -2,8 +2,8 @@
   "symbol": "ANPA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-02T15:03:08.393280",
-  "bar_count": 283,
+  "generated_at": "2026-12-02T15:18:01.386366",
+  "bar_count": 286,
   "candles": [
     {
       "time": "2026-12-01T04:00:00",
@@ -2264,10 +2264,34 @@
     {
       "time": "2026-12-02T15:00:00",
       "open": 1.42,
-      "high": 1.43,
+      "high": 1.49,
       "low": 1.4,
-      "close": 1.4023,
-      "volume": 39
+      "close": 1.49,
+      "volume": 84
+    },
+    {
+      "time": "2026-12-02T15:05:00",
+      "open": 1.49,
+      "high": 1.49,
+      "low": 1.4247,
+      "close": 1.48,
+      "volume": 150
+    },
+    {
+      "time": "2026-12-02T15:10:00",
+      "open": 1.49,
+      "high": 1.49,
+      "low": 1.43,
+      "close": 1.44,
+      "volume": 94
+    },
+    {
+      "time": "2026-12-02T15:15:00",
+      "open": 1.47,
+      "high": 1.48,
+      "low": 1.44,
+      "close": 1.44,
+      "volume": 20
     }
   ]
 }
