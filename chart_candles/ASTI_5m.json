@@ -2,8 +2,8 @@
   "symbol": "ASTI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-02T04:32:41.912149",
-  "bar_count": 199,
+  "generated_at": "2026-12-02T04:37:10.404374",
+  "bar_count": 200,
   "candles": [
     {
       "time": "2026-12-01T04:00:00",
@@ -1592,10 +1592,18 @@
     {
       "time": "2026-12-02T04:30:00",
       "open": 0.98,
-      "high": 1.03,
+      "high": 1.04,
       "low": 0.965,
-      "close": 1.03,
-      "volume": 62
+      "close": 1.04,
+      "volume": 78
+    },
+    {
+      "time": "2026-12-02T04:35:00",
+      "open": 1.04,
+      "high": 1.04,
+      "low": 0.98,
+      "close": 1.0,
+      "volume": 15
     }
   ]
 }
