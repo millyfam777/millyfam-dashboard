@@ -2,8 +2,8 @@
   "symbol": "DKI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-02T07:57:36.127516",
-  "bar_count": 240,
+  "generated_at": "2026-12-02T08:12:15.611792",
+  "bar_count": 243,
   "candles": [
     {
       "time": "2026-12-01T04:00:00",
@@ -1920,10 +1920,34 @@
     {
       "time": "2026-12-02T07:55:00",
       "open": 1.15,
-      "high": 1.15,
+      "high": 1.17,
       "low": 1.15,
-      "close": 1.15,
-      "volume": 6
+      "close": 1.17,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-02T08:00:00",
+      "open": 1.2,
+      "high": 1.23,
+      "low": 1.18,
+      "close": 1.23,
+      "volume": 47
+    },
+    {
+      "time": "2026-12-02T08:05:00",
+      "open": 1.21,
+      "high": 1.21,
+      "low": 1.18,
+      "close": 1.1801,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-02T08:10:00",
+      "open": 1.17,
+      "high": 1.18,
+      "low": 1.14,
+      "close": 1.14,
+      "volume": 107
     }
   ]
 }
