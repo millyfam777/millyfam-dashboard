@@ -2,8 +2,8 @@
   "symbol": "GIXI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-03T08:17:59.491795",
-  "bar_count": 173,
+  "generated_at": "2026-12-03T08:33:14.610207",
+  "bar_count": 176,
   "candles": [
     {
       "time": "2026-12-02T06:40:00",
@@ -1384,10 +1384,34 @@
     {
       "time": "2026-12-03T08:15:00",
       "open": 3.67,
-      "high": 3.67,
+      "high": 3.99,
+      "low": 3.61,
+      "close": 3.99,
+      "volume": 80
+    },
+    {
+      "time": "2026-12-03T08:20:00",
+      "open": 3.97,
+      "high": 4.14,
       "low": 3.62,
-      "close": 3.65,
-      "volume": 33
+      "close": 3.8,
+      "volume": 659
+    },
+    {
+      "time": "2026-12-03T08:25:00",
+      "open": 3.69,
+      "high": 4.25,
+      "low": 3.62,
+      "close": 4.1,
+      "volume": 627
+    },
+    {
+      "time": "2026-12-03T08:30:00",
+      "open": 4.11,
+      "high": 4.25,
+      "low": 3.42,
+      "close": 3.76,
+      "volume": 753
     }
   ]
 }
