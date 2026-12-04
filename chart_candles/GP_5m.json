@@ -2,8 +2,8 @@
   "symbol": "GP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-03T19:47:55.869904",
-  "bar_count": 382,
+  "generated_at": "2026-12-03T20:02:55.220742",
+  "bar_count": 384,
   "candles": [
     {
       "time": "2026-12-02T04:00:00",
@@ -3057,9 +3057,25 @@
       "time": "2026-12-03T19:45:00",
       "open": 1.76,
       "high": 1.76,
+      "low": 1.75,
+      "close": 1.75,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-03T19:50:00",
+      "open": 1.77,
+      "high": 1.77,
+      "low": 1.77,
+      "close": 1.77,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-03T19:55:00",
+      "open": 1.76,
+      "high": 1.79,
       "low": 1.76,
-      "close": 1.76,
-      "volume": 0
+      "close": 1.79,
+      "volume": 3
     }
   ]
 }
