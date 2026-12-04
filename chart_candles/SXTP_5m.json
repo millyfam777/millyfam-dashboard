@@ -2,8 +2,8 @@
   "symbol": "SXTP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-04T06:47:29.266426",
-  "bar_count": 226,
+  "generated_at": "2026-12-04T07:02:39.515635",
+  "bar_count": 229,
   "candles": [
     {
       "time": "2026-12-03T04:00:00",
@@ -1808,10 +1808,34 @@
     {
       "time": "2026-12-04T06:45:00",
       "open": 4.2,
-      "high": 4.2,
+      "high": 4.21,
       "low": 4.2,
+      "close": 4.21,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-04T06:50:00",
+      "open": 4.21,
+      "high": 4.21,
+      "low": 4.12,
       "close": 4.2,
-      "volume": 0
+      "volume": 9
+    },
+    {
+      "time": "2026-12-04T06:55:00",
+      "open": 4.12,
+      "high": 4.22,
+      "low": 4.12,
+      "close": 4.22,
+      "volume": 15
+    },
+    {
+      "time": "2026-12-04T07:00:00",
+      "open": 4.24,
+      "high": 4.41,
+      "low": 4.24,
+      "close": 4.41,
+      "volume": 5
     }
   ]
 }
