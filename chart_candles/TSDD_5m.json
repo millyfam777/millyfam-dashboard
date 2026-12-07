@@ -2,8 +2,8 @@
   "symbol": "TSDD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-07T08:03:20.261287",
-  "bar_count": 325,
+  "generated_at": "2026-12-07T08:18:16.011385",
+  "bar_count": 328,
   "candles": [
     {
       "time": "2026-12-04T04:00:00",
@@ -2601,9 +2601,33 @@
       "time": "2026-12-07T08:00:00",
       "open": 6.02,
       "high": 6.03,
+      "low": 5.97,
+      "close": 5.97,
+      "volume": 693
+    },
+    {
+      "time": "2026-12-07T08:05:00",
+      "open": 5.99,
+      "high": 6.0,
       "low": 5.99,
+      "close": 6.0,
+      "volume": 76
+    },
+    {
+      "time": "2026-12-07T08:10:00",
+      "open": 6.0,
+      "high": 6.02,
+      "low": 5.96,
       "close": 5.99,
-      "volume": 671
+      "volume": 598
+    },
+    {
+      "time": "2026-12-07T08:15:00",
+      "open": 6.0,
+      "high": 6.01,
+      "low": 6.0,
+      "close": 6.01,
+      "volume": 634
     }
   ]
 }
