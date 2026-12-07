@@ -2,8 +2,8 @@
   "symbol": "LABT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-07T12:17:58.594200",
-  "bar_count": 49,
+  "generated_at": "2026-12-07T12:33:08.630619",
+  "bar_count": 52,
   "candles": [
     {
       "time": "2026-12-07T08:15:00",
@@ -391,11 +391,35 @@
     },
     {
       "time": "2026-12-07T12:15:00",
+      "open": 3.44,
+      "high": 3.44,
+      "low": 3.42,
+      "close": 3.42,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-07T12:20:00",
       "open": 3.49,
-      "high": 3.49,
+      "high": 3.53,
       "low": 3.49,
-      "close": 3.49,
-      "volume": 0
+      "close": 3.53,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-07T12:25:00",
+      "open": 3.44,
+      "high": 3.54,
+      "low": 3.44,
+      "close": 3.45,
+      "volume": 45
+    },
+    {
+      "time": "2026-12-07T12:30:00",
+      "open": 3.53,
+      "high": 3.54,
+      "low": 3.53,
+      "close": 3.53,
+      "volume": 14
     }
   ]
 }
