@@ -2,8 +2,8 @@
   "symbol": "TSLZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-07T08:33:53.923393",
-  "bar_count": 331,
+  "generated_at": "2026-12-07T08:48:29.983252",
+  "bar_count": 334,
   "candles": [
     {
       "time": "2026-12-04T04:00:00",
@@ -2648,10 +2648,34 @@
     {
       "time": "2026-12-07T08:30:00",
       "open": 9.0,
-      "high": 9.0,
+      "high": 9.01,
       "low": 8.98,
+      "close": 9.01,
+      "volume": 24
+    },
+    {
+      "time": "2026-12-07T08:35:00",
+      "open": 9.01,
+      "high": 9.02,
+      "low": 9.0,
       "close": 9.0,
-      "volume": 19
+      "volume": 9
+    },
+    {
+      "time": "2026-12-07T08:40:00",
+      "open": 8.99,
+      "high": 9.03,
+      "low": 8.94,
+      "close": 9.02,
+      "volume": 131
+    },
+    {
+      "time": "2026-12-07T08:45:00",
+      "open": 9.06,
+      "high": 9.11,
+      "low": 9.04,
+      "close": 9.1,
+      "volume": 310
     }
   ]
 }
