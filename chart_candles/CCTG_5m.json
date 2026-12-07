@@ -2,8 +2,8 @@
   "symbol": "CCTG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-07T14:47:31.138311",
-  "bar_count": 403,
+  "generated_at": "2026-12-07T15:02:35.801561",
+  "bar_count": 406,
   "candles": [
     {
       "time": "2026-12-04T04:00:00",
@@ -3225,9 +3225,33 @@
       "time": "2026-12-07T14:45:00",
       "open": 15.0,
       "high": 15.06,
+      "low": 14.95,
+      "close": 14.96,
+      "volume": 13
+    },
+    {
+      "time": "2026-12-07T14:50:00",
+      "open": 14.9,
+      "high": 14.9,
+      "low": 14.9,
+      "close": 14.9,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-07T14:55:00",
+      "open": 15.0,
+      "high": 15.04,
       "low": 15.0,
-      "close": 15.06,
-      "volume": 2
+      "close": 15.04,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-07T15:00:00",
+      "open": 15.05,
+      "high": 15.09,
+      "low": 15.04,
+      "close": 15.04,
+      "volume": 3
     }
   ]
 }
