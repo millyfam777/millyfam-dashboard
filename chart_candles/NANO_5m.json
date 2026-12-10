@@ -2,8 +2,8 @@
   "symbol": "NANO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-10T14:33:06.506872",
-  "bar_count": 216,
+  "generated_at": "2026-12-10T14:48:05.031273",
+  "bar_count": 219,
   "candles": [
     {
       "time": "2026-12-09T07:05:00",
@@ -1728,10 +1728,34 @@
     {
       "time": "2026-12-10T14:30:00",
       "open": 4.04,
+      "high": 4.09,
+      "low": 4.04,
+      "close": 4.09,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-10T14:35:00",
+      "open": 4.09,
+      "high": 4.1,
+      "low": 4.06,
+      "close": 4.06,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-10T14:40:00",
+      "open": 4.07,
       "high": 4.08,
       "low": 4.04,
-      "close": 4.08,
-      "volume": 4
+      "close": 4.04,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-10T14:45:00",
+      "open": 4.1,
+      "high": 4.11,
+      "low": 4.05,
+      "close": 4.05,
+      "volume": 35
     }
   ]
 }
