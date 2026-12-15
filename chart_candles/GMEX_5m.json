@@ -2,8 +2,8 @@
   "symbol": "GMEX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-15T05:03:26.644427",
-  "bar_count": 330,
+  "generated_at": "2026-12-15T05:08:26.290252",
+  "bar_count": 331,
   "candles": [
     {
       "time": "2026-12-14T00:35:00",
@@ -2640,10 +2640,18 @@
     {
       "time": "2026-12-15T05:00:00",
       "open": 1.2196,
-      "high": 1.23,
+      "high": 1.26,
       "low": 1.2,
-      "close": 1.2002,
-      "volume": 292
+      "close": 1.24,
+      "volume": 997
+    },
+    {
+      "time": "2026-12-15T05:05:00",
+      "open": 1.24,
+      "high": 1.29,
+      "low": 1.23,
+      "close": 1.26,
+      "volume": 829
     }
   ]
 }
