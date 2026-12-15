@@ -2,8 +2,8 @@
   "symbol": "SMHI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-15T11:02:14.872590",
-  "bar_count": 295,
+  "generated_at": "2026-12-15T11:07:07.033076",
+  "bar_count": 296,
   "candles": [
     {
       "time": "2026-12-14T09:30:00",
@@ -2360,10 +2360,18 @@
     {
       "time": "2026-12-15T11:00:00",
       "open": 9.28,
-      "high": 9.28,
+      "high": 9.285,
       "low": 9.27,
-      "close": 9.27,
-      "volume": 6
+      "close": 9.275,
+      "volume": 27
+    },
+    {
+      "time": "2026-12-15T11:05:00",
+      "open": 9.275,
+      "high": 9.275,
+      "low": 9.27,
+      "close": 9.275,
+      "volume": 30
     }
   ]
 }
