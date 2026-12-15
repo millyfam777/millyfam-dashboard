@@ -2,8 +2,8 @@
   "symbol": "QPUX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-15T11:22:05.894250",
-  "bar_count": 449,
+  "generated_at": "2026-12-15T11:37:13.310057",
+  "bar_count": 452,
   "candles": [
     {
       "time": "2026-12-13T21:00:00",
@@ -3592,10 +3592,34 @@
     {
       "time": "2026-12-15T11:20:00",
       "open": 5.71,
-      "high": 5.72,
-      "low": 5.71,
+      "high": 5.73,
+      "low": 5.68,
+      "close": 5.73,
+      "volume": 77
+    },
+    {
+      "time": "2026-12-15T11:25:00",
+      "open": 5.73,
+      "high": 5.73,
+      "low": 5.72,
       "close": 5.72,
-      "volume": 3
+      "volume": 50
+    },
+    {
+      "time": "2026-12-15T11:30:00",
+      "open": 5.75,
+      "high": 5.75,
+      "low": 5.69,
+      "close": 5.69,
+      "volume": 75
+    },
+    {
+      "time": "2026-12-15T11:35:00",
+      "open": 5.69,
+      "high": 5.7,
+      "low": 5.69,
+      "close": 5.69,
+      "volume": 40
     }
   ]
 }
