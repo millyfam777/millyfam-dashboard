@@ -2,8 +2,8 @@
   "symbol": "ALKS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-16T08:32:51.342194",
-  "bar_count": 145,
+  "generated_at": "2026-12-16T08:47:49.915712",
+  "bar_count": 148,
   "candles": [
     {
       "time": "2026-12-15T09:30:00",
@@ -1160,10 +1160,34 @@
     {
       "time": "2026-12-16T08:30:00",
       "open": 60.5,
+      "high": 60.75,
+      "low": 60.5,
+      "close": 60.75,
+      "volume": 521
+    },
+    {
+      "time": "2026-12-16T08:35:00",
+      "open": 60.5,
       "high": 60.5,
       "low": 60.5,
       "close": 60.5,
-      "volume": 1
+      "volume": 3
+    },
+    {
+      "time": "2026-12-16T08:40:00",
+      "open": 60.6,
+      "high": 61.0,
+      "low": 60.6,
+      "close": 60.99,
+      "volume": 49
+    },
+    {
+      "time": "2026-12-16T08:45:00",
+      "open": 61.2,
+      "high": 61.3,
+      "low": 61.01,
+      "close": 61.01,
+      "volume": 7
     }
   ]
 }
