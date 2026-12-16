@@ -2,8 +2,8 @@
   "symbol": "ARMG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-16T10:47:06.478298",
-  "bar_count": 442,
+  "generated_at": "2026-12-16T11:02:28.872962",
+  "bar_count": 445,
   "candles": [
     {
       "time": "2026-12-14T21:00:00",
@@ -3536,10 +3536,34 @@
     {
       "time": "2026-12-16T10:45:00",
       "open": 5.51,
-      "high": 5.53,
+      "high": 5.55,
+      "low": 5.5,
+      "close": 5.5,
+      "volume": 26
+    },
+    {
+      "time": "2026-12-16T10:50:00",
+      "open": 5.52,
+      "high": 5.74,
       "low": 5.51,
-      "close": 5.53,
-      "volume": 10
+      "close": 5.62,
+      "volume": 927
+    },
+    {
+      "time": "2026-12-16T10:55:00",
+      "open": 5.61,
+      "high": 5.67,
+      "low": 5.53,
+      "close": 5.57,
+      "volume": 904
+    },
+    {
+      "time": "2026-12-16T11:00:00",
+      "open": 5.59,
+      "high": 5.64,
+      "low": 5.54,
+      "close": 5.61,
+      "volume": 137
     }
   ]
 }
