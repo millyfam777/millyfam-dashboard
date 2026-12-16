@@ -2,8 +2,8 @@
   "symbol": "CD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-16T11:42:13.724994",
-  "bar_count": 223,
+  "generated_at": "2026-12-16T11:57:28.528431",
+  "bar_count": 226,
   "candles": [
     {
       "time": "2026-12-15T08:25:00",
@@ -1784,10 +1784,34 @@
     {
       "time": "2026-12-16T11:40:00",
       "open": 4.98,
-      "high": 5.01,
+      "high": 5.05,
       "low": 4.98,
+      "close": 5.05,
+      "volume": 52
+    },
+    {
+      "time": "2026-12-16T11:45:00",
+      "open": 5.01,
+      "high": 5.1,
+      "low": 5.01,
+      "close": 5.1,
+      "volume": 20
+    },
+    {
+      "time": "2026-12-16T11:50:00",
+      "open": 5.08,
+      "high": 5.11,
+      "low": 5.01,
+      "close": 5.06,
+      "volume": 60
+    },
+    {
+      "time": "2026-12-16T11:55:00",
+      "open": 5.02,
+      "high": 5.02,
+      "low": 4.91,
       "close": 5.0,
-      "volume": 46
+      "volume": 33
     }
   ]
 }
