@@ -2,8 +2,8 @@
   "symbol": "IAM",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-17T13:47:28.006578",
-  "bar_count": 431,
+  "generated_at": "2026-12-17T13:52:31.097739",
+  "bar_count": 432,
   "candles": [
     {
       "time": "2026-12-16T00:55:00",
@@ -3449,9 +3449,17 @@
       "time": "2026-12-17T13:45:00",
       "open": 24.14,
       "high": 24.26,
-      "low": 24.14,
-      "close": 24.26,
-      "volume": 8
+      "low": 24.0,
+      "close": 24.0,
+      "volume": 70
+    },
+    {
+      "time": "2026-12-17T13:50:00",
+      "open": 23.92,
+      "high": 23.93,
+      "low": 23.8,
+      "close": 23.8,
+      "volume": 15
     }
   ]
 }
