@@ -2,8 +2,8 @@
   "symbol": "ARMP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-22T15:32:26.004660",
-  "bar_count": 201,
+  "generated_at": "2026-12-22T15:47:42.660670",
+  "bar_count": 204,
   "candles": [
     {
       "time": "2026-12-21T09:20:00",
@@ -1609,9 +1609,33 @@
       "time": "2026-12-22T15:30:00",
       "open": 2.05,
       "high": 2.05,
+      "low": 2.03,
+      "close": 2.03,
+      "volume": 8
+    },
+    {
+      "time": "2026-12-22T15:35:00",
+      "open": 2.05,
+      "high": 2.11,
       "low": 2.05,
-      "close": 2.05,
-      "volume": 1
+      "close": 2.11,
+      "volume": 31
+    },
+    {
+      "time": "2026-12-22T15:40:00",
+      "open": 2.12,
+      "high": 2.1465,
+      "low": 2.12,
+      "close": 2.1386,
+      "volume": 43
+    },
+    {
+      "time": "2026-12-22T15:45:00",
+      "open": 2.155,
+      "high": 2.16,
+      "low": 2.125,
+      "close": 2.16,
+      "volume": 6
     }
   ]
 }
