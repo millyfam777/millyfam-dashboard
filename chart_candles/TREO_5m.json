@@ -2,10 +2,10 @@
   "symbol": "TREO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:48:01.402853",
+  "generated_at": "2026-12-23T10:03:02.232054",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 193,
+  "bar_count": 196,
   "candles": [
     {
       "time": "2026-12-22T09:30:00",
@@ -1932,10 +1932,40 @@
       "epoch": 1798037100,
       "time_utc": "2026-12-23T14:45:00+00:00",
       "open": 4.4084,
-      "high": 4.5495,
+      "high": 4.79,
       "low": 4.4001,
-      "close": 4.5126,
-      "volume": 13
+      "close": 4.79,
+      "volume": 136
+    },
+    {
+      "time": "2026-12-23T09:50:00",
+      "epoch": 1798037400,
+      "time_utc": "2026-12-23T14:50:00+00:00",
+      "open": 4.76,
+      "high": 4.76,
+      "low": 4.55,
+      "close": 4.65,
+      "volume": 199
+    },
+    {
+      "time": "2026-12-23T09:55:00",
+      "epoch": 1798037700,
+      "time_utc": "2026-12-23T14:55:00+00:00",
+      "open": 4.65,
+      "high": 4.7,
+      "low": 4.5521,
+      "close": 4.7,
+      "volume": 111
+    },
+    {
+      "time": "2026-12-23T10:00:00",
+      "epoch": 1798038000,
+      "time_utc": "2026-12-23T15:00:00+00:00",
+      "open": 4.66,
+      "high": 4.7,
+      "low": 4.66,
+      "close": 4.678,
+      "volume": 32
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "ABAT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:47:14.573935",
+  "generated_at": "2026-12-23T09:52:14.806288",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 416,
+  "bar_count": 417,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4162,10 +4162,20 @@
       "epoch": 1798037100,
       "time_utc": "2026-12-23T14:45:00+00:00",
       "open": 0.9485,
-      "high": 0.9566,
+      "high": 0.969,
       "low": 0.93,
-      "close": 0.9458,
-      "volume": 228
+      "close": 0.96,
+      "volume": 749
+    },
+    {
+      "time": "2026-12-23T09:50:00",
+      "epoch": 1798037400,
+      "time_utc": "2026-12-23T14:50:00+00:00",
+      "open": 0.9575,
+      "high": 0.96,
+      "low": 0.94,
+      "close": 0.9401,
+      "volume": 1130
     }
   ]
 }

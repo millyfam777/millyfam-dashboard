@@ -2,10 +2,10 @@
   "symbol": "LGHL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:48:25.478817",
+  "generated_at": "2026-12-23T10:02:55.317016",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 427,
+  "bar_count": 430,
   "candles": [
     {
       "time": "2026-12-21T21:15:00",
@@ -4275,7 +4275,37 @@
       "high": 0.7678,
       "low": 0.7213,
       "close": 0.7286,
-      "volume": 350
+      "volume": 510
+    },
+    {
+      "time": "2026-12-23T09:50:00",
+      "epoch": 1798037400,
+      "time_utc": "2026-12-23T14:50:00+00:00",
+      "open": 0.73,
+      "high": 0.7538,
+      "low": 0.7259,
+      "close": 0.7308,
+      "volume": 524
+    },
+    {
+      "time": "2026-12-23T09:55:00",
+      "epoch": 1798037700,
+      "time_utc": "2026-12-23T14:55:00+00:00",
+      "open": 0.7307,
+      "high": 0.7714,
+      "low": 0.7277,
+      "close": 0.7595,
+      "volume": 772
+    },
+    {
+      "time": "2026-12-23T10:00:00",
+      "epoch": 1798038000,
+      "time_utc": "2026-12-23T15:00:00+00:00",
+      "open": 0.7566,
+      "high": 0.775,
+      "low": 0.7566,
+      "close": 0.762,
+      "volume": 1043
     }
   ]
 }

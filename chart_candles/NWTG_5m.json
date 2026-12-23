@@ -2,10 +2,10 @@
   "symbol": "NWTG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:47:50.047524",
+  "generated_at": "2026-12-23T09:57:30.537820",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 283,
+  "bar_count": 285,
   "candles": [
     {
       "time": "2026-12-22T03:20:00",
@@ -2836,6 +2836,26 @@
       "low": 0.6599,
       "close": 0.6599,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:50:00",
+      "epoch": 1798037400,
+      "time_utc": "2026-12-23T14:50:00+00:00",
+      "open": 0.6359,
+      "high": 0.6359,
+      "low": 0.6359,
+      "close": 0.6359,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-23T09:55:00",
+      "epoch": 1798037700,
+      "time_utc": "2026-12-23T14:55:00+00:00",
+      "open": 0.638,
+      "high": 0.638,
+      "low": 0.638,
+      "close": 0.638,
+      "volume": 3
     }
   ]
 }
