@@ -2,10 +2,10 @@
   "symbol": "GOVX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T12:32:18.492957",
+  "generated_at": "2026-12-23T12:47:55.637602",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 380,
+  "bar_count": 383,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -3802,10 +3802,40 @@
       "epoch": 1798047000,
       "time_utc": "2026-12-23T17:30:00+00:00",
       "open": 3.115,
-      "high": 3.2387,
+      "high": 3.24,
       "low": 3.0912,
-      "close": 3.2387,
-      "volume": 56
+      "close": 3.185,
+      "volume": 99
+    },
+    {
+      "time": "2026-12-23T12:35:00",
+      "epoch": 1798047300,
+      "time_utc": "2026-12-23T17:35:00+00:00",
+      "open": 3.2,
+      "high": 3.232,
+      "low": 3.1201,
+      "close": 3.155,
+      "volume": 72
+    },
+    {
+      "time": "2026-12-23T12:40:00",
+      "epoch": 1798047600,
+      "time_utc": "2026-12-23T17:40:00+00:00",
+      "open": 3.1374,
+      "high": 3.199,
+      "low": 3.1001,
+      "close": 3.1078,
+      "volume": 36
+    },
+    {
+      "time": "2026-12-23T12:45:00",
+      "epoch": 1798047900,
+      "time_utc": "2026-12-23T17:45:00+00:00",
+      "open": 3.145,
+      "high": 3.1495,
+      "low": 3.1184,
+      "close": 3.13,
+      "volume": 34
     }
   ]
 }

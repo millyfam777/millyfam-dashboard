@@ -2,10 +2,10 @@
   "symbol": "DDC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T12:33:22.379256",
+  "generated_at": "2026-12-23T12:48:15.715562",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 461,
+  "bar_count": 464,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4614,8 +4614,38 @@
       "open": 0.8437,
       "high": 0.858,
       "low": 0.8405,
-      "close": 0.8515,
-      "volume": 544
+      "close": 0.8499,
+      "volume": 895
+    },
+    {
+      "time": "2026-12-23T12:35:00",
+      "epoch": 1798047300,
+      "time_utc": "2026-12-23T17:35:00+00:00",
+      "open": 0.8498,
+      "high": 0.8498,
+      "low": 0.8351,
+      "close": 0.8351,
+      "volume": 1146
+    },
+    {
+      "time": "2026-12-23T12:40:00",
+      "epoch": 1798047600,
+      "time_utc": "2026-12-23T17:40:00+00:00",
+      "open": 0.835,
+      "high": 0.8513,
+      "low": 0.82,
+      "close": 0.842,
+      "volume": 732
+    },
+    {
+      "time": "2026-12-23T12:45:00",
+      "epoch": 1798047900,
+      "time_utc": "2026-12-23T17:45:00+00:00",
+      "open": 0.842,
+      "high": 0.8492,
+      "low": 0.83,
+      "close": 0.8442,
+      "volume": 855
     }
   ]
 }
