@@ -2,10 +2,10 @@
   "symbol": "BIYA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T06:47:08.494348",
+  "generated_at": "2026-12-23T06:52:06.487804",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 314,
+  "bar_count": 315,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -3141,6 +3141,16 @@
       "time": "2026-12-23T06:45:00",
       "epoch": 1798026300,
       "time_utc": "2026-12-23T11:45:00+00:00",
+      "open": 1.47,
+      "high": 1.47,
+      "low": 1.47,
+      "close": 1.47,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T06:50:00",
+      "epoch": 1798026600,
+      "time_utc": "2026-12-23T11:50:00+00:00",
       "open": 1.47,
       "high": 1.47,
       "low": 1.47,
