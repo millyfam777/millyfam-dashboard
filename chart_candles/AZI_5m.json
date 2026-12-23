@@ -2,10 +2,10 @@
   "symbol": "AZI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T12:02:31.634914",
+  "generated_at": "2026-12-23T12:12:16.162169",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 457,
+  "bar_count": 459,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4575,6 +4575,26 @@
       "high": 3.06,
       "low": 3.04,
       "close": 3.04,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-23T12:05:00",
+      "epoch": 1798045500,
+      "time_utc": "2026-12-23T17:05:00+00:00",
+      "open": 3.04,
+      "high": 3.04,
+      "low": 3.04,
+      "close": 3.04,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T12:10:00",
+      "epoch": 1798045800,
+      "time_utc": "2026-12-23T17:10:00+00:00",
+      "open": 3.03,
+      "high": 3.03,
+      "low": 3.02,
+      "close": 3.03,
       "volume": 3
     }
   ]
