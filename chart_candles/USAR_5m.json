@@ -2,10 +2,10 @@
   "symbol": "USAR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T10:02:59.984595",
+  "generated_at": "2026-12-23T10:12:20.664779",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 433,
+  "bar_count": 435,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4333,9 +4333,29 @@
       "time_utc": "2026-12-23T15:00:00+00:00",
       "open": 6.65,
       "high": 6.69,
-      "low": 6.56,
-      "close": 6.6,
-      "volume": 16195
+      "low": 6.54,
+      "close": 6.61,
+      "volume": 25521
+    },
+    {
+      "time": "2026-12-23T10:05:00",
+      "epoch": 1798038300,
+      "time_utc": "2026-12-23T15:05:00+00:00",
+      "open": 6.6,
+      "high": 6.62,
+      "low": 6.37,
+      "close": 6.45,
+      "volume": 29616
+    },
+    {
+      "time": "2026-12-23T10:10:00",
+      "epoch": 1798038600,
+      "time_utc": "2026-12-23T15:10:00+00:00",
+      "open": 6.44,
+      "high": 6.51,
+      "low": 6.29,
+      "close": 6.37,
+      "volume": 16646
     }
   ]
 }

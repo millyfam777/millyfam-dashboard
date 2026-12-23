@@ -2,10 +2,10 @@
   "symbol": "NVA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T10:02:18.460609",
+  "generated_at": "2026-12-23T10:17:07.338811",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 346,
+  "bar_count": 349,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -3462,10 +3462,40 @@
       "epoch": 1798038000,
       "time_utc": "2026-12-23T15:00:00+00:00",
       "open": 3.1,
-      "high": 3.11,
-      "low": 3.095,
-      "close": 3.1,
-      "volume": 23
+      "high": 3.1307,
+      "low": 3.09,
+      "close": 3.125,
+      "volume": 95
+    },
+    {
+      "time": "2026-12-23T10:05:00",
+      "epoch": 1798038300,
+      "time_utc": "2026-12-23T15:05:00+00:00",
+      "open": 3.1,
+      "high": 3.1399,
+      "low": 3.07,
+      "close": 3.13,
+      "volume": 139
+    },
+    {
+      "time": "2026-12-23T10:10:00",
+      "epoch": 1798038600,
+      "time_utc": "2026-12-23T15:10:00+00:00",
+      "open": 3.125,
+      "high": 3.15,
+      "low": 3.115,
+      "close": 3.13,
+      "volume": 145
+    },
+    {
+      "time": "2026-12-23T10:15:00",
+      "epoch": 1798038900,
+      "time_utc": "2026-12-23T15:15:00+00:00",
+      "open": 3.13,
+      "high": 3.13,
+      "low": 3.1013,
+      "close": 3.1013,
+      "volume": 54
     }
   ]
 }
