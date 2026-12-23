@@ -2,10 +2,10 @@
   "symbol": "RETO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T12:48:20.409315",
+  "generated_at": "2026-12-23T13:03:18.404172",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 437,
+  "bar_count": 440,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4372,10 +4372,40 @@
       "epoch": 1798047900,
       "time_utc": "2026-12-23T17:45:00+00:00",
       "open": 6.17,
-      "high": 6.32,
+      "high": 6.33,
       "low": 6.1,
+      "close": 6.24,
+      "volume": 285
+    },
+    {
+      "time": "2026-12-23T12:50:00",
+      "epoch": 1798048200,
+      "time_utc": "2026-12-23T17:50:00+00:00",
+      "open": 6.23,
+      "high": 6.3,
+      "low": 6.17,
       "close": 6.22,
-      "volume": 210
+      "volume": 127
+    },
+    {
+      "time": "2026-12-23T12:55:00",
+      "epoch": 1798048500,
+      "time_utc": "2026-12-23T17:55:00+00:00",
+      "open": 6.22,
+      "high": 6.79,
+      "low": 6.17,
+      "close": 6.7,
+      "volume": 700
+    },
+    {
+      "time": "2026-12-23T13:00:00",
+      "epoch": 1798048800,
+      "time_utc": "2026-12-23T18:00:00+00:00",
+      "open": 6.65,
+      "high": 7.0,
+      "low": 6.44,
+      "close": 6.93,
+      "volume": 780
     }
   ]
 }
