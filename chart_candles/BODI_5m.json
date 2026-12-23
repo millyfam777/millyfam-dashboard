@@ -2,10 +2,10 @@
   "symbol": "BODI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T13:02:06.792418",
+  "generated_at": "2026-12-23T13:12:08.663806",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 160,
+  "bar_count": 162,
   "candles": [
     {
       "time": "2026-12-22T09:30:00",
@@ -1606,6 +1606,26 @@
       "low": 2.1,
       "close": 2.1,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T13:05:00",
+      "epoch": 1798049100,
+      "time_utc": "2026-12-23T18:05:00+00:00",
+      "open": 2.1,
+      "high": 2.1,
+      "low": 2.1,
+      "close": 2.1,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T13:10:00",
+      "epoch": 1798049400,
+      "time_utc": "2026-12-23T18:10:00+00:00",
+      "open": 2.0848,
+      "high": 2.0848,
+      "low": 2.08,
+      "close": 2.08,
+      "volume": 14
     }
   ]
 }

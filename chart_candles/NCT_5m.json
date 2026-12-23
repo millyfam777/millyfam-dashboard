@@ -2,10 +2,10 @@
   "symbol": "NCT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T13:02:45.535224",
+  "generated_at": "2026-12-23T13:17:51.459121",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 186,
+  "bar_count": 189,
   "candles": [
     {
       "time": "2026-12-22T08:00:00",
@@ -1863,9 +1863,39 @@
       "time_utc": "2026-12-23T18:00:00+00:00",
       "open": 8.98,
       "high": 8.98,
-      "low": 8.82,
+      "low": 8.48,
+      "close": 8.85,
+      "volume": 167
+    },
+    {
+      "time": "2026-12-23T13:05:00",
+      "epoch": 1798049100,
+      "time_utc": "2026-12-23T18:05:00+00:00",
+      "open": 8.85,
+      "high": 8.85,
+      "low": 8.84,
       "close": 8.84,
-      "volume": 24
+      "volume": 13
+    },
+    {
+      "time": "2026-12-23T13:10:00",
+      "epoch": 1798049400,
+      "time_utc": "2026-12-23T18:10:00+00:00",
+      "open": 8.84,
+      "high": 8.85,
+      "low": 8.84,
+      "close": 8.85,
+      "volume": 94
+    },
+    {
+      "time": "2026-12-23T13:15:00",
+      "epoch": 1798049700,
+      "time_utc": "2026-12-23T18:15:00+00:00",
+      "open": 8.85,
+      "high": 8.85,
+      "low": 8.85,
+      "close": 8.85,
+      "volume": 0
     }
   ]
 }

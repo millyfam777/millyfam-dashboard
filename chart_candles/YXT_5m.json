@@ -2,10 +2,10 @@
   "symbol": "YXT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T13:02:22.664123",
+  "generated_at": "2026-12-23T13:17:19.770796",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 277,
+  "bar_count": 280,
   "candles": [
     {
       "time": "2026-12-22T02:40:00",
@@ -2775,6 +2775,36 @@
       "high": 1.37,
       "low": 1.37,
       "close": 1.37,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T13:05:00",
+      "epoch": 1798049100,
+      "time_utc": "2026-12-23T18:05:00+00:00",
+      "open": 1.3514,
+      "high": 1.3514,
+      "low": 1.3514,
+      "close": 1.3514,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-23T13:10:00",
+      "epoch": 1798049400,
+      "time_utc": "2026-12-23T18:10:00+00:00",
+      "open": 1.3514,
+      "high": 1.3514,
+      "low": 1.3514,
+      "close": 1.3514,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T13:15:00",
+      "epoch": 1798049700,
+      "time_utc": "2026-12-23T18:15:00+00:00",
+      "open": 1.3514,
+      "high": 1.3514,
+      "low": 1.3514,
+      "close": 1.3514,
       "volume": 0
     }
   ]

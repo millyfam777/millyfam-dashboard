@@ -2,10 +2,10 @@
   "symbol": "CRML",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T13:03:32.605557",
+  "generated_at": "2026-12-23T13:18:22.067801",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 469,
+  "bar_count": 472,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4692,10 +4692,40 @@
       "epoch": 1798048800,
       "time_utc": "2026-12-23T18:00:00+00:00",
       "open": 3.5,
-      "high": 3.5284,
+      "high": 3.53,
       "low": 3.49,
-      "close": 3.5186,
-      "volume": 6926
+      "close": 3.5183,
+      "volume": 8216
+    },
+    {
+      "time": "2026-12-23T13:05:00",
+      "epoch": 1798049100,
+      "time_utc": "2026-12-23T18:05:00+00:00",
+      "open": 3.515,
+      "high": 3.5189,
+      "low": 3.42,
+      "close": 3.459,
+      "volume": 7659
+    },
+    {
+      "time": "2026-12-23T13:10:00",
+      "epoch": 1798049400,
+      "time_utc": "2026-12-23T18:10:00+00:00",
+      "open": 3.4543,
+      "high": 3.46,
+      "low": 3.42,
+      "close": 3.435,
+      "volume": 3716
+    },
+    {
+      "time": "2026-12-23T13:15:00",
+      "epoch": 1798049700,
+      "time_utc": "2026-12-23T18:15:00+00:00",
+      "open": 3.435,
+      "high": 3.45,
+      "low": 3.4,
+      "close": 3.4134,
+      "volume": 2839
     }
   ]
 }
