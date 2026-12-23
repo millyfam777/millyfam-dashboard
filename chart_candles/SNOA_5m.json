@@ -2,10 +2,10 @@
   "symbol": "SNOA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T04:17:05.137291",
+  "generated_at": "2026-12-23T04:22:03.960176",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 261,
+  "bar_count": 262,
   "candles": [
     {
       "time": "2026-12-22T05:35:00",
@@ -2611,10 +2611,20 @@
       "time": "2026-12-23T04:15:00",
       "epoch": 1798017300,
       "time_utc": "2026-12-23T09:15:00+00:00",
-      "open": 1.17,
-      "high": 1.17,
-      "low": 1.17,
-      "close": 1.17,
+      "open": 1.14,
+      "high": 1.14,
+      "low": 1.14,
+      "close": 1.14,
+      "volume": 15
+    },
+    {
+      "time": "2026-12-23T04:20:00",
+      "epoch": 1798017600,
+      "time_utc": "2026-12-23T09:20:00+00:00",
+      "open": 1.14,
+      "high": 1.14,
+      "low": 1.14,
+      "close": 1.14,
       "volume": 0
     }
   ]

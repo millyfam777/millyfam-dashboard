@@ -2,10 +2,10 @@
   "symbol": "TURB",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T04:18:18.726886",
+  "generated_at": "2026-12-23T04:23:16.791982",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 353,
+  "bar_count": 354,
   "candles": [
     {
       "time": "2026-12-21T21:40:00",
@@ -3531,6 +3531,16 @@
       "time": "2026-12-23T04:15:00",
       "epoch": 1798017300,
       "time_utc": "2026-12-23T09:15:00+00:00",
+      "open": 0.669,
+      "high": 0.669,
+      "low": 0.669,
+      "close": 0.669,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T04:20:00",
+      "epoch": 1798017600,
+      "time_utc": "2026-12-23T09:20:00+00:00",
       "open": 0.669,
       "high": 0.669,
       "low": 0.669,
