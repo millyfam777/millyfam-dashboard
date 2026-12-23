@@ -2,10 +2,10 @@
   "symbol": "CIIT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:08:07.132669",
+  "generated_at": "2026-12-23T09:32:50.712497",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 280,
+  "bar_count": 285,
   "candles": [
     {
       "time": "2026-12-22T06:30:00",
@@ -2806,6 +2806,56 @@
       "low": 1.5435,
       "close": 1.57,
       "volume": 2
+    },
+    {
+      "time": "2026-12-23T09:10:00",
+      "epoch": 1798035000,
+      "time_utc": "2026-12-23T14:10:00+00:00",
+      "open": 1.59,
+      "high": 1.59,
+      "low": 1.59,
+      "close": 1.59,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-23T09:15:00",
+      "epoch": 1798035300,
+      "time_utc": "2026-12-23T14:15:00+00:00",
+      "open": 1.62,
+      "high": 1.7,
+      "low": 1.62,
+      "close": 1.7,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-23T09:20:00",
+      "epoch": 1798035600,
+      "time_utc": "2026-12-23T14:20:00+00:00",
+      "open": 1.7,
+      "high": 1.7,
+      "low": 1.7,
+      "close": 1.7,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:25:00",
+      "epoch": 1798035900,
+      "time_utc": "2026-12-23T14:25:00+00:00",
+      "open": 1.7,
+      "high": 1.7,
+      "low": 1.7,
+      "close": 1.7,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:30:00",
+      "epoch": 1798036200,
+      "time_utc": "2026-12-23T14:30:00+00:00",
+      "open": 1.55,
+      "high": 1.55,
+      "low": 1.55,
+      "close": 1.55,
+      "volume": 1
     }
   ]
 }

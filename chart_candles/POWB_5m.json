@@ -2,10 +2,10 @@
   "symbol": "POWB",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:17:30.719076",
+  "generated_at": "2026-12-23T09:32:28.041359",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 225,
+  "bar_count": 228,
   "candles": [
     {
       "time": "2026-12-22T02:15:00",
@@ -2256,6 +2256,36 @@
       "low": 1.65,
       "close": 1.65,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:20:00",
+      "epoch": 1798035600,
+      "time_utc": "2026-12-23T14:20:00+00:00",
+      "open": 1.65,
+      "high": 1.65,
+      "low": 1.65,
+      "close": 1.65,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:25:00",
+      "epoch": 1798035900,
+      "time_utc": "2026-12-23T14:25:00+00:00",
+      "open": 1.65,
+      "high": 1.65,
+      "low": 1.65,
+      "close": 1.65,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:30:00",
+      "epoch": 1798036200,
+      "time_utc": "2026-12-23T14:30:00+00:00",
+      "open": 1.56,
+      "high": 1.56,
+      "low": 1.5,
+      "close": 1.5301,
+      "volume": 47
     }
   ]
 }
