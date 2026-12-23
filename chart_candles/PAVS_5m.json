@@ -2,10 +2,10 @@
   "symbol": "PAVS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T07:03:11.315105",
+  "generated_at": "2026-12-23T07:12:57.249267",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 309,
+  "bar_count": 311,
   "candles": [
     {
       "time": "2026-12-22T02:55:00",
@@ -3096,6 +3096,26 @@
       "low": 2.6188,
       "close": 2.6188,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:05:00",
+      "epoch": 1798027500,
+      "time_utc": "2026-12-23T12:05:00+00:00",
+      "open": 2.6188,
+      "high": 2.6188,
+      "low": 2.6188,
+      "close": 2.6188,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:10:00",
+      "epoch": 1798027800,
+      "time_utc": "2026-12-23T12:10:00+00:00",
+      "open": 2.34,
+      "high": 2.34,
+      "low": 2.34,
+      "close": 2.34,
+      "volume": 1
     }
   ]
 }

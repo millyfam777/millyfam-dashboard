@@ -2,10 +2,10 @@
   "symbol": "EBON",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T07:02:39.677451",
+  "generated_at": "2026-12-23T07:07:38.792403",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 133,
+  "bar_count": 134,
   "candles": [
     {
       "time": "2026-12-22T09:30:00",
@@ -1336,6 +1336,16 @@
       "low": 1.1,
       "close": 1.1,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:05:00",
+      "epoch": 1798027500,
+      "time_utc": "2026-12-23T12:05:00+00:00",
+      "open": 1.02,
+      "high": 1.02,
+      "low": 1.02,
+      "close": 1.02,
+      "volume": 1
     }
   ]
 }

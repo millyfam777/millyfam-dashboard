@@ -2,10 +2,10 @@
   "symbol": "EUDA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T07:03:39.193140",
+  "generated_at": "2026-12-23T07:18:38.238276",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 306,
+  "bar_count": 309,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -3066,6 +3066,36 @@
       "low": 6.03,
       "close": 6.03,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:05:00",
+      "epoch": 1798027500,
+      "time_utc": "2026-12-23T12:05:00+00:00",
+      "open": 6.03,
+      "high": 6.03,
+      "low": 6.03,
+      "close": 6.03,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:10:00",
+      "epoch": 1798027800,
+      "time_utc": "2026-12-23T12:10:00+00:00",
+      "open": 6.0133,
+      "high": 6.0133,
+      "low": 6.0133,
+      "close": 6.0133,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-23T07:15:00",
+      "epoch": 1798028100,
+      "time_utc": "2026-12-23T12:15:00+00:00",
+      "open": 6.02,
+      "high": 6.02,
+      "low": 6.02,
+      "close": 6.02,
+      "volume": 5
     }
   ]
 }
