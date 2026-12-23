@@ -2,10 +2,10 @@
   "symbol": "TLSA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T13:32:37.891337",
+  "generated_at": "2026-12-23T13:37:47.995122",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 242,
+  "bar_count": 243,
   "candles": [
     {
       "time": "2026-12-22T08:30:00",
@@ -2423,9 +2423,19 @@
       "time_utc": "2026-12-23T18:30:00+00:00",
       "open": 0.78,
       "high": 0.78,
-      "low": 0.78,
-      "close": 0.78,
-      "volume": 3
+      "low": 0.7162,
+      "close": 0.7162,
+      "volume": 282
+    },
+    {
+      "time": "2026-12-23T13:35:00",
+      "epoch": 1798050900,
+      "time_utc": "2026-12-23T18:35:00+00:00",
+      "open": 0.74,
+      "high": 0.74,
+      "low": 0.7202,
+      "close": 0.7204,
+      "volume": 5
     }
   ]
 }
