@@ -2,10 +2,10 @@
   "symbol": "RCT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T05:02:08.304024",
+  "generated_at": "2026-12-23T05:07:07.240107",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 230,
+  "bar_count": 231,
   "candles": [
     {
       "time": "2026-12-22T07:10:00",
@@ -2301,6 +2301,16 @@
       "time": "2026-12-23T05:00:00",
       "epoch": 1798020000,
       "time_utc": "2026-12-23T10:00:00+00:00",
+      "open": 1.14,
+      "high": 1.14,
+      "low": 1.14,
+      "close": 1.14,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T05:05:00",
+      "epoch": 1798020300,
+      "time_utc": "2026-12-23T10:05:00+00:00",
       "open": 1.14,
       "high": 1.14,
       "low": 1.14,
