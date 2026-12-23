@@ -2,10 +2,10 @@
   "symbol": "TWLVR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T11:03:18.042973",
+  "generated_at": "2026-12-23T11:17:31.051422",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 113,
+  "bar_count": 116,
   "candles": [
     {
       "time": "2026-12-22T11:45:00",
@@ -1131,10 +1131,40 @@
       "time": "2026-12-23T11:00:00",
       "epoch": 1798041600,
       "time_utc": "2026-12-23T16:00:00+00:00",
-      "open": 0.11,
-      "high": 0.11,
-      "low": 0.11,
-      "close": 0.11,
+      "open": 0.1,
+      "high": 0.1,
+      "low": 0.1,
+      "close": 0.1,
+      "volume": 352
+    },
+    {
+      "time": "2026-12-23T11:05:00",
+      "epoch": 1798041900,
+      "time_utc": "2026-12-23T16:05:00+00:00",
+      "open": 0.1,
+      "high": 0.1,
+      "low": 0.1,
+      "close": 0.1,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T11:10:00",
+      "epoch": 1798042200,
+      "time_utc": "2026-12-23T16:10:00+00:00",
+      "open": 0.1,
+      "high": 0.1,
+      "low": 0.1,
+      "close": 0.1,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T11:15:00",
+      "epoch": 1798042500,
+      "time_utc": "2026-12-23T16:15:00+00:00",
+      "open": 0.1,
+      "high": 0.1,
+      "low": 0.1,
+      "close": 0.1,
       "volume": 0
     }
   ]

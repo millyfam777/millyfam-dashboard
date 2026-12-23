@@ -2,10 +2,10 @@
   "symbol": "REA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T11:02:09.323318",
+  "generated_at": "2026-12-23T11:07:06.580836",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 261,
+  "bar_count": 262,
   "candles": [
     {
       "time": "2026-12-22T05:20:00",
@@ -2612,10 +2612,20 @@
       "epoch": 1798041600,
       "time_utc": "2026-12-23T16:00:00+00:00",
       "open": 4.43,
-      "high": 4.44,
-      "low": 4.43,
-      "close": 4.43,
-      "volume": 26
+      "high": 4.46,
+      "low": 4.42,
+      "close": 4.46,
+      "volume": 62
+    },
+    {
+      "time": "2026-12-23T11:05:00",
+      "epoch": 1798041900,
+      "time_utc": "2026-12-23T16:05:00+00:00",
+      "open": 4.46,
+      "high": 4.49,
+      "low": 4.46,
+      "close": 4.49,
+      "volume": 13
     }
   ]
 }
