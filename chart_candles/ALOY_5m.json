@@ -2,10 +2,10 @@
   "symbol": "ALOY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T10:47:31.647554",
+  "generated_at": "2026-12-23T11:02:47.629088",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 374,
+  "bar_count": 377,
   "candles": [
     {
       "time": "2026-12-22T02:30:00",
@@ -3742,10 +3742,40 @@
       "epoch": 1798040700,
       "time_utc": "2026-12-23T15:45:00+00:00",
       "open": 4.58,
-      "high": 4.63,
+      "high": 4.73,
       "low": 4.56,
-      "close": 4.615,
-      "volume": 284
+      "close": 4.72,
+      "volume": 810
+    },
+    {
+      "time": "2026-12-23T10:50:00",
+      "epoch": 1798041000,
+      "time_utc": "2026-12-23T15:50:00+00:00",
+      "open": 4.725,
+      "high": 4.737,
+      "low": 4.67,
+      "close": 4.69,
+      "volume": 706
+    },
+    {
+      "time": "2026-12-23T10:55:00",
+      "epoch": 1798041300,
+      "time_utc": "2026-12-23T15:55:00+00:00",
+      "open": 4.69,
+      "high": 4.72,
+      "low": 4.675,
+      "close": 4.7176,
+      "volume": 892
+    },
+    {
+      "time": "2026-12-23T11:00:00",
+      "epoch": 1798041600,
+      "time_utc": "2026-12-23T16:00:00+00:00",
+      "open": 4.715,
+      "high": 4.725,
+      "low": 4.68,
+      "close": 4.705,
+      "volume": 156
     }
   ]
 }

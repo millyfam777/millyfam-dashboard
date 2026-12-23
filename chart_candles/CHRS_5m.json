@@ -2,10 +2,10 @@
   "symbol": "CHRS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T10:47:38.966485",
+  "generated_at": "2026-12-23T10:52:39.744732",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 311,
+  "bar_count": 312,
   "candles": [
     {
       "time": "2026-12-21T21:30:00",
@@ -3112,10 +3112,20 @@
       "epoch": 1798040700,
       "time_utc": "2026-12-23T15:45:00+00:00",
       "open": 0.63,
-      "high": 0.6325,
-      "low": 0.6289,
-      "close": 0.6289,
-      "volume": 103
+      "high": 0.6349,
+      "low": 0.6287,
+      "close": 0.6287,
+      "volume": 233
+    },
+    {
+      "time": "2026-12-23T10:50:00",
+      "epoch": 1798041000,
+      "time_utc": "2026-12-23T15:50:00+00:00",
+      "open": 0.6284,
+      "high": 0.6295,
+      "low": 0.6228,
+      "close": 0.6233,
+      "volume": 411
     }
   ]
 }
