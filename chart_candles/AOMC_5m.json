@@ -2,10 +2,10 @@
   "symbol": "AOMC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T13:18:10.448765",
+  "generated_at": "2026-12-23T13:32:58.880750",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 322,
+  "bar_count": 325,
   "candles": [
     {
       "time": "2026-12-22T09:30:00",
@@ -3222,10 +3222,40 @@
       "epoch": 1798049700,
       "time_utc": "2026-12-23T18:15:00+00:00",
       "open": 11.02,
-      "high": 11.02,
+      "high": 11.14,
       "low": 11.02,
-      "close": 11.02,
-      "volume": 1
+      "close": 11.14,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-23T13:20:00",
+      "epoch": 1798050000,
+      "time_utc": "2026-12-23T18:20:00+00:00",
+      "open": 11.14,
+      "high": 11.14,
+      "low": 11.06,
+      "close": 11.13,
+      "volume": 28
+    },
+    {
+      "time": "2026-12-23T13:25:00",
+      "epoch": 1798050300,
+      "time_utc": "2026-12-23T18:25:00+00:00",
+      "open": 11.0,
+      "high": 11.03,
+      "low": 11.0,
+      "close": 11.03,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-23T13:30:00",
+      "epoch": 1798050600,
+      "time_utc": "2026-12-23T18:30:00+00:00",
+      "open": 11.13,
+      "high": 11.14,
+      "low": 11.01,
+      "close": 11.01,
+      "volume": 66
     }
   ]
 }
