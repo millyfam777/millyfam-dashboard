@@ -2,10 +2,10 @@
   "symbol": "FVN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T07:32:35.703792",
+  "generated_at": "2026-12-23T07:47:44.649594",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 164,
+  "bar_count": 167,
   "candles": [
     {
       "time": "2026-12-22T09:45:00",
@@ -1645,6 +1645,36 @@
       "high": 18.0,
       "low": 18.0,
       "close": 18.0,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:35:00",
+      "epoch": 1798029300,
+      "time_utc": "2026-12-23T12:35:00+00:00",
+      "open": 18.18,
+      "high": 18.18,
+      "low": 18.18,
+      "close": 18.18,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-23T07:40:00",
+      "epoch": 1798029600,
+      "time_utc": "2026-12-23T12:40:00+00:00",
+      "open": 18.18,
+      "high": 18.18,
+      "low": 18.18,
+      "close": 18.18,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:45:00",
+      "epoch": 1798029900,
+      "time_utc": "2026-12-23T12:45:00+00:00",
+      "open": 18.18,
+      "high": 18.18,
+      "low": 18.18,
+      "close": 18.18,
       "volume": 0
     }
   ]
