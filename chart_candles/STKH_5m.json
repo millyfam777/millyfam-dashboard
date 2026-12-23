@@ -2,10 +2,10 @@
   "symbol": "STKH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T08:17:24.012798",
+  "generated_at": "2026-12-23T08:22:29.483971",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 317,
+  "bar_count": 318,
   "candles": [
     {
       "time": "2026-12-22T02:55:00",
@@ -3176,6 +3176,16 @@
       "low": 1.41,
       "close": 1.41,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T08:20:00",
+      "epoch": 1798032000,
+      "time_utc": "2026-12-23T13:20:00+00:00",
+      "open": 1.3699,
+      "high": 1.3699,
+      "low": 1.3699,
+      "close": 1.3699,
+      "volume": 1
     }
   ]
 }
