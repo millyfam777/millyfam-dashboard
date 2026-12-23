@@ -2,10 +2,10 @@
   "symbol": "TLWR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T07:48:31.465028",
+  "generated_at": "2026-12-23T07:53:34.468512",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 56,
+  "bar_count": 57,
   "candles": [
     {
       "time": "2026-12-22T15:30:00",
@@ -566,6 +566,16 @@
       "low": 11.3,
       "close": 11.3,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T07:50:00",
+      "epoch": 1798030200,
+      "time_utc": "2026-12-23T12:50:00+00:00",
+      "open": 9.76,
+      "high": 9.76,
+      "low": 9.75,
+      "close": 9.75,
+      "volume": 11
     }
   ]
 }
