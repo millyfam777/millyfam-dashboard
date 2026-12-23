@@ -2,10 +2,10 @@
   "symbol": "PARA",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:02:11.785538",
+  "generated_at": "2026-12-23T09:07:19.367162",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 944,
+  "bar_count": 946,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -9445,6 +9445,26 @@
       "high": 2.51,
       "low": 2.51,
       "close": 2.51,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T09:04:00",
+      "epoch": 1798034640,
+      "time_utc": "2026-12-23T14:04:00+00:00",
+      "open": 2.51,
+      "high": 2.51,
+      "low": 2.455,
+      "close": 2.455,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-23T09:06:00",
+      "epoch": 1798034760,
+      "time_utc": "2026-12-23T14:06:00+00:00",
+      "open": 2.455,
+      "high": 2.455,
+      "low": 2.455,
+      "close": 2.455,
       "volume": 0
     }
   ]

@@ -2,10 +2,10 @@
   "symbol": "BIAF",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:02:19.613484",
+  "generated_at": "2026-12-23T09:07:32.320429",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 240,
+  "bar_count": 241,
   "candles": [
     {
       "time": "2026-12-22T04:25:00",
@@ -2401,10 +2401,20 @@
       "time": "2026-12-23T09:00:00",
       "epoch": 1798034400,
       "time_utc": "2026-12-23T14:00:00+00:00",
-      "open": 1.7,
-      "high": 1.7,
-      "low": 1.7,
-      "close": 1.7,
+      "open": 1.63,
+      "high": 1.63,
+      "low": 1.63,
+      "close": 1.63,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-23T09:05:00",
+      "epoch": 1798034700,
+      "time_utc": "2026-12-23T14:05:00+00:00",
+      "open": 1.63,
+      "high": 1.63,
+      "low": 1.63,
+      "close": 1.63,
       "volume": 0
     }
   ]
