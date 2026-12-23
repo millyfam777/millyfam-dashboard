@@ -2,10 +2,10 @@
   "symbol": "RACC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T17:42:21.520857",
+  "generated_at": "2026-12-23T17:52:21.726279",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 252,
+  "bar_count": 254,
   "candles": [
     {
       "time": "2026-12-22T07:25:00",
@@ -2521,6 +2521,26 @@
       "time": "2026-12-23T17:40:00",
       "epoch": 1798065600,
       "time_utc": "2026-12-23T22:40:00+00:00",
+      "open": 10.48,
+      "high": 10.48,
+      "low": 10.48,
+      "close": 10.48,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T17:45:00",
+      "epoch": 1798065900,
+      "time_utc": "2026-12-23T22:45:00+00:00",
+      "open": 10.48,
+      "high": 10.48,
+      "low": 10.48,
+      "close": 10.48,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T17:50:00",
+      "epoch": 1798066200,
+      "time_utc": "2026-12-23T22:50:00+00:00",
       "open": 10.48,
       "high": 10.48,
       "low": 10.48,

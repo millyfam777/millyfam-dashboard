@@ -2,10 +2,10 @@
   "symbol": "ATHX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T17:42:23.914087",
+  "generated_at": "2026-12-23T17:52:23.986332",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 389,
+  "bar_count": 391,
   "candles": [
     {
       "time": "2026-12-22T08:00:00",
@@ -3891,6 +3891,26 @@
       "time": "2026-12-23T17:40:00",
       "epoch": 1798065600,
       "time_utc": "2026-12-23T22:40:00+00:00",
+      "open": 55.16,
+      "high": 55.16,
+      "low": 55.16,
+      "close": 55.16,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T17:45:00",
+      "epoch": 1798065900,
+      "time_utc": "2026-12-23T22:45:00+00:00",
+      "open": 55.16,
+      "high": 55.16,
+      "low": 55.16,
+      "close": 55.16,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T17:50:00",
+      "epoch": 1798066200,
+      "time_utc": "2026-12-23T22:50:00+00:00",
       "open": 55.16,
       "high": 55.16,
       "low": 55.16,
