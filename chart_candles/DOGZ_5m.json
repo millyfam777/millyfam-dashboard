@@ -2,10 +2,10 @@
   "symbol": "DOGZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:33:44.054842",
+  "generated_at": "2026-12-23T09:48:44.796045",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 427,
+  "bar_count": 430,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4274,8 +4274,38 @@
       "open": 0.9996,
       "high": 1.04,
       "low": 0.99,
-      "close": 1.0101,
-      "volume": 158
+      "close": 1.02,
+      "volume": 163
+    },
+    {
+      "time": "2026-12-23T09:35:00",
+      "epoch": 1798036500,
+      "time_utc": "2026-12-23T14:35:00+00:00",
+      "open": 1.01,
+      "high": 1.01,
+      "low": 0.8883,
+      "close": 0.9396,
+      "volume": 477
+    },
+    {
+      "time": "2026-12-23T09:40:00",
+      "epoch": 1798036800,
+      "time_utc": "2026-12-23T14:40:00+00:00",
+      "open": 0.9293,
+      "high": 0.9323,
+      "low": 0.9101,
+      "close": 0.9166,
+      "volume": 119
+    },
+    {
+      "time": "2026-12-23T09:45:00",
+      "epoch": 1798037100,
+      "time_utc": "2026-12-23T14:45:00+00:00",
+      "open": 0.925,
+      "high": 0.9899,
+      "low": 0.9103,
+      "close": 0.9545,
+      "volume": 101
     }
   ]
 }

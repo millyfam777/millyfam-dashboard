@@ -2,10 +2,10 @@
   "symbol": "AREC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:32:23.508792",
+  "generated_at": "2026-12-23T09:47:47.835123",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 427,
+  "bar_count": 430,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4274,8 +4274,38 @@
       "open": 1.67,
       "high": 1.74,
       "low": 1.67,
-      "close": 1.73,
-      "volume": 1148
+      "close": 1.715,
+      "volume": 1437
+    },
+    {
+      "time": "2026-12-23T09:35:00",
+      "epoch": 1798036500,
+      "time_utc": "2026-12-23T14:35:00+00:00",
+      "open": 1.715,
+      "high": 1.72,
+      "low": 1.7007,
+      "close": 1.7122,
+      "volume": 746
+    },
+    {
+      "time": "2026-12-23T09:40:00",
+      "epoch": 1798036800,
+      "time_utc": "2026-12-23T14:40:00+00:00",
+      "open": 1.715,
+      "high": 1.81,
+      "low": 1.715,
+      "close": 1.77,
+      "volume": 2260
+    },
+    {
+      "time": "2026-12-23T09:45:00",
+      "epoch": 1798037100,
+      "time_utc": "2026-12-23T14:45:00+00:00",
+      "open": 1.78,
+      "high": 1.785,
+      "low": 1.75,
+      "close": 1.78,
+      "volume": 432
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "FVN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:32:30.325848",
+  "generated_at": "2026-12-23T09:37:13.527297",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 188,
+  "bar_count": 189,
   "candles": [
     {
       "time": "2026-12-22T09:45:00",
@@ -1886,6 +1886,16 @@
       "low": 17.91,
       "close": 17.91,
       "volume": 5
+    },
+    {
+      "time": "2026-12-23T09:35:00",
+      "epoch": 1798036500,
+      "time_utc": "2026-12-23T14:35:00+00:00",
+      "open": 17.91,
+      "high": 17.91,
+      "low": 17.91,
+      "close": 17.91,
+      "volume": 0
     }
   ]
 }

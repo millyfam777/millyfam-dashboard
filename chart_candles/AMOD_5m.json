@@ -2,10 +2,10 @@
   "symbol": "AMOD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:33:27.876665",
+  "generated_at": "2026-12-23T09:42:54.747997",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 427,
+  "bar_count": 429,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4275,7 +4275,27 @@
       "high": 0.0883,
       "low": 0.0841,
       "close": 0.0856,
-      "volume": 7186
+      "volume": 10283
+    },
+    {
+      "time": "2026-12-23T09:35:00",
+      "epoch": 1798036500,
+      "time_utc": "2026-12-23T14:35:00+00:00",
+      "open": 0.0843,
+      "high": 0.0855,
+      "low": 0.0802,
+      "close": 0.0821,
+      "volume": 19677
+    },
+    {
+      "time": "2026-12-23T09:40:00",
+      "epoch": 1798036800,
+      "time_utc": "2026-12-23T14:40:00+00:00",
+      "open": 0.0822,
+      "high": 0.0822,
+      "low": 0.0801,
+      "close": 0.0815,
+      "volume": 15503
     }
   ]
 }

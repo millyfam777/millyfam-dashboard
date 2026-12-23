@@ -2,10 +2,10 @@
   "symbol": "WLDS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T09:32:25.799694",
+  "generated_at": "2026-12-23T09:47:43.356770",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 193,
+  "bar_count": 196,
   "candles": [
     {
       "time": "2026-12-22T06:30:00",
@@ -1936,6 +1936,36 @@
       "low": 1.155,
       "close": 1.155,
       "volume": 102
+    },
+    {
+      "time": "2026-12-23T09:35:00",
+      "epoch": 1798036500,
+      "time_utc": "2026-12-23T14:35:00+00:00",
+      "open": 1.2427,
+      "high": 1.2427,
+      "low": 1.193,
+      "close": 1.193,
+      "volume": 20
+    },
+    {
+      "time": "2026-12-23T09:40:00",
+      "epoch": 1798036800,
+      "time_utc": "2026-12-23T14:40:00+00:00",
+      "open": 1.1755,
+      "high": 1.1755,
+      "low": 1.0601,
+      "close": 1.0601,
+      "volume": 21
+    },
+    {
+      "time": "2026-12-23T09:45:00",
+      "epoch": 1798037100,
+      "time_utc": "2026-12-23T14:45:00+00:00",
+      "open": 1.1013,
+      "high": 1.1013,
+      "low": 1.1013,
+      "close": 1.1013,
+      "volume": 1
     }
   ]
 }
