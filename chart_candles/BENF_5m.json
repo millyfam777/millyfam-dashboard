@@ -2,10 +2,10 @@
   "symbol": "BENF",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T15:02:54.749477",
+  "generated_at": "2026-12-23T15:18:02.624892",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 446,
+  "bar_count": 449,
   "candles": [
     {
       "time": "2026-12-22T00:15:00",
@@ -4464,8 +4464,38 @@
       "open": 0.73,
       "high": 0.73,
       "low": 0.7215,
-      "close": 0.7257,
-      "volume": 23
+      "close": 0.7299,
+      "volume": 44
+    },
+    {
+      "time": "2026-12-23T15:05:00",
+      "epoch": 1798056300,
+      "time_utc": "2026-12-23T20:05:00+00:00",
+      "open": 0.7226,
+      "high": 0.7486,
+      "low": 0.7226,
+      "close": 0.739,
+      "volume": 40
+    },
+    {
+      "time": "2026-12-23T15:10:00",
+      "epoch": 1798056600,
+      "time_utc": "2026-12-23T20:10:00+00:00",
+      "open": 0.7492,
+      "high": 0.7496,
+      "low": 0.7337,
+      "close": 0.7496,
+      "volume": 22
+    },
+    {
+      "time": "2026-12-23T15:15:00",
+      "epoch": 1798056900,
+      "time_utc": "2026-12-23T20:15:00+00:00",
+      "open": 0.7419,
+      "high": 0.7419,
+      "low": 0.7419,
+      "close": 0.7419,
+      "volume": 2
     }
   ]
 }
