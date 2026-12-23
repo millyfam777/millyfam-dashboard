@@ -2,10 +2,10 @@
   "symbol": "ANTC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T11:32:22.151336",
+  "generated_at": "2026-12-23T11:47:20.374009",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 431,
+  "bar_count": 434,
   "candles": [
     {
       "time": "2026-12-21T22:40:00",
@@ -4311,10 +4311,40 @@
       "time": "2026-12-23T11:30:00",
       "epoch": 1798043400,
       "time_utc": "2026-12-23T16:30:00+00:00",
-      "open": 51.78,
-      "high": 51.78,
-      "low": 51.78,
-      "close": 51.78,
+      "open": 52.15,
+      "high": 52.15,
+      "low": 52.14,
+      "close": 52.14,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-23T11:35:00",
+      "epoch": 1798043700,
+      "time_utc": "2026-12-23T16:35:00+00:00",
+      "open": 52.0,
+      "high": 52.08,
+      "low": 52.0,
+      "close": 52.0,
+      "volume": 98
+    },
+    {
+      "time": "2026-12-23T11:40:00",
+      "epoch": 1798044000,
+      "time_utc": "2026-12-23T16:40:00+00:00",
+      "open": 52.11,
+      "high": 52.11,
+      "low": 52.11,
+      "close": 52.11,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-23T11:45:00",
+      "epoch": 1798044300,
+      "time_utc": "2026-12-23T16:45:00+00:00",
+      "open": 52.11,
+      "high": 52.11,
+      "low": 52.11,
+      "close": 52.11,
       "volume": 0
     }
   ]
