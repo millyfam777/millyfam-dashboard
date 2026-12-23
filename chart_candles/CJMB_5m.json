@@ -2,10 +2,10 @@
   "symbol": "CJMB",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T10:33:32.714297",
+  "generated_at": "2026-12-23T10:48:20.637342",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 433,
+  "bar_count": 436,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4334,8 +4334,38 @@
       "open": 0.3089,
       "high": 0.31,
       "low": 0.2902,
-      "close": 0.2958,
-      "volume": 15056
+      "close": 0.2963,
+      "volume": 18668
+    },
+    {
+      "time": "2026-12-23T10:35:00",
+      "epoch": 1798040100,
+      "time_utc": "2026-12-23T15:35:00+00:00",
+      "open": 0.2961,
+      "high": 0.3016,
+      "low": 0.2925,
+      "close": 0.2999,
+      "volume": 6168
+    },
+    {
+      "time": "2026-12-23T10:40:00",
+      "epoch": 1798040400,
+      "time_utc": "2026-12-23T15:40:00+00:00",
+      "open": 0.2993,
+      "high": 0.3016,
+      "low": 0.2926,
+      "close": 0.2962,
+      "volume": 3286
+    },
+    {
+      "time": "2026-12-23T10:45:00",
+      "epoch": 1798040700,
+      "time_utc": "2026-12-23T15:45:00+00:00",
+      "open": 0.2962,
+      "high": 0.3026,
+      "low": 0.2961,
+      "close": 0.3,
+      "volume": 3044
     }
   ]
 }

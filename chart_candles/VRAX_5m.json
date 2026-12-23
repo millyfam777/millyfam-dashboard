@@ -2,10 +2,10 @@
   "symbol": "VRAX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T10:28:29.682675",
+  "generated_at": "2026-12-23T10:37:06.628395",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 438,
+  "bar_count": 440,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -4383,9 +4383,29 @@
       "time_utc": "2026-12-23T15:25:00+00:00",
       "open": 0.5399,
       "high": 0.5808,
-      "low": 0.5121,
-      "close": 0.52,
-      "volume": 36214
+      "low": 0.4995,
+      "close": 0.5202,
+      "volume": 51534
+    },
+    {
+      "time": "2026-12-23T10:30:00",
+      "epoch": 1798039800,
+      "time_utc": "2026-12-23T15:30:00+00:00",
+      "open": 0.5202,
+      "high": 0.638,
+      "low": 0.5201,
+      "close": 0.6245,
+      "volume": 74993
+    },
+    {
+      "time": "2026-12-23T10:35:00",
+      "epoch": 1798040100,
+      "time_utc": "2026-12-23T15:35:00+00:00",
+      "open": 0.6245,
+      "high": 0.6354,
+      "low": 0.5854,
+      "close": 0.6013,
+      "volume": 26926
     }
   ]
 }
