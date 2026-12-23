@@ -2,10 +2,10 @@
   "symbol": "FRMI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T18:02:16.797908",
+  "generated_at": "2026-12-23T18:12:16.027912",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 529,
+  "bar_count": 531,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -5294,7 +5294,27 @@
       "open": 2.2,
       "high": 2.2096,
       "low": 2.2,
-      "close": 2.2096,
+      "close": 2.2,
+      "volume": 18
+    },
+    {
+      "time": "2026-12-23T18:05:00",
+      "epoch": 1798067100,
+      "time_utc": "2026-12-23T23:05:00+00:00",
+      "open": 2.2002,
+      "high": 2.2008,
+      "low": 2.2,
+      "close": 2.2004,
+      "volume": 30
+    },
+    {
+      "time": "2026-12-23T18:10:00",
+      "epoch": 1798067400,
+      "time_utc": "2026-12-23T23:10:00+00:00",
+      "open": 2.2,
+      "high": 2.21,
+      "low": 2.2,
+      "close": 2.21,
       "volume": 16
     }
   ]
