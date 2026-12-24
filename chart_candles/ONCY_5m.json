@@ -2,10 +2,10 @@
   "symbol": "ONCY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T15:32:09.176037",
+  "generated_at": "2026-12-24T15:42:09.054745",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 289,
+  "bar_count": 291,
   "candles": [
     {
       "time": "2026-12-23T04:30:00",
@@ -2891,6 +2891,26 @@
       "time": "2026-12-24T15:30:00",
       "epoch": 1798144200,
       "time_utc": "2026-12-24T20:30:00+00:00",
+      "open": 0.2178,
+      "high": 0.2178,
+      "low": 0.2178,
+      "close": 0.2178,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T15:35:00",
+      "epoch": 1798144500,
+      "time_utc": "2026-12-24T20:35:00+00:00",
+      "open": 0.2178,
+      "high": 0.2178,
+      "low": 0.2178,
+      "close": 0.2178,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T15:40:00",
+      "epoch": 1798144800,
+      "time_utc": "2026-12-24T20:40:00+00:00",
       "open": 0.2178,
       "high": 0.2178,
       "low": 0.2178,

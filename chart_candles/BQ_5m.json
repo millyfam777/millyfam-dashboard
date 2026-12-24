@@ -2,10 +2,10 @@
   "symbol": "BQ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T15:33:20.352262",
+  "generated_at": "2026-12-24T15:43:21.414828",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 353,
+  "bar_count": 355,
   "candles": [
     {
       "time": "2026-12-23T04:20:00",
@@ -3533,9 +3533,29 @@
       "time_utc": "2026-12-24T20:30:00+00:00",
       "open": 0.6273,
       "high": 0.6352,
-      "low": 0.6231,
-      "close": 0.6312,
-      "volume": 41
+      "low": 0.6105,
+      "close": 0.6297,
+      "volume": 67
+    },
+    {
+      "time": "2026-12-24T15:35:00",
+      "epoch": 1798144500,
+      "time_utc": "2026-12-24T20:35:00+00:00",
+      "open": 0.6278,
+      "high": 0.6278,
+      "low": 0.601,
+      "close": 0.6018,
+      "volume": 66
+    },
+    {
+      "time": "2026-12-24T15:40:00",
+      "epoch": 1798144800,
+      "time_utc": "2026-12-24T20:40:00+00:00",
+      "open": 0.6133,
+      "high": 0.6133,
+      "low": 0.6102,
+      "close": 0.6133,
+      "volume": 42
     }
   ]
 }
