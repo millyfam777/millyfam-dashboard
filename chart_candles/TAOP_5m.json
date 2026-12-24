@@ -2,10 +2,10 @@
   "symbol": "TAOP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T08:47:04.439821",
+  "generated_at": "2026-12-24T08:57:02.393469",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 363,
+  "bar_count": 365,
   "candles": [
     {
       "time": "2026-12-23T01:35:00",
@@ -3633,9 +3633,29 @@
       "time_utc": "2026-12-24T13:45:00+00:00",
       "open": 0.3025,
       "high": 0.304,
-      "low": 0.3011,
-      "close": 0.3031,
-      "volume": 681
+      "low": 0.2915,
+      "close": 0.2915,
+      "volume": 3398
+    },
+    {
+      "time": "2026-12-24T08:50:00",
+      "epoch": 1798120200,
+      "time_utc": "2026-12-24T13:50:00+00:00",
+      "open": 0.2915,
+      "high": 0.3014,
+      "low": 0.2851,
+      "close": 0.3014,
+      "volume": 4229
+    },
+    {
+      "time": "2026-12-24T08:55:00",
+      "epoch": 1798120500,
+      "time_utc": "2026-12-24T13:55:00+00:00",
+      "open": 0.3013,
+      "high": 0.3022,
+      "low": 0.2946,
+      "close": 0.295,
+      "volume": 1662
     }
   ]
 }
