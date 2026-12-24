@@ -2,10 +2,10 @@
   "symbol": "ESLA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T14:52:40.329179",
+  "generated_at": "2026-12-24T15:02:41.275527",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 233,
+  "bar_count": 235,
   "candles": [
     {
       "time": "2026-12-23T06:10:00",
@@ -2331,10 +2331,30 @@
       "time": "2026-12-24T14:50:00",
       "epoch": 1798141800,
       "time_utc": "2026-12-24T19:50:00+00:00",
-      "open": 0.5611,
-      "high": 0.5611,
-      "low": 0.5611,
-      "close": 0.5611,
+      "open": 0.5602,
+      "high": 0.5602,
+      "low": 0.5602,
+      "close": 0.5602,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-24T14:55:00",
+      "epoch": 1798142100,
+      "time_utc": "2026-12-24T19:55:00+00:00",
+      "open": 0.5602,
+      "high": 0.5602,
+      "low": 0.5602,
+      "close": 0.5602,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T15:00:00",
+      "epoch": 1798142400,
+      "time_utc": "2026-12-24T20:00:00+00:00",
+      "open": 0.5602,
+      "high": 0.5602,
+      "low": 0.5602,
+      "close": 0.5602,
       "volume": 0
     }
   ]

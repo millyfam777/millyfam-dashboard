@@ -2,10 +2,10 @@
   "symbol": "JUNS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T14:53:04.557448",
+  "generated_at": "2026-12-24T15:03:05.417114",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 491,
+  "bar_count": 493,
   "candles": [
     {
       "time": "2026-12-22T21:00:00",
@@ -4912,10 +4912,30 @@
       "epoch": 1798141800,
       "time_utc": "2026-12-24T19:50:00+00:00",
       "open": 3.65,
+      "high": 3.68,
+      "low": 3.64,
+      "close": 3.64,
+      "volume": 51
+    },
+    {
+      "time": "2026-12-24T14:55:00",
+      "epoch": 1798142100,
+      "time_utc": "2026-12-24T19:55:00+00:00",
+      "open": 3.6311,
       "high": 3.65,
-      "low": 3.65,
+      "low": 3.56,
       "close": 3.65,
-      "volume": 16
+      "volume": 45
+    },
+    {
+      "time": "2026-12-24T15:00:00",
+      "epoch": 1798142400,
+      "time_utc": "2026-12-24T20:00:00+00:00",
+      "open": 3.67,
+      "high": 3.69,
+      "low": 3.63,
+      "close": 3.69,
+      "volume": 17
     }
   ]
 }
