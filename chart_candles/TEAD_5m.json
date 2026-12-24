@@ -2,10 +2,10 @@
   "symbol": "TEAD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T13:33:33.811352",
+  "generated_at": "2026-12-24T13:43:38.450961",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 325,
+  "bar_count": 327,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -3253,9 +3253,29 @@
       "time_utc": "2026-12-24T18:30:00+00:00",
       "open": 0.1762,
       "high": 0.18,
-      "low": 0.1762,
-      "close": 0.18,
-      "volume": 2957
+      "low": 0.172,
+      "close": 0.1723,
+      "volume": 4122
+    },
+    {
+      "time": "2026-12-24T13:35:00",
+      "epoch": 1798137300,
+      "time_utc": "2026-12-24T18:35:00+00:00",
+      "open": 0.172,
+      "high": 0.1799,
+      "low": 0.172,
+      "close": 0.1779,
+      "volume": 3687
+    },
+    {
+      "time": "2026-12-24T13:40:00",
+      "epoch": 1798137600,
+      "time_utc": "2026-12-24T18:40:00+00:00",
+      "open": 0.1779,
+      "high": 0.1799,
+      "low": 0.1724,
+      "close": 0.1762,
+      "volume": 1358
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "ONDC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T13:32:19.882166",
+  "generated_at": "2026-12-24T13:42:17.446795",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 175,
+  "bar_count": 177,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -1751,6 +1751,26 @@
       "time": "2026-12-24T13:30:00",
       "epoch": 1798137000,
       "time_utc": "2026-12-24T18:30:00+00:00",
+      "open": 6.34,
+      "high": 6.34,
+      "low": 6.34,
+      "close": 6.34,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T13:35:00",
+      "epoch": 1798137300,
+      "time_utc": "2026-12-24T18:35:00+00:00",
+      "open": 6.34,
+      "high": 6.34,
+      "low": 6.34,
+      "close": 6.34,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T13:40:00",
+      "epoch": 1798137600,
+      "time_utc": "2026-12-24T18:40:00+00:00",
       "open": 6.34,
       "high": 6.34,
       "low": 6.34,
