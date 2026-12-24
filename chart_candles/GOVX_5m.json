@@ -2,10 +2,10 @@
   "symbol": "GOVX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:22:29.264272",
+  "generated_at": "2026-12-24T10:27:18.930257",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 346,
+  "bar_count": 347,
   "candles": [
     {
       "time": "2026-12-23T03:55:00",
@@ -3463,9 +3463,19 @@
       "time_utc": "2026-12-24T15:20:00+00:00",
       "open": 3.11,
       "high": 3.1409,
-      "low": 3.0501,
-      "close": 3.06,
-      "volume": 39
+      "low": 3.0001,
+      "close": 3.0001,
+      "volume": 47
+    },
+    {
+      "time": "2026-12-24T10:25:00",
+      "epoch": 1798125900,
+      "time_utc": "2026-12-24T15:25:00+00:00",
+      "open": 3.045,
+      "high": 3.045,
+      "low": 3.045,
+      "close": 3.045,
+      "volume": 10
     }
   ]
 }
