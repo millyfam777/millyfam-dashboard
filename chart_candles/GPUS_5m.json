@@ -2,10 +2,10 @@
   "symbol": "GPUS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:13:21.007646",
+  "generated_at": "2026-12-24T09:23:18.736865",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 423,
+  "bar_count": 425,
   "candles": [
     {
       "time": "2026-12-22T21:00:00",
@@ -4232,10 +4232,30 @@
       "epoch": 1798121400,
       "time_utc": "2026-12-24T14:10:00+00:00",
       "open": 0.1326,
-      "high": 0.1337,
-      "low": 0.1326,
-      "close": 0.1333,
-      "volume": 3920
+      "high": 0.134,
+      "low": 0.1321,
+      "close": 0.133,
+      "volume": 9832
+    },
+    {
+      "time": "2026-12-24T09:15:00",
+      "epoch": 1798121700,
+      "time_utc": "2026-12-24T14:15:00+00:00",
+      "open": 0.133,
+      "high": 0.133,
+      "low": 0.13,
+      "close": 0.1318,
+      "volume": 6805
+    },
+    {
+      "time": "2026-12-24T09:20:00",
+      "epoch": 1798122000,
+      "time_utc": "2026-12-24T14:20:00+00:00",
+      "open": 0.1319,
+      "high": 0.1319,
+      "low": 0.1293,
+      "close": 0.1296,
+      "volume": 4201
     }
   ]
 }

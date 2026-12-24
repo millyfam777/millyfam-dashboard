@@ -2,10 +2,10 @@
   "symbol": "PMVP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:12:48.409570",
+  "generated_at": "2026-12-24T09:22:56.398513",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 154,
+  "bar_count": 156,
   "candles": [
     {
       "time": "2026-12-23T07:25:00",
@@ -1546,6 +1546,26 @@
       "low": 1.2899,
       "close": 1.2899,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:15:00",
+      "epoch": 1798121700,
+      "time_utc": "2026-12-24T14:15:00+00:00",
+      "open": 1.2899,
+      "high": 1.2899,
+      "low": 1.2899,
+      "close": 1.2899,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:20:00",
+      "epoch": 1798122000,
+      "time_utc": "2026-12-24T14:20:00+00:00",
+      "open": 1.187,
+      "high": 1.187,
+      "low": 1.187,
+      "close": 1.187,
+      "volume": 1
     }
   ]
 }
