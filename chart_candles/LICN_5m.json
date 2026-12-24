@@ -2,10 +2,10 @@
   "symbol": "LICN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:42:52.976162",
+  "generated_at": "2026-12-24T09:52:31.840599",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 413,
+  "bar_count": 415,
   "candles": [
     {
       "time": "2026-12-22T22:20:00",
@@ -4133,9 +4133,29 @@
       "time_utc": "2026-12-24T14:40:00+00:00",
       "open": 1.3358,
       "high": 1.37,
-      "low": 1.3358,
-      "close": 1.37,
-      "volume": 47
+      "low": 1.3201,
+      "close": 1.3683,
+      "volume": 67
+    },
+    {
+      "time": "2026-12-24T09:45:00",
+      "epoch": 1798123500,
+      "time_utc": "2026-12-24T14:45:00+00:00",
+      "open": 1.345,
+      "high": 1.35,
+      "low": 1.31,
+      "close": 1.31,
+      "volume": 164
+    },
+    {
+      "time": "2026-12-24T09:50:00",
+      "epoch": 1798123800,
+      "time_utc": "2026-12-24T14:50:00+00:00",
+      "open": 1.24,
+      "high": 1.3494,
+      "low": 1.24,
+      "close": 1.3494,
+      "volume": 15
     }
   ]
 }

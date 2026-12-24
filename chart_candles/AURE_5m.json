@@ -2,10 +2,10 @@
   "symbol": "AURE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:42:10.729736",
+  "generated_at": "2026-12-24T09:52:56.548926",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 318,
+  "bar_count": 320,
   "candles": [
     {
       "time": "2026-12-22T21:15:00",
@@ -3181,11 +3181,31 @@
       "time": "2026-12-24T09:40:00",
       "epoch": 1798123200,
       "time_utc": "2026-12-24T14:40:00+00:00",
-      "open": 0.7644,
-      "high": 0.7644,
-      "low": 0.7644,
-      "close": 0.7644,
-      "volume": 0
+      "open": 0.7629,
+      "high": 0.7629,
+      "low": 0.7629,
+      "close": 0.7629,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-24T09:45:00",
+      "epoch": 1798123500,
+      "time_utc": "2026-12-24T14:45:00+00:00",
+      "open": 0.7294,
+      "high": 0.7294,
+      "low": 0.7,
+      "close": 0.7,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-24T09:50:00",
+      "epoch": 1798123800,
+      "time_utc": "2026-12-24T14:50:00+00:00",
+      "open": 0.7091,
+      "high": 0.7091,
+      "low": 0.7,
+      "close": 0.7,
+      "volume": 11
     }
   ]
 }

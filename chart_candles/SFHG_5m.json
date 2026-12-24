@@ -2,10 +2,10 @@
   "symbol": "SFHG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:42:32.232276",
+  "generated_at": "2026-12-24T09:52:10.114813",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 125,
+  "bar_count": 127,
   "candles": [
     {
       "time": "2026-12-23T10:05:00",
@@ -1251,6 +1251,26 @@
       "time": "2026-12-24T09:40:00",
       "epoch": 1798123200,
       "time_utc": "2026-12-24T14:40:00+00:00",
+      "open": 1.96,
+      "high": 1.96,
+      "low": 1.96,
+      "close": 1.96,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:45:00",
+      "epoch": 1798123500,
+      "time_utc": "2026-12-24T14:45:00+00:00",
+      "open": 1.96,
+      "high": 1.96,
+      "low": 1.96,
+      "close": 1.96,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:50:00",
+      "epoch": 1798123800,
+      "time_utc": "2026-12-24T14:50:00+00:00",
       "open": 1.96,
       "high": 1.96,
       "low": 1.96,

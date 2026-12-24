@@ -2,10 +2,10 @@
   "symbol": "AEI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:42:18.359002",
+  "generated_at": "2026-12-24T09:52:42.565139",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 152,
+  "bar_count": 154,
   "candles": [
     {
       "time": "2026-12-23T10:35:00",
@@ -1522,10 +1522,30 @@
       "epoch": 1798123200,
       "time_utc": "2026-12-24T14:40:00+00:00",
       "open": 1.5,
+      "high": 1.51,
+      "low": 1.45,
+      "close": 1.45,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-24T09:45:00",
+      "epoch": 1798123500,
+      "time_utc": "2026-12-24T14:45:00+00:00",
+      "open": 1.5,
       "high": 1.5,
       "low": 1.5,
       "close": 1.5,
       "volume": 1
+    },
+    {
+      "time": "2026-12-24T09:50:00",
+      "epoch": 1798123800,
+      "time_utc": "2026-12-24T14:50:00+00:00",
+      "open": 1.45,
+      "high": 1.45,
+      "low": 1.45,
+      "close": 1.45,
+      "volume": 3
     }
   ]
 }
