@@ -2,10 +2,10 @@
   "symbol": "REBN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T15:03:28.997629",
+  "generated_at": "2026-12-24T15:13:26.569590",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 269,
+  "bar_count": 271,
   "candles": [
     {
       "time": "2026-12-23T08:40:00",
@@ -2694,8 +2694,28 @@
       "open": 1.09,
       "high": 1.09,
       "low": 1.01,
-      "close": 1.02,
-      "volume": 14
+      "close": 1.0728,
+      "volume": 34
+    },
+    {
+      "time": "2026-12-24T15:05:00",
+      "epoch": 1798142700,
+      "time_utc": "2026-12-24T20:05:00+00:00",
+      "open": 1.04,
+      "high": 1.08,
+      "low": 1.04,
+      "close": 1.08,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-24T15:10:00",
+      "epoch": 1798143000,
+      "time_utc": "2026-12-24T20:10:00+00:00",
+      "open": 1.0682,
+      "high": 1.0701,
+      "low": 1.0678,
+      "close": 1.0678,
+      "volume": 49
     }
   ]
 }
