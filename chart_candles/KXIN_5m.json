@@ -2,10 +2,10 @@
   "symbol": "KXIN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T13:52:36.872513",
+  "generated_at": "2026-12-24T14:02:39.465071",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 181,
+  "bar_count": 183,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -1815,7 +1815,27 @@
       "high": 5.88,
       "low": 5.88,
       "close": 5.88,
-      "volume": 2
+      "volume": 5
+    },
+    {
+      "time": "2026-12-24T13:55:00",
+      "epoch": 1798138500,
+      "time_utc": "2026-12-24T18:55:00+00:00",
+      "open": 5.88,
+      "high": 5.88,
+      "low": 5.88,
+      "close": 5.88,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T14:00:00",
+      "epoch": 1798138800,
+      "time_utc": "2026-12-24T19:00:00+00:00",
+      "open": 5.88,
+      "high": 5.88,
+      "low": 5.88,
+      "close": 5.88,
+      "volume": 0
     }
   ]
 }
