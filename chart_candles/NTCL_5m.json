@@ -2,10 +2,10 @@
   "symbol": "NTCL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:32:02.333858",
+  "generated_at": "2026-12-24T09:37:14.980907",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 203,
+  "bar_count": 204,
   "candles": [
     {
       "time": "2026-12-23T04:35:00",
@@ -2031,6 +2031,16 @@
       "time": "2026-12-24T09:30:00",
       "epoch": 1798122600,
       "time_utc": "2026-12-24T14:30:00+00:00",
+      "open": 1.94,
+      "high": 1.94,
+      "low": 1.94,
+      "close": 1.94,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:35:00",
+      "epoch": 1798122900,
+      "time_utc": "2026-12-24T14:35:00+00:00",
       "open": 1.94,
       "high": 1.94,
       "low": 1.94,
