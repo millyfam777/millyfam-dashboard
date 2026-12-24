@@ -2,10 +2,10 @@
   "symbol": "EHGO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T19:23:33.570917",
+  "generated_at": "2026-12-23T19:33:31.788464",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 368,
+  "bar_count": 370,
   "candles": [
     {
       "time": "2026-12-22T05:35:00",
@@ -3684,8 +3684,28 @@
       "open": 3.4099,
       "high": 3.46,
       "low": 3.4,
-      "close": 3.4583,
-      "volume": 257
+      "close": 3.4524,
+      "volume": 274
+    },
+    {
+      "time": "2026-12-23T19:25:00",
+      "epoch": 1798071900,
+      "time_utc": "2026-12-24T00:25:00+00:00",
+      "open": 3.45,
+      "high": 3.46,
+      "low": 3.41,
+      "close": 3.42,
+      "volume": 117
+    },
+    {
+      "time": "2026-12-23T19:30:00",
+      "epoch": 1798072200,
+      "time_utc": "2026-12-24T00:30:00+00:00",
+      "open": 3.43,
+      "high": 3.53,
+      "low": 3.42,
+      "close": 3.46,
+      "volume": 54
     }
   ]
 }
