@@ -2,10 +2,10 @@
   "symbol": "SORA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:48:04.636554",
+  "generated_at": "2026-12-24T10:03:16.738080",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 123,
+  "bar_count": 126,
   "candles": [
     {
       "time": "2026-12-23T10:00:00",
@@ -1233,9 +1233,39 @@
       "time_utc": "2026-12-24T14:45:00+00:00",
       "open": 2.2,
       "high": 2.31,
-      "low": 2.2,
-      "close": 2.29,
-      "volume": 90
+      "low": 2.02,
+      "close": 2.24,
+      "volume": 102
+    },
+    {
+      "time": "2026-12-24T09:50:00",
+      "epoch": 1798123800,
+      "time_utc": "2026-12-24T14:50:00+00:00",
+      "open": 2.155,
+      "high": 2.16,
+      "low": 2.0718,
+      "close": 2.0718,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-24T09:55:00",
+      "epoch": 1798124100,
+      "time_utc": "2026-12-24T14:55:00+00:00",
+      "open": 2.0718,
+      "high": 2.0718,
+      "low": 1.79,
+      "close": 1.79,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-24T10:00:00",
+      "epoch": 1798124400,
+      "time_utc": "2026-12-24T15:00:00+00:00",
+      "open": 1.79,
+      "high": 1.79,
+      "low": 1.79,
+      "close": 1.79,
+      "volume": 0
     }
   ]
 }

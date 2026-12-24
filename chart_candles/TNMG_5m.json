@@ -2,10 +2,10 @@
   "symbol": "TNMG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:52:14.588164",
+  "generated_at": "2026-12-24T10:02:08.193081",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 131,
+  "bar_count": 133,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -1316,6 +1316,26 @@
       "low": 1.79,
       "close": 1.79,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:55:00",
+      "epoch": 1798124100,
+      "time_utc": "2026-12-24T14:55:00+00:00",
+      "open": 1.79,
+      "high": 1.79,
+      "low": 1.79,
+      "close": 1.79,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T10:00:00",
+      "epoch": 1798124400,
+      "time_utc": "2026-12-24T15:00:00+00:00",
+      "open": 1.67,
+      "high": 1.67,
+      "low": 1.67,
+      "close": 1.67,
+      "volume": 1
     }
   ]
 }

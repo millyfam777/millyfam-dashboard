@@ -2,10 +2,10 @@
   "symbol": "CABA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:53:08.969154",
+  "generated_at": "2026-12-24T09:57:35.127397",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 398,
+  "bar_count": 399,
   "candles": [
     {
       "time": "2026-12-22T21:00:00",
@@ -3983,9 +3983,19 @@
       "time_utc": "2026-12-24T14:50:00+00:00",
       "open": 0.4345,
       "high": 0.4346,
-      "low": 0.4281,
-      "close": 0.4324,
-      "volume": 1453
+      "low": 0.428,
+      "close": 0.4291,
+      "volume": 2577
+    },
+    {
+      "time": "2026-12-24T09:55:00",
+      "epoch": 1798124100,
+      "time_utc": "2026-12-24T14:55:00+00:00",
+      "open": 0.4291,
+      "high": 0.43,
+      "low": 0.4189,
+      "close": 0.4215,
+      "volume": 1265
     }
   ]
 }

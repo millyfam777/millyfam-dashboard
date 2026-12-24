@@ -2,10 +2,10 @@
   "symbol": "HCAC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:53:06.738322",
+  "generated_at": "2026-12-24T10:03:05.090799",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 216,
+  "bar_count": 218,
   "candles": [
     {
       "time": "2026-12-23T07:55:00",
@@ -2162,10 +2162,30 @@
       "epoch": 1798123800,
       "time_utc": "2026-12-24T14:50:00+00:00",
       "open": 6.9,
-      "high": 6.9,
-      "low": 6.9,
-      "close": 6.9,
-      "volume": 1
+      "high": 7.0,
+      "low": 6.8,
+      "close": 7.0,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-24T09:55:00",
+      "epoch": 1798124100,
+      "time_utc": "2026-12-24T14:55:00+00:00",
+      "open": 6.86,
+      "high": 7.0,
+      "low": 6.79,
+      "close": 6.79,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-24T10:00:00",
+      "epoch": 1798124400,
+      "time_utc": "2026-12-24T15:00:00+00:00",
+      "open": 6.74,
+      "high": 6.97,
+      "low": 6.74,
+      "close": 6.97,
+      "volume": 10
     }
   ]
 }
