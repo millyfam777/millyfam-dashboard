@@ -2,10 +2,10 @@
   "symbol": "HIHO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T19:13:31.347526",
+  "generated_at": "2026-12-23T19:23:31.341420",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 358,
+  "bar_count": 360,
   "candles": [
     {
       "time": "2026-12-22T05:25:00",
@@ -3585,7 +3585,27 @@
       "high": 0.9161,
       "low": 0.9106,
       "close": 0.9106,
-      "volume": 267
+      "volume": 368
+    },
+    {
+      "time": "2026-12-23T19:15:00",
+      "epoch": 1798071300,
+      "time_utc": "2026-12-24T00:15:00+00:00",
+      "open": 0.9106,
+      "high": 0.92,
+      "low": 0.9106,
+      "close": 0.9106,
+      "volume": 51
+    },
+    {
+      "time": "2026-12-23T19:20:00",
+      "epoch": 1798071600,
+      "time_utc": "2026-12-24T00:20:00+00:00",
+      "open": 0.9108,
+      "high": 0.92,
+      "low": 0.9106,
+      "close": 0.9184,
+      "volume": 66
     }
   ]
 }
