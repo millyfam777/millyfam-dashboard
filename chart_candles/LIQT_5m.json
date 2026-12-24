@@ -2,10 +2,10 @@
   "symbol": "LIQT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:02:15.267749",
+  "generated_at": "2026-12-24T10:12:28.109573",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 214,
+  "bar_count": 216,
   "candles": [
     {
       "time": "2026-12-23T04:00:00",
@@ -2146,6 +2146,26 @@
       "low": 0.329,
       "close": 0.329,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T10:05:00",
+      "epoch": 1798124700,
+      "time_utc": "2026-12-24T15:05:00+00:00",
+      "open": 0.329,
+      "high": 0.3346,
+      "low": 0.3235,
+      "close": 0.3236,
+      "volume": 112
+    },
+    {
+      "time": "2026-12-24T10:10:00",
+      "epoch": 1798125000,
+      "time_utc": "2026-12-24T15:10:00+00:00",
+      "open": 0.3236,
+      "high": 0.3236,
+      "low": 0.3235,
+      "close": 0.3235,
+      "volume": 114
     }
   ]
 }
