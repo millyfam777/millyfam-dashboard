@@ -2,10 +2,10 @@
   "symbol": "FTCI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T16:02:20.131470",
+  "generated_at": "2026-12-24T16:12:18.418345",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 286,
+  "bar_count": 288,
   "candles": [
     {
       "time": "2026-12-23T07:05:00",
@@ -2861,6 +2861,26 @@
       "time": "2026-12-24T16:00:00",
       "epoch": 1798146000,
       "time_utc": "2026-12-24T21:00:00+00:00",
+      "open": 0.8134,
+      "high": 0.8134,
+      "low": 0.8134,
+      "close": 0.8134,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T16:05:00",
+      "epoch": 1798146300,
+      "time_utc": "2026-12-24T21:05:00+00:00",
+      "open": 0.8134,
+      "high": 0.8134,
+      "low": 0.8134,
+      "close": 0.8134,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T16:10:00",
+      "epoch": 1798146600,
+      "time_utc": "2026-12-24T21:10:00+00:00",
       "open": 0.8134,
       "high": 0.8134,
       "low": 0.8134,
