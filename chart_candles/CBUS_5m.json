@@ -2,10 +2,10 @@
   "symbol": "CBUS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T13:13:13.203081",
+  "generated_at": "2026-12-24T13:23:10.192505",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 173,
+  "bar_count": 175,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -1733,9 +1733,29 @@
       "time_utc": "2026-12-24T18:10:00+00:00",
       "open": 0.6882,
       "high": 0.6914,
-      "low": 0.664,
-      "close": 0.664,
-      "volume": 42
+      "low": 0.66,
+      "close": 0.66,
+      "volume": 72
+    },
+    {
+      "time": "2026-12-24T13:15:00",
+      "epoch": 1798136100,
+      "time_utc": "2026-12-24T18:15:00+00:00",
+      "open": 0.6732,
+      "high": 0.6732,
+      "low": 0.66,
+      "close": 0.66,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-24T13:20:00",
+      "epoch": 1798136400,
+      "time_utc": "2026-12-24T18:20:00+00:00",
+      "open": 0.665,
+      "high": 0.665,
+      "low": 0.665,
+      "close": 0.665,
+      "volume": 1
     }
   ]
 }

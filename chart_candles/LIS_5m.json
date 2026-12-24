@@ -2,10 +2,10 @@
   "symbol": "LIS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T13:12:36.540225",
+  "generated_at": "2026-12-24T13:22:35.476917",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 442,
+  "bar_count": 444,
   "candles": [
     {
       "time": "2026-12-22T22:40:00",
@@ -4426,6 +4426,26 @@
       "low": 9.9,
       "close": 9.9,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T13:15:00",
+      "epoch": 1798136100,
+      "time_utc": "2026-12-24T18:15:00+00:00",
+      "open": 9.9,
+      "high": 9.9,
+      "low": 9.9,
+      "close": 9.9,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T13:20:00",
+      "epoch": 1798136400,
+      "time_utc": "2026-12-24T18:20:00+00:00",
+      "open": 9.75,
+      "high": 9.83,
+      "low": 9.75,
+      "close": 9.83,
+      "volume": 5
     }
   ]
 }
