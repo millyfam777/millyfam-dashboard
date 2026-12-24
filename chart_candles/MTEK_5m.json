@@ -2,10 +2,10 @@
   "symbol": "MTEK",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T15:12:04.697515",
+  "generated_at": "2026-12-24T15:22:04.782683",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 235,
+  "bar_count": 237,
   "candles": [
     {
       "time": "2026-12-23T06:10:00",
@@ -2355,6 +2355,26 @@
       "high": 2.78,
       "low": 2.78,
       "close": 2.78,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T15:15:00",
+      "epoch": 1798143300,
+      "time_utc": "2026-12-24T20:15:00+00:00",
+      "open": 2.71,
+      "high": 2.71,
+      "low": 2.71,
+      "close": 2.71,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-24T15:20:00",
+      "epoch": 1798143600,
+      "time_utc": "2026-12-24T20:20:00+00:00",
+      "open": 2.71,
+      "high": 2.71,
+      "low": 2.71,
+      "close": 2.71,
       "volume": 0
     }
   ]
