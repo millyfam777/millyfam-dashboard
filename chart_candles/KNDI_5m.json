@@ -2,10 +2,10 @@
   "symbol": "KNDI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:23:14.223755",
+  "generated_at": "2026-12-24T09:33:19.178762",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 274,
+  "bar_count": 276,
   "candles": [
     {
       "time": "2026-12-23T09:35:00",
@@ -2746,6 +2746,26 @@
       "low": 3.39,
       "close": 3.39,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:25:00",
+      "epoch": 1798122300,
+      "time_utc": "2026-12-24T14:25:00+00:00",
+      "open": 3.39,
+      "high": 3.39,
+      "low": 3.39,
+      "close": 3.39,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:30:00",
+      "epoch": 1798122600,
+      "time_utc": "2026-12-24T14:30:00+00:00",
+      "open": 2.96,
+      "high": 2.96,
+      "low": 2.96,
+      "close": 2.96,
+      "volume": 2
     }
   ]
 }

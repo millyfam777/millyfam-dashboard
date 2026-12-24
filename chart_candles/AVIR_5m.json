@@ -2,10 +2,10 @@
   "symbol": "AVIR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:22:42.977695",
+  "generated_at": "2026-12-24T09:32:35.342492",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 249,
+  "bar_count": 251,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -2496,6 +2496,26 @@
       "low": 4.28,
       "close": 4.28,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:25:00",
+      "epoch": 1798122300,
+      "time_utc": "2026-12-24T14:25:00+00:00",
+      "open": 4.28,
+      "high": 4.28,
+      "low": 4.28,
+      "close": 4.28,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:30:00",
+      "epoch": 1798122600,
+      "time_utc": "2026-12-24T14:30:00+00:00",
+      "open": 3.91,
+      "high": 3.91,
+      "low": 3.82,
+      "close": 3.87,
+      "volume": 37
     }
   ]
 }
