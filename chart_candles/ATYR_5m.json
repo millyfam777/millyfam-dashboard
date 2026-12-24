@@ -2,10 +2,10 @@
   "symbol": "ATYR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:13:09.384452",
+  "generated_at": "2026-12-24T10:22:27.040161",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 229,
+  "bar_count": 231,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -2293,9 +2293,29 @@
       "time_utc": "2026-12-24T15:10:00+00:00",
       "open": 6.09,
       "high": 6.14,
-      "low": 6.03,
+      "low": 5.92,
       "close": 6.05,
-      "volume": 44
+      "volume": 95
+    },
+    {
+      "time": "2026-12-24T10:15:00",
+      "epoch": 1798125300,
+      "time_utc": "2026-12-24T15:15:00+00:00",
+      "open": 5.91,
+      "high": 5.94,
+      "low": 5.85,
+      "close": 5.85,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-24T10:20:00",
+      "epoch": 1798125600,
+      "time_utc": "2026-12-24T15:20:00+00:00",
+      "open": 5.84,
+      "high": 5.85,
+      "low": 5.84,
+      "close": 5.84,
+      "volume": 11
     }
   ]
 }
