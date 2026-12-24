@@ -2,10 +2,10 @@
   "symbol": "AIFC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:32:38.576223",
+  "generated_at": "2026-12-24T10:37:48.102166",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 243,
+  "bar_count": 244,
   "candles": [
     {
       "time": "2026-12-23T06:15:00",
@@ -2433,9 +2433,19 @@
       "time_utc": "2026-12-24T15:30:00+00:00",
       "open": 2.74,
       "high": 2.76,
-      "low": 2.74,
-      "close": 2.76,
-      "volume": 5
+      "low": 2.665,
+      "close": 2.75,
+      "volume": 14
+    },
+    {
+      "time": "2026-12-24T10:35:00",
+      "epoch": 1798126500,
+      "time_utc": "2026-12-24T15:35:00+00:00",
+      "open": 2.75,
+      "high": 2.75,
+      "low": 2.75,
+      "close": 2.75,
+      "volume": 0
     }
   ]
 }

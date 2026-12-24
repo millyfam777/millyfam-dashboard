@@ -2,10 +2,10 @@
   "symbol": "PMA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:32:19.683429",
+  "generated_at": "2026-12-24T10:37:25.564320",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 136,
+  "bar_count": 137,
   "candles": [
     {
       "time": "2026-12-23T09:50:00",
@@ -1364,8 +1364,18 @@
       "open": 1.46,
       "high": 1.46,
       "low": 1.4406,
-      "close": 1.4406,
-      "volume": 6
+      "close": 1.4472,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-24T10:35:00",
+      "epoch": 1798126500,
+      "time_utc": "2026-12-24T15:35:00+00:00",
+      "open": 1.4472,
+      "high": 1.4472,
+      "low": 1.4472,
+      "close": 1.4472,
+      "volume": 0
     }
   ]
 }

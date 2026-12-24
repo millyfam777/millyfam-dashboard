@@ -2,10 +2,10 @@
   "symbol": "SPWR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:32:40.820655",
+  "generated_at": "2026-12-24T10:37:41.223544",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 378,
+  "bar_count": 379,
   "candles": [
     {
       "time": "2026-12-23T01:00:00",
@@ -3782,10 +3782,20 @@
       "epoch": 1798126200,
       "time_utc": "2026-12-24T15:30:00+00:00",
       "open": 6.54,
-      "high": 6.54,
-      "low": 6.54,
-      "close": 6.54,
-      "volume": 3
+      "high": 6.56,
+      "low": 6.525,
+      "close": 6.55,
+      "volume": 18
+    },
+    {
+      "time": "2026-12-24T10:35:00",
+      "epoch": 1798126500,
+      "time_utc": "2026-12-24T15:35:00+00:00",
+      "open": 6.6,
+      "high": 6.65,
+      "low": 6.474,
+      "close": 6.58,
+      "volume": 30
     }
   ]
 }

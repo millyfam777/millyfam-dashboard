@@ -2,10 +2,10 @@
   "symbol": "LIMN",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T10:33:19.024522",
+  "generated_at": "2026-12-24T10:38:05.960801",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 649,
+  "bar_count": 651,
   "candles": [
     {
       "time": "2026-12-23T08:36:00",
@@ -6494,8 +6494,28 @@
       "open": 5.6999,
       "high": 5.6999,
       "low": 5.5452,
-      "close": 5.6,
-      "volume": 38
+      "close": 5.69,
+      "volume": 55
+    },
+    {
+      "time": "2026-12-24T10:34:00",
+      "epoch": 1798126440,
+      "time_utc": "2026-12-24T15:34:00+00:00",
+      "open": 5.69,
+      "high": 5.69,
+      "low": 5.2901,
+      "close": 5.2973,
+      "volume": 89
+    },
+    {
+      "time": "2026-12-24T10:36:00",
+      "epoch": 1798126560,
+      "time_utc": "2026-12-24T15:36:00+00:00",
+      "open": 5.3104,
+      "high": 5.42,
+      "low": 5.07,
+      "close": 5.32,
+      "volume": 96
     }
   ]
 }
