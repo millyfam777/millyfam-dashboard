@@ -2,10 +2,10 @@
   "symbol": "HUMA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T14:22:46.696861",
+  "generated_at": "2026-12-24T14:32:45.404593",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 335,
+  "bar_count": 337,
   "candles": [
     {
       "time": "2026-12-23T01:10:00",
@@ -3356,6 +3356,26 @@
       "low": 0.525,
       "close": 0.525,
       "volume": 0
+    },
+    {
+      "time": "2026-12-24T14:25:00",
+      "epoch": 1798140300,
+      "time_utc": "2026-12-24T19:25:00+00:00",
+      "open": 0.525,
+      "high": 0.525,
+      "low": 0.525,
+      "close": 0.525,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-24T14:30:00",
+      "epoch": 1798140600,
+      "time_utc": "2026-12-24T19:30:00+00:00",
+      "open": 0.5249,
+      "high": 0.525,
+      "low": 0.5249,
+      "close": 0.525,
+      "volume": 9
     }
   ]
 }
