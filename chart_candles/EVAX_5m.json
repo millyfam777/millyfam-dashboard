@@ -2,10 +2,10 @@
   "symbol": "EVAX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T12:52:05.823011",
+  "generated_at": "2026-12-24T13:02:05.226403",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 255,
+  "bar_count": 257,
   "candles": [
     {
       "time": "2026-12-23T07:40:00",
@@ -2552,10 +2552,30 @@
       "epoch": 1798134600,
       "time_utc": "2026-12-24T17:50:00+00:00",
       "open": 2.18,
-      "high": 2.18,
+      "high": 2.19,
       "low": 2.18,
+      "close": 2.19,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-24T12:55:00",
+      "epoch": 1798134900,
+      "time_utc": "2026-12-24T17:55:00+00:00",
+      "open": 2.2,
+      "high": 2.2,
+      "low": 2.17,
       "close": 2.18,
-      "volume": 6
+      "volume": 21
+    },
+    {
+      "time": "2026-12-24T13:00:00",
+      "epoch": 1798135200,
+      "time_utc": "2026-12-24T18:00:00+00:00",
+      "open": 2.2,
+      "high": 2.2,
+      "low": 2.2,
+      "close": 2.2,
+      "volume": 11
     }
   ]
 }

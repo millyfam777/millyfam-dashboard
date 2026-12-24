@@ -2,10 +2,10 @@
   "symbol": "NUCL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T12:53:34.648014",
+  "generated_at": "2026-12-24T13:03:31.871480",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 306,
+  "bar_count": 308,
   "candles": [
     {
       "time": "2026-12-23T07:40:00",
@@ -3064,8 +3064,28 @@
       "open": 3.775,
       "high": 3.775,
       "low": 3.64,
-      "close": 3.665,
-      "volume": 1544
+      "close": 3.76,
+      "volume": 1810
+    },
+    {
+      "time": "2026-12-24T12:55:00",
+      "epoch": 1798134900,
+      "time_utc": "2026-12-24T17:55:00+00:00",
+      "open": 3.765,
+      "high": 3.7899,
+      "low": 3.53,
+      "close": 3.55,
+      "volume": 2969
+    },
+    {
+      "time": "2026-12-24T13:00:00",
+      "epoch": 1798135200,
+      "time_utc": "2026-12-24T18:00:00+00:00",
+      "open": 3.54,
+      "high": 3.68,
+      "low": 3.54,
+      "close": 3.6507,
+      "volume": 9701
     }
   ]
 }
