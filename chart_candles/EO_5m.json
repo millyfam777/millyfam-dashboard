@@ -2,10 +2,10 @@
   "symbol": "EO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T16:53:01.210109",
+  "generated_at": "2026-12-24T17:02:58.579094",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 198,
+  "bar_count": 199,
   "candles": [
     {
       "time": "2026-12-23T10:20:00",
@@ -1981,6 +1981,16 @@
       "time": "2026-12-24T16:50:00",
       "epoch": 1798149000,
       "time_utc": "2026-12-24T21:50:00+00:00",
+      "open": 0.85,
+      "high": 0.85,
+      "low": 0.85,
+      "close": 0.85,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T16:55:00",
+      "epoch": 1798149300,
+      "time_utc": "2026-12-24T21:55:00+00:00",
       "open": 0.85,
       "high": 0.85,
       "low": 0.85,
