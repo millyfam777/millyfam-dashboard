@@ -2,10 +2,10 @@
   "symbol": "CHAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T15:42:22.721966",
+  "generated_at": "2026-12-24T15:52:24.036299",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 263,
+  "bar_count": 265,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -2631,6 +2631,26 @@
       "time": "2026-12-24T15:40:00",
       "epoch": 1798144800,
       "time_utc": "2026-12-24T20:40:00+00:00",
+      "open": 1.6,
+      "high": 1.6,
+      "low": 1.6,
+      "close": 1.6,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-24T15:45:00",
+      "epoch": 1798145100,
+      "time_utc": "2026-12-24T20:45:00+00:00",
+      "open": 1.6,
+      "high": 1.6,
+      "low": 1.6,
+      "close": 1.6,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T15:50:00",
+      "epoch": 1798145400,
+      "time_utc": "2026-12-24T20:50:00+00:00",
       "open": 1.6,
       "high": 1.6,
       "low": 1.6,
