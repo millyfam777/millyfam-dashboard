@@ -2,10 +2,10 @@
   "symbol": "PMAX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T14:43:46.595941",
+  "generated_at": "2026-12-24T14:53:43.647458",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 489,
+  "bar_count": 491,
   "candles": [
     {
       "time": "2026-12-22T21:00:00",
@@ -4896,6 +4896,26 @@
       "low": 0.77,
       "close": 0.77,
       "volume": 34
+    },
+    {
+      "time": "2026-12-24T14:45:00",
+      "epoch": 1798141500,
+      "time_utc": "2026-12-24T19:45:00+00:00",
+      "open": 0.7656,
+      "high": 0.7723,
+      "low": 0.7656,
+      "close": 0.7701,
+      "volume": 37
+    },
+    {
+      "time": "2026-12-24T14:50:00",
+      "epoch": 1798141800,
+      "time_utc": "2026-12-24T19:50:00+00:00",
+      "open": 0.77,
+      "high": 0.77,
+      "low": 0.77,
+      "close": 0.77,
+      "volume": 3
     }
   ]
 }
