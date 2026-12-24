@@ -2,10 +2,10 @@
   "symbol": "SWRD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T12:32:13.625491",
+  "generated_at": "2026-12-24T12:42:13.066689",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 163,
+  "bar_count": 165,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -1632,10 +1632,30 @@
       "epoch": 1798133400,
       "time_utc": "2026-12-24T17:30:00+00:00",
       "open": 2.93,
-      "high": 2.93,
+      "high": 2.99,
+      "low": 2.925,
+      "close": 2.94,
+      "volume": 15
+    },
+    {
+      "time": "2026-12-24T12:35:00",
+      "epoch": 1798133700,
+      "time_utc": "2026-12-24T17:35:00+00:00",
+      "open": 2.94,
+      "high": 2.97,
+      "low": 2.935,
+      "close": 2.96,
+      "volume": 13
+    },
+    {
+      "time": "2026-12-24T12:40:00",
+      "epoch": 1798134000,
+      "time_utc": "2026-12-24T17:40:00+00:00",
+      "open": 2.935,
+      "high": 2.96,
       "low": 2.93,
       "close": 2.93,
-      "volume": 5
+      "volume": 6
     }
   ]
 }

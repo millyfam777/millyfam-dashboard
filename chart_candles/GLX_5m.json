@@ -2,10 +2,10 @@
   "symbol": "GLX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T12:32:16.035026",
+  "generated_at": "2026-12-24T12:42:15.275336",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 161,
+  "bar_count": 163,
   "candles": [
     {
       "time": "2026-12-23T09:40:00",
@@ -1615,6 +1615,26 @@
       "high": 1.96,
       "low": 1.96,
       "close": 1.96,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T12:35:00",
+      "epoch": 1798133700,
+      "time_utc": "2026-12-24T17:35:00+00:00",
+      "open": 1.9301,
+      "high": 1.9301,
+      "low": 1.9301,
+      "close": 1.9301,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-24T12:40:00",
+      "epoch": 1798134000,
+      "time_utc": "2026-12-24T17:40:00+00:00",
+      "open": 1.9301,
+      "high": 1.9301,
+      "low": 1.9301,
+      "close": 1.9301,
       "volume": 0
     }
   ]

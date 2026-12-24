@@ -2,10 +2,10 @@
   "symbol": "MAAS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T12:33:23.628361",
+  "generated_at": "2026-12-24T12:43:17.545291",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 163,
+  "bar_count": 165,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -1634,8 +1634,28 @@
       "open": 25.43,
       "high": 25.65,
       "low": 25.42,
-      "close": 25.65,
-      "volume": 42
+      "close": 25.61,
+      "volume": 44
+    },
+    {
+      "time": "2026-12-24T12:35:00",
+      "epoch": 1798133700,
+      "time_utc": "2026-12-24T17:35:00+00:00",
+      "open": 25.6,
+      "high": 25.71,
+      "low": 25.5,
+      "close": 25.59,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-24T12:40:00",
+      "epoch": 1798134000,
+      "time_utc": "2026-12-24T17:40:00+00:00",
+      "open": 25.83,
+      "high": 25.83,
+      "low": 24.9,
+      "close": 25.18,
+      "volume": 180
     }
   ]
 }
