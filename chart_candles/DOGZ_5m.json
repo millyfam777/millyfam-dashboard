@@ -2,10 +2,10 @@
   "symbol": "DOGZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T19:53:40.865831",
+  "generated_at": "2026-12-23T19:58:41.780480",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 551,
+  "bar_count": 552,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -5516,6 +5516,16 @@
       "low": 0.8581,
       "close": 0.8581,
       "volume": 0
+    },
+    {
+      "time": "2026-12-23T19:55:00",
+      "epoch": 1798073700,
+      "time_utc": "2026-12-24T00:55:00+00:00",
+      "open": 0.8315,
+      "high": 0.841,
+      "low": 0.8101,
+      "close": 0.8101,
+      "volume": 31
     }
   ]
 }
