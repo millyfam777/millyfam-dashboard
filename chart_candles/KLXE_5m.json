@@ -2,10 +2,10 @@
   "symbol": "KLXE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-23T19:33:34.068420",
+  "generated_at": "2026-12-23T19:43:39.410202",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 547,
+  "bar_count": 549,
   "candles": [
     {
       "time": "2026-12-21T21:00:00",
@@ -5471,10 +5471,30 @@
       "time": "2026-12-23T19:30:00",
       "epoch": 1798072200,
       "time_utc": "2026-12-24T00:30:00+00:00",
-      "open": 1.07,
-      "high": 1.07,
-      "low": 1.07,
-      "close": 1.07,
+      "open": 1.09,
+      "high": 1.09,
+      "low": 1.09,
+      "close": 1.09,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-23T19:35:00",
+      "epoch": 1798072500,
+      "time_utc": "2026-12-24T00:35:00+00:00",
+      "open": 1.09,
+      "high": 1.09,
+      "low": 1.09,
+      "close": 1.09,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-23T19:40:00",
+      "epoch": 1798072800,
+      "time_utc": "2026-12-24T00:40:00+00:00",
+      "open": 1.09,
+      "high": 1.09,
+      "low": 1.09,
+      "close": 1.09,
       "volume": 0
     }
   ]
