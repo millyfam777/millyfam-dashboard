@@ -2,10 +2,10 @@
   "symbol": "RLMD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:02:46.004773",
+  "generated_at": "2026-12-24T09:13:09.421094",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 266,
+  "bar_count": 268,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -2661,11 +2661,31 @@
       "time": "2026-12-24T09:00:00",
       "epoch": 1798120800,
       "time_utc": "2026-12-24T14:00:00+00:00",
-      "open": 3.7619,
-      "high": 3.7619,
-      "low": 3.7619,
-      "close": 3.7619,
-      "volume": 0
+      "open": 3.78,
+      "high": 3.8,
+      "low": 3.78,
+      "close": 3.8,
+      "volume": 30
+    },
+    {
+      "time": "2026-12-24T09:05:00",
+      "epoch": 1798121100,
+      "time_utc": "2026-12-24T14:05:00+00:00",
+      "open": 3.8,
+      "high": 3.81,
+      "low": 3.8,
+      "close": 3.81,
+      "volume": 8
+    },
+    {
+      "time": "2026-12-24T09:10:00",
+      "epoch": 1798121400,
+      "time_utc": "2026-12-24T14:10:00+00:00",
+      "open": 3.84,
+      "high": 3.84,
+      "low": 3.8,
+      "close": 3.8312,
+      "volume": 179
     }
   ]
 }

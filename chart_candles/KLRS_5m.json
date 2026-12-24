@@ -2,10 +2,10 @@
   "symbol": "KLRS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:03:01.528782",
+  "generated_at": "2026-12-24T09:13:07.003970",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 271,
+  "bar_count": 273,
   "candles": [
     {
       "time": "2026-12-23T09:30:00",
@@ -2711,6 +2711,26 @@
       "time": "2026-12-24T09:00:00",
       "epoch": 1798120800,
       "time_utc": "2026-12-24T14:00:00+00:00",
+      "open": 1.17,
+      "high": 1.17,
+      "low": 1.17,
+      "close": 1.17,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:05:00",
+      "epoch": 1798121100,
+      "time_utc": "2026-12-24T14:05:00+00:00",
+      "open": 1.17,
+      "high": 1.17,
+      "low": 1.17,
+      "close": 1.17,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:10:00",
+      "epoch": 1798121400,
+      "time_utc": "2026-12-24T14:10:00+00:00",
       "open": 1.17,
       "high": 1.17,
       "low": 1.17,

@@ -2,10 +2,10 @@
   "symbol": "BITH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:02:50.419749",
+  "generated_at": "2026-12-24T09:12:52.981517",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 204,
+  "bar_count": 206,
   "candles": [
     {
       "time": "2026-12-23T06:15:00",
@@ -2041,6 +2041,26 @@
       "time": "2026-12-24T09:00:00",
       "epoch": 1798120800,
       "time_utc": "2026-12-24T14:00:00+00:00",
+      "open": 45.0,
+      "high": 45.0,
+      "low": 45.0,
+      "close": 45.0,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:05:00",
+      "epoch": 1798121100,
+      "time_utc": "2026-12-24T14:05:00+00:00",
+      "open": 45.0,
+      "high": 45.0,
+      "low": 45.0,
+      "close": 45.0,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-24T09:10:00",
+      "epoch": 1798121400,
+      "time_utc": "2026-12-24T14:10:00+00:00",
       "open": 45.0,
       "high": 45.0,
       "low": 45.0,

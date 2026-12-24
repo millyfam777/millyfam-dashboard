@@ -2,10 +2,10 @@
   "symbol": "AXG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-24T09:02:43.769460",
+  "generated_at": "2026-12-24T09:07:12.357287",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 270,
+  "bar_count": 271,
   "candles": [
     {
       "time": "2026-12-23T06:40:00",
@@ -2703,9 +2703,19 @@
       "time_utc": "2026-12-24T14:00:00+00:00",
       "open": 0.57,
       "high": 0.58,
-      "low": 0.5651,
-      "close": 0.5651,
-      "volume": 223
+      "low": 0.5618,
+      "close": 0.5618,
+      "volume": 378
+    },
+    {
+      "time": "2026-12-24T09:05:00",
+      "epoch": 1798121100,
+      "time_utc": "2026-12-24T14:05:00+00:00",
+      "open": 0.5611,
+      "high": 0.5611,
+      "low": 0.53,
+      "close": 0.5394,
+      "volume": 2302
     }
   ]
 }
