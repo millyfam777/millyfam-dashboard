@@ -2,10 +2,10 @@
   "symbol": "UAMY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T08:52:09.994266",
+  "generated_at": "2026-12-28T09:02:13.850820",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 383,
+  "bar_count": 385,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3832,10 +3832,30 @@
       "epoch": 1798465800,
       "time_utc": "2026-12-28T13:50:00+00:00",
       "open": 2.97,
-      "high": 2.97,
-      "low": 2.97,
-      "close": 2.97,
-      "volume": 20
+      "high": 2.98,
+      "low": 2.9501,
+      "close": 2.9719,
+      "volume": 67
+    },
+    {
+      "time": "2026-12-28T08:55:00",
+      "epoch": 1798466100,
+      "time_utc": "2026-12-28T13:55:00+00:00",
+      "open": 2.9719,
+      "high": 2.9794,
+      "low": 2.9584,
+      "close": 2.96,
+      "volume": 130
+    },
+    {
+      "time": "2026-12-28T09:00:00",
+      "epoch": 1798466400,
+      "time_utc": "2026-12-28T14:00:00+00:00",
+      "open": 2.96,
+      "high": 2.96,
+      "low": 2.95,
+      "close": 2.96,
+      "volume": 18
     }
   ]
 }
