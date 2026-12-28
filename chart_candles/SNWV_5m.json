@@ -2,10 +2,10 @@
   "symbol": "SNWV",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T16:13:18.358614",
+  "generated_at": "2026-12-28T16:23:15.786485",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 171,
+  "bar_count": 173,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1712,10 +1712,30 @@
       "epoch": 1798492200,
       "time_utc": "2026-12-28T21:10:00+00:00",
       "open": 1.25,
-      "high": 1.25,
+      "high": 1.29,
       "low": 1.25,
-      "close": 1.25,
-      "volume": 10
+      "close": 1.29,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-28T16:15:00",
+      "epoch": 1798492500,
+      "time_utc": "2026-12-28T21:15:00+00:00",
+      "open": 1.29,
+      "high": 1.29,
+      "low": 1.27,
+      "close": 1.27,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-28T16:20:00",
+      "epoch": 1798492800,
+      "time_utc": "2026-12-28T21:20:00+00:00",
+      "open": 1.2,
+      "high": 1.2,
+      "low": 1.2,
+      "close": 1.2,
+      "volume": 15
     }
   ]
 }
