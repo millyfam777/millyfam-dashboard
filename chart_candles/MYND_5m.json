@@ -2,10 +2,10 @@
   "symbol": "MYND",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T17:12:16.632215",
+  "generated_at": "2026-12-28T17:22:16.591686",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 483,
+  "bar_count": 485,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -4836,6 +4836,26 @@
       "low": 1.55,
       "close": 1.55,
       "volume": 18
+    },
+    {
+      "time": "2026-12-28T17:15:00",
+      "epoch": 1798496100,
+      "time_utc": "2026-12-28T22:15:00+00:00",
+      "open": 1.535,
+      "high": 1.535,
+      "low": 1.535,
+      "close": 1.535,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-28T17:20:00",
+      "epoch": 1798496400,
+      "time_utc": "2026-12-28T22:20:00+00:00",
+      "open": 1.535,
+      "high": 1.535,
+      "low": 1.535,
+      "close": 1.535,
+      "volume": 0
     }
   ]
 }
