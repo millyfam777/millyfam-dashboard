@@ -2,10 +2,10 @@
   "symbol": "IHRT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:22:38.249799",
+  "generated_at": "2026-12-28T07:32:36.633911",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 242,
+  "bar_count": 244,
   "candles": [
     {
       "time": "2026-12-24T07:15:00",
@@ -2421,6 +2421,26 @@
       "time": "2026-12-28T07:20:00",
       "epoch": 1798460400,
       "time_utc": "2026-12-28T12:20:00+00:00",
+      "open": 0.4396,
+      "high": 0.4396,
+      "low": 0.4396,
+      "close": 0.4396,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:25:00",
+      "epoch": 1798460700,
+      "time_utc": "2026-12-28T12:25:00+00:00",
+      "open": 0.4396,
+      "high": 0.4396,
+      "low": 0.4396,
+      "close": 0.4396,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:30:00",
+      "epoch": 1798461000,
+      "time_utc": "2026-12-28T12:30:00+00:00",
       "open": 0.4396,
       "high": 0.4396,
       "low": 0.4396,

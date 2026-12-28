@@ -2,10 +2,10 @@
   "symbol": "OMSW",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:22:51.777650",
+  "generated_at": "2026-12-28T07:33:08.489289",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 365,
+  "bar_count": 367,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3653,9 +3653,29 @@
       "time_utc": "2026-12-28T12:20:00+00:00",
       "open": 0.0362,
       "high": 0.0362,
-      "low": 0.0356,
-      "close": 0.0358,
-      "volume": 1475
+      "low": 0.0355,
+      "close": 0.0355,
+      "volume": 2879
+    },
+    {
+      "time": "2026-12-28T07:25:00",
+      "epoch": 1798460700,
+      "time_utc": "2026-12-28T12:25:00+00:00",
+      "open": 0.0355,
+      "high": 0.0359,
+      "low": 0.0353,
+      "close": 0.0353,
+      "volume": 4821
+    },
+    {
+      "time": "2026-12-28T07:30:00",
+      "epoch": 1798461000,
+      "time_utc": "2026-12-28T12:30:00+00:00",
+      "open": 0.0355,
+      "high": 0.036,
+      "low": 0.0352,
+      "close": 0.0355,
+      "volume": 2953
     }
   ]
 }

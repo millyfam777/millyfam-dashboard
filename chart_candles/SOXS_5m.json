@@ -2,10 +2,10 @@
   "symbol": "SOXS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:22:19.400386",
+  "generated_at": "2026-12-28T07:32:05.025029",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 365,
+  "bar_count": 367,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3653,9 +3653,29 @@
       "time_utc": "2026-12-28T12:20:00+00:00",
       "open": 40.23,
       "high": 40.23,
-      "low": 40.12,
-      "close": 40.18,
-      "volume": 532
+      "low": 40.01,
+      "close": 40.11,
+      "volume": 1476
+    },
+    {
+      "time": "2026-12-28T07:25:00",
+      "epoch": 1798460700,
+      "time_utc": "2026-12-28T12:25:00+00:00",
+      "open": 40.12,
+      "high": 40.17,
+      "low": 40.07,
+      "close": 40.14,
+      "volume": 738
+    },
+    {
+      "time": "2026-12-28T07:30:00",
+      "epoch": 1798461000,
+      "time_utc": "2026-12-28T12:30:00+00:00",
+      "open": 40.13,
+      "high": 40.13,
+      "low": 40.01,
+      "close": 40.02,
+      "volume": 695
     }
   ]
 }
