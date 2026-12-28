@@ -2,10 +2,10 @@
   "symbol": "GFUZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T14:32:13.005867",
+  "generated_at": "2026-12-28T14:42:05.323691",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 420,
+  "bar_count": 422,
   "candles": [
     {
       "time": "2026-12-23T23:35:00",
@@ -4204,8 +4204,28 @@
       "open": 5.56,
       "high": 5.65,
       "low": 5.56,
-      "close": 5.65,
-      "volume": 13
+      "close": 5.64,
+      "volume": 17
+    },
+    {
+      "time": "2026-12-28T14:35:00",
+      "epoch": 1798486500,
+      "time_utc": "2026-12-28T19:35:00+00:00",
+      "open": 5.65,
+      "high": 5.72,
+      "low": 5.64,
+      "close": 5.72,
+      "volume": 24
+    },
+    {
+      "time": "2026-12-28T14:40:00",
+      "epoch": 1798486800,
+      "time_utc": "2026-12-28T19:40:00+00:00",
+      "open": 5.64,
+      "high": 5.64,
+      "low": 5.64,
+      "close": 5.64,
+      "volume": 7
     }
   ]
 }

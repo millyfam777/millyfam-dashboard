@@ -2,10 +2,10 @@
   "symbol": "CSAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T14:32:50.120422",
+  "generated_at": "2026-12-28T14:42:39.411345",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 451,
+  "bar_count": 453,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -4514,8 +4514,28 @@
       "open": 2.6913,
       "high": 2.7199,
       "low": 2.68,
-      "close": 2.6806,
-      "volume": 31
+      "close": 2.71,
+      "volume": 34
+    },
+    {
+      "time": "2026-12-28T14:35:00",
+      "epoch": 1798486500,
+      "time_utc": "2026-12-28T19:35:00+00:00",
+      "open": 2.72,
+      "high": 2.72,
+      "low": 2.6926,
+      "close": 2.6926,
+      "volume": 81
+    },
+    {
+      "time": "2026-12-28T14:40:00",
+      "epoch": 1798486800,
+      "time_utc": "2026-12-28T19:40:00+00:00",
+      "open": 2.68,
+      "high": 2.68,
+      "low": 2.65,
+      "close": 2.6699,
+      "volume": 118
     }
   ]
 }
