@@ -2,10 +2,10 @@
   "symbol": "VRSN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:43:18.154332",
+  "generated_at": "2026-12-28T05:48:14.277525",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 202,
+  "bar_count": 203,
   "candles": [
     {
       "time": "2026-12-24T08:35:00",
@@ -2026,6 +2026,16 @@
       "low": 355.29,
       "close": 355.29,
       "volume": 2
+    },
+    {
+      "time": "2026-12-28T05:45:00",
+      "epoch": 1798454700,
+      "time_utc": "2026-12-28T10:45:00+00:00",
+      "open": 354.71,
+      "high": 354.71,
+      "low": 354.71,
+      "close": 354.71,
+      "volume": 3
     }
   ]
 }

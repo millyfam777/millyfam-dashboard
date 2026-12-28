@@ -2,10 +2,10 @@
   "symbol": "DYAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:43:06.674468",
+  "generated_at": "2026-12-28T05:53:05.867603",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 141,
+  "bar_count": 143,
   "candles": [
     {
       "time": "2026-12-24T05:45:00",
@@ -1411,6 +1411,26 @@
       "time": "2026-12-28T05:40:00",
       "epoch": 1798454400,
       "time_utc": "2026-12-28T10:40:00+00:00",
+      "open": 0.2972,
+      "high": 0.2972,
+      "low": 0.2972,
+      "close": 0.2972,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T05:45:00",
+      "epoch": 1798454700,
+      "time_utc": "2026-12-28T10:45:00+00:00",
+      "open": 0.2972,
+      "high": 0.2972,
+      "low": 0.2972,
+      "close": 0.2972,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T05:50:00",
+      "epoch": 1798455000,
+      "time_utc": "2026-12-28T10:50:00+00:00",
       "open": 0.2972,
       "high": 0.2972,
       "low": 0.2972,
