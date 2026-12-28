@@ -2,10 +2,10 @@
   "symbol": "VEEE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T13:12:53.295902",
+  "generated_at": "2026-12-28T13:22:27.366915",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 193,
+  "bar_count": 195,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1933,9 +1933,29 @@
       "time_utc": "2026-12-28T18:10:00+00:00",
       "open": 7.49,
       "high": 7.49,
-      "low": 7.41,
-      "close": 7.41,
-      "volume": 11
+      "low": 7.3,
+      "close": 7.35,
+      "volume": 37
+    },
+    {
+      "time": "2026-12-28T13:15:00",
+      "epoch": 1798481700,
+      "time_utc": "2026-12-28T18:15:00+00:00",
+      "open": 7.33,
+      "high": 7.39,
+      "low": 7.28,
+      "close": 7.39,
+      "volume": 52
+    },
+    {
+      "time": "2026-12-28T13:20:00",
+      "epoch": 1798482000,
+      "time_utc": "2026-12-28T18:20:00+00:00",
+      "open": 7.45,
+      "high": 7.45,
+      "low": 7.45,
+      "close": 7.45,
+      "volume": 4
     }
   ]
 }
