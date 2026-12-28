@@ -2,10 +2,10 @@
   "symbol": "CRMX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T13:03:26.822055",
+  "generated_at": "2026-12-28T13:13:27.451394",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 433,
+  "bar_count": 435,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -4334,8 +4334,28 @@
       "open": 2.975,
       "high": 2.999,
       "low": 2.9202,
-      "close": 2.95,
-      "volume": 367
+      "close": 2.955,
+      "volume": 520
+    },
+    {
+      "time": "2026-12-28T13:05:00",
+      "epoch": 1798481100,
+      "time_utc": "2026-12-28T18:05:00+00:00",
+      "open": 2.95,
+      "high": 3.07,
+      "low": 2.95,
+      "close": 3.045,
+      "volume": 589
+    },
+    {
+      "time": "2026-12-28T13:10:00",
+      "epoch": 1798481400,
+      "time_utc": "2026-12-28T18:10:00+00:00",
+      "open": 3.04,
+      "high": 3.0599,
+      "low": 3.01,
+      "close": 3.01,
+      "volume": 183
     }
   ]
 }

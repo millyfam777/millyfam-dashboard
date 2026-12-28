@@ -2,10 +2,10 @@
   "symbol": "AZIO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T13:02:23.994645",
+  "generated_at": "2026-12-28T13:12:21.295772",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 158,
+  "bar_count": 160,
   "candles": [
     {
       "time": "2026-12-24T09:05:00",
@@ -1584,8 +1584,28 @@
       "open": 0.3749,
       "high": 0.375,
       "low": 0.3717,
-      "close": 0.3728,
-      "volume": 66
+      "close": 0.3745,
+      "volume": 160
+    },
+    {
+      "time": "2026-12-28T13:05:00",
+      "epoch": 1798481100,
+      "time_utc": "2026-12-28T18:05:00+00:00",
+      "open": 0.3719,
+      "high": 0.375,
+      "low": 0.3662,
+      "close": 0.3662,
+      "volume": 260
+    },
+    {
+      "time": "2026-12-28T13:10:00",
+      "epoch": 1798481400,
+      "time_utc": "2026-12-28T18:10:00+00:00",
+      "open": 0.3679,
+      "high": 0.3681,
+      "low": 0.35,
+      "close": 0.3593,
+      "volume": 806
     }
   ]
 }
