@@ -2,10 +2,10 @@
   "symbol": "TMDE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T16:43:01.524692",
+  "generated_at": "2026-12-28T16:53:01.851541",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 477,
+  "bar_count": 479,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -4772,10 +4772,30 @@
       "epoch": 1798494000,
       "time_utc": "2026-12-28T21:40:00+00:00",
       "open": 0.6649,
-      "high": 0.665,
+      "high": 0.6712,
       "low": 0.6588,
-      "close": 0.6635,
-      "volume": 71
+      "close": 0.6712,
+      "volume": 80
+    },
+    {
+      "time": "2026-12-28T16:45:00",
+      "epoch": 1798494300,
+      "time_utc": "2026-12-28T21:45:00+00:00",
+      "open": 0.6696,
+      "high": 0.6737,
+      "low": 0.6696,
+      "close": 0.6737,
+      "volume": 54
+    },
+    {
+      "time": "2026-12-28T16:50:00",
+      "epoch": 1798494600,
+      "time_utc": "2026-12-28T21:50:00+00:00",
+      "open": 0.6707,
+      "high": 0.6715,
+      "low": 0.6661,
+      "close": 0.6677,
+      "volume": 36
     }
   ]
 }

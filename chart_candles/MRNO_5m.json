@@ -2,10 +2,10 @@
   "symbol": "MRNO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T16:42:59.260098",
+  "generated_at": "2026-12-28T16:52:59.559705",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 465,
+  "bar_count": 467,
   "candles": [
     {
       "time": "2026-12-23T21:25:00",
@@ -4653,9 +4653,29 @@
       "time_utc": "2026-12-28T21:40:00+00:00",
       "open": 0.2088,
       "high": 0.2089,
-      "low": 0.2031,
-      "close": 0.2031,
-      "volume": 291
+      "low": 0.2015,
+      "close": 0.2025,
+      "volume": 352
+    },
+    {
+      "time": "2026-12-28T16:45:00",
+      "epoch": 1798494300,
+      "time_utc": "2026-12-28T21:45:00+00:00",
+      "open": 0.2025,
+      "high": 0.2076,
+      "low": 0.2015,
+      "close": 0.2075,
+      "volume": 357
+    },
+    {
+      "time": "2026-12-28T16:50:00",
+      "epoch": 1798494600,
+      "time_utc": "2026-12-28T21:50:00+00:00",
+      "open": 0.2074,
+      "high": 0.2075,
+      "low": 0.2064,
+      "close": 0.2075,
+      "volume": 68
     }
   ]
 }
