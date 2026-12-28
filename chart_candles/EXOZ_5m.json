@@ -2,10 +2,10 @@
   "symbol": "EXOZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:52:55.236293",
+  "generated_at": "2026-12-28T10:02:33.823210",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 92,
+  "bar_count": 94,
   "candles": [
     {
       "time": "2026-12-24T09:45:00",
@@ -926,6 +926,26 @@
       "low": 2.71,
       "close": 2.71,
       "volume": 2
+    },
+    {
+      "time": "2026-12-28T09:55:00",
+      "epoch": 1798469700,
+      "time_utc": "2026-12-28T14:55:00+00:00",
+      "open": 2.71,
+      "high": 2.71,
+      "low": 2.71,
+      "close": 2.71,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T10:00:00",
+      "epoch": 1798470000,
+      "time_utc": "2026-12-28T15:00:00+00:00",
+      "open": 2.71,
+      "high": 2.71,
+      "low": 2.71,
+      "close": 2.71,
+      "volume": 0
     }
   ]
 }

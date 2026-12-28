@@ -2,10 +2,10 @@
   "symbol": "HTCO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:52:27.624113",
+  "generated_at": "2026-12-28T10:02:54.055606",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 161,
+  "bar_count": 163,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1615,7 +1615,27 @@
       "high": 1.2899,
       "low": 1.23,
       "close": 1.25,
-      "volume": 42
+      "volume": 51
+    },
+    {
+      "time": "2026-12-28T09:55:00",
+      "epoch": 1798469700,
+      "time_utc": "2026-12-28T14:55:00+00:00",
+      "open": 1.23,
+      "high": 1.235,
+      "low": 1.2,
+      "close": 1.22,
+      "volume": 58
+    },
+    {
+      "time": "2026-12-28T10:00:00",
+      "epoch": 1798470000,
+      "time_utc": "2026-12-28T15:00:00+00:00",
+      "open": 1.225,
+      "high": 1.225,
+      "low": 1.225,
+      "close": 1.225,
+      "volume": 5
     }
   ]
 }
