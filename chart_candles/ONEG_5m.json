@@ -2,10 +2,10 @@
   "symbol": "ONEG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:12:07.588066",
+  "generated_at": "2026-12-28T10:17:06.415436",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 151,
+  "bar_count": 152,
   "candles": [
     {
       "time": "2026-12-24T05:35:00",
@@ -1511,11 +1511,21 @@
       "time": "2026-12-28T10:10:00",
       "epoch": 1798470600,
       "time_utc": "2026-12-28T15:10:00+00:00",
-      "open": 0.9699,
-      "high": 0.9699,
-      "low": 0.9699,
-      "close": 0.9699,
-      "volume": 0
+      "open": 0.9152,
+      "high": 0.9152,
+      "low": 0.9152,
+      "close": 0.9152,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-28T10:15:00",
+      "epoch": 1798470900,
+      "time_utc": "2026-12-28T15:15:00+00:00",
+      "open": 0.8986,
+      "high": 0.8986,
+      "low": 0.8986,
+      "close": 0.8986,
+      "volume": 6
     }
   ]
 }

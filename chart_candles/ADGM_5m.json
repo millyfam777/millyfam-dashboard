@@ -2,10 +2,10 @@
   "symbol": "ADGM",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:12:12.258233",
+  "generated_at": "2026-12-28T10:22:23.771878",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 241,
+  "bar_count": 243,
   "candles": [
     {
       "time": "2026-12-24T00:10:00",
@@ -2411,6 +2411,26 @@
       "time": "2026-12-28T10:10:00",
       "epoch": 1798470600,
       "time_utc": "2026-12-28T15:10:00+00:00",
+      "open": 1.16,
+      "high": 1.16,
+      "low": 1.16,
+      "close": 1.16,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T10:15:00",
+      "epoch": 1798470900,
+      "time_utc": "2026-12-28T15:15:00+00:00",
+      "open": 1.16,
+      "high": 1.16,
+      "low": 1.16,
+      "close": 1.16,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T10:20:00",
+      "epoch": 1798471200,
+      "time_utc": "2026-12-28T15:20:00+00:00",
       "open": 1.16,
       "high": 1.16,
       "low": 1.16,
