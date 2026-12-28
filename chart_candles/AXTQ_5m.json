@@ -2,10 +2,10 @@
   "symbol": "AXTQ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:02:53.438151",
+  "generated_at": "2026-12-28T05:12:54.863499",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 337,
+  "bar_count": 339,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3371,10 +3371,30 @@
       "time": "2026-12-28T05:00:00",
       "epoch": 1798452000,
       "time_utc": "2026-12-28T10:00:00+00:00",
-      "open": 28.26,
-      "high": 28.26,
-      "low": 28.26,
-      "close": 28.26,
+      "open": 28.24,
+      "high": 28.24,
+      "low": 28.24,
+      "close": 28.24,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-28T05:05:00",
+      "epoch": 1798452300,
+      "time_utc": "2026-12-28T10:05:00+00:00",
+      "open": 28.24,
+      "high": 28.24,
+      "low": 28.24,
+      "close": 28.24,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T05:10:00",
+      "epoch": 1798452600,
+      "time_utc": "2026-12-28T10:10:00+00:00",
+      "open": 28.24,
+      "high": 28.24,
+      "low": 28.24,
+      "close": 28.24,
       "volume": 0
     }
   ]

@@ -2,10 +2,10 @@
   "symbol": "SNDQ",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:02:14.530564",
+  "generated_at": "2026-12-28T05:07:08.304936",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 842,
+  "bar_count": 844,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -8421,11 +8421,31 @@
       "time": "2026-12-28T05:02:00",
       "epoch": 1798452120,
       "time_utc": "2026-12-28T10:02:00+00:00",
-      "open": 27.84,
-      "high": 27.84,
-      "low": 27.84,
-      "close": 27.84,
-      "volume": 0
+      "open": 27.81,
+      "high": 27.81,
+      "low": 27.72,
+      "close": 27.72,
+      "volume": 16
+    },
+    {
+      "time": "2026-12-28T05:04:00",
+      "epoch": 1798452240,
+      "time_utc": "2026-12-28T10:04:00+00:00",
+      "open": 27.72,
+      "high": 27.79,
+      "low": 27.72,
+      "close": 27.76,
+      "volume": 23
+    },
+    {
+      "time": "2026-12-28T05:06:00",
+      "epoch": 1798452360,
+      "time_utc": "2026-12-28T10:06:00+00:00",
+      "open": 27.76,
+      "high": 27.76,
+      "low": 27.76,
+      "close": 27.76,
+      "volume": 1
     }
   ]
 }

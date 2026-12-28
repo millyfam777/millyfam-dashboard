@@ -2,10 +2,10 @@
   "symbol": "BYRN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:02:35.661289",
+  "generated_at": "2026-12-28T05:12:41.041257",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 188,
+  "bar_count": 190,
   "candles": [
     {
       "time": "2026-12-24T09:25:00",
@@ -1886,6 +1886,26 @@
       "low": 2.75,
       "close": 2.75,
       "volume": 0
+    },
+    {
+      "time": "2026-12-28T05:05:00",
+      "epoch": 1798452300,
+      "time_utc": "2026-12-28T10:05:00+00:00",
+      "open": 2.75,
+      "high": 2.75,
+      "low": 2.75,
+      "close": 2.75,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T05:10:00",
+      "epoch": 1798452600,
+      "time_utc": "2026-12-28T10:10:00+00:00",
+      "open": 2.54,
+      "high": 2.54,
+      "low": 2.53,
+      "close": 2.53,
+      "volume": 51
     }
   ]
 }
