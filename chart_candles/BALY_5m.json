@@ -2,10 +2,10 @@
   "symbol": "BALY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:32:23.335919",
+  "generated_at": "2026-12-28T11:42:11.998177",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 115,
+  "bar_count": 117,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1151,11 +1151,31 @@
       "time": "2026-12-28T11:30:00",
       "epoch": 1798475400,
       "time_utc": "2026-12-28T16:30:00+00:00",
-      "open": 8.09,
-      "high": 8.09,
-      "low": 8.09,
-      "close": 8.09,
-      "volume": 0
+      "open": 8.0,
+      "high": 8.0,
+      "low": 8.0,
+      "close": 8.0,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-28T11:35:00",
+      "epoch": 1798475700,
+      "time_utc": "2026-12-28T16:35:00+00:00",
+      "open": 8.07,
+      "high": 8.07,
+      "low": 8.05,
+      "close": 8.06,
+      "volume": 17
+    },
+    {
+      "time": "2026-12-28T11:40:00",
+      "epoch": 1798476000,
+      "time_utc": "2026-12-28T16:40:00+00:00",
+      "open": 8.07,
+      "high": 8.07,
+      "low": 8.06,
+      "close": 8.07,
+      "volume": 12
     }
   ]
 }

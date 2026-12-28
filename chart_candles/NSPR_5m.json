@@ -2,10 +2,10 @@
   "symbol": "NSPR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:32:53.223022",
+  "generated_at": "2026-12-28T11:42:52.399283",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 175,
+  "bar_count": 177,
   "candles": [
     {
       "time": "2026-12-24T07:00:00",
@@ -1753,9 +1753,29 @@
       "time_utc": "2026-12-28T16:30:00+00:00",
       "open": 0.5219,
       "high": 0.5219,
-      "low": 0.5167,
-      "close": 0.5168,
-      "volume": 219
+      "low": 0.512,
+      "close": 0.5121,
+      "volume": 832
+    },
+    {
+      "time": "2026-12-28T11:35:00",
+      "epoch": 1798475700,
+      "time_utc": "2026-12-28T16:35:00+00:00",
+      "open": 0.5127,
+      "high": 0.5145,
+      "low": 0.505,
+      "close": 0.5081,
+      "volume": 1605
+    },
+    {
+      "time": "2026-12-28T11:40:00",
+      "epoch": 1798476000,
+      "time_utc": "2026-12-28T16:40:00+00:00",
+      "open": 0.5089,
+      "high": 0.5111,
+      "low": 0.5066,
+      "close": 0.5071,
+      "volume": 379
     }
   ]
 }
