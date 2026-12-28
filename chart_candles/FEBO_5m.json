@@ -2,10 +2,10 @@
   "symbol": "FEBO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:23:22.154022",
+  "generated_at": "2026-12-28T10:33:34.785584",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 90,
+  "bar_count": 92,
   "candles": [
     {
       "time": "2026-12-24T09:50:00",
@@ -904,8 +904,28 @@
       "open": 1.58,
       "high": 1.6139,
       "low": 1.55,
-      "close": 1.58,
-      "volume": 91
+      "close": 1.5899,
+      "volume": 112
+    },
+    {
+      "time": "2026-12-28T10:25:00",
+      "epoch": 1798471500,
+      "time_utc": "2026-12-28T15:25:00+00:00",
+      "open": 1.63,
+      "high": 1.65,
+      "low": 1.57,
+      "close": 1.57,
+      "volume": 63
+    },
+    {
+      "time": "2026-12-28T10:30:00",
+      "epoch": 1798471800,
+      "time_utc": "2026-12-28T15:30:00+00:00",
+      "open": 1.55,
+      "high": 1.56,
+      "low": 1.47,
+      "close": 1.5,
+      "volume": 51
     }
   ]
 }
