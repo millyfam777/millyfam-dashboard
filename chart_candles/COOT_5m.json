@@ -2,10 +2,10 @@
   "symbol": "COOT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T15:03:30.095916",
+  "generated_at": "2026-12-28T15:13:30.507570",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 384,
+  "bar_count": 386,
   "candles": [
     {
       "time": "2026-12-24T03:05:00",
@@ -3844,8 +3844,28 @@
       "open": 1.635,
       "high": 1.66,
       "low": 1.62,
-      "close": 1.63,
-      "volume": 848
+      "close": 1.6205,
+      "volume": 950
+    },
+    {
+      "time": "2026-12-28T15:05:00",
+      "epoch": 1798488300,
+      "time_utc": "2026-12-28T20:05:00+00:00",
+      "open": 1.625,
+      "high": 1.6299,
+      "low": 1.61,
+      "close": 1.615,
+      "volume": 443
+    },
+    {
+      "time": "2026-12-28T15:10:00",
+      "epoch": 1798488600,
+      "time_utc": "2026-12-28T20:10:00+00:00",
+      "open": 1.6104,
+      "high": 1.645,
+      "low": 1.61,
+      "close": 1.6377,
+      "volume": 456
     }
   ]
 }
