@@ -2,10 +2,10 @@
   "symbol": "KITT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T08:02:04.842814",
+  "generated_at": "2026-12-28T08:07:09.760713",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 340,
+  "bar_count": 341,
   "candles": [
     {
       "time": "2026-12-23T23:40:00",
@@ -3401,6 +3401,16 @@
       "time": "2026-12-28T08:00:00",
       "epoch": 1798462800,
       "time_utc": "2026-12-28T13:00:00+00:00",
+      "open": 0.8201,
+      "high": 0.8201,
+      "low": 0.8201,
+      "close": 0.8201,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T08:05:00",
+      "epoch": 1798463100,
+      "time_utc": "2026-12-28T13:05:00+00:00",
       "open": 0.8201,
       "high": 0.8201,
       "low": 0.8201,
