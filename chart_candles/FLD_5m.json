@@ -2,10 +2,10 @@
   "symbol": "FLD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:52:47.523645",
+  "generated_at": "2026-12-28T11:02:02.455442",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 361,
+  "bar_count": 363,
   "candles": [
     {
       "time": "2026-12-23T21:10:00",
@@ -3614,8 +3614,28 @@
       "open": 10.98,
       "high": 11.49,
       "low": 10.98,
-      "close": 11.49,
-      "volume": 7
+      "close": 11.18,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-28T10:55:00",
+      "epoch": 1798473300,
+      "time_utc": "2026-12-28T15:55:00+00:00",
+      "open": 11.5,
+      "high": 11.68,
+      "low": 11.34,
+      "close": 11.61,
+      "volume": 29
+    },
+    {
+      "time": "2026-12-28T11:00:00",
+      "epoch": 1798473600,
+      "time_utc": "2026-12-28T16:00:00+00:00",
+      "open": 11.61,
+      "high": 11.61,
+      "low": 11.61,
+      "close": 11.61,
+      "volume": 0
     }
   ]
 }
