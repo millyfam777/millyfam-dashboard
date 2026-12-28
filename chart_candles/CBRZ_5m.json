@@ -2,10 +2,10 @@
   "symbol": "CBRZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:52:58.735835",
+  "generated_at": "2026-12-28T08:02:44.841981",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 371,
+  "bar_count": 373,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3713,9 +3713,29 @@
       "time_utc": "2026-12-28T12:50:00+00:00",
       "open": 7.12,
       "high": 7.12,
-      "low": 7.1,
-      "close": 7.1,
-      "volume": 136
+      "low": 7.05,
+      "close": 7.05,
+      "volume": 151
+    },
+    {
+      "time": "2026-12-28T07:55:00",
+      "epoch": 1798462500,
+      "time_utc": "2026-12-28T12:55:00+00:00",
+      "open": 7.05,
+      "high": 7.05,
+      "low": 7.05,
+      "close": 7.05,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-28T08:00:00",
+      "epoch": 1798462800,
+      "time_utc": "2026-12-28T13:00:00+00:00",
+      "open": 7.05,
+      "high": 7.05,
+      "low": 7.03,
+      "close": 7.04,
+      "volume": 3
     }
   ]
 }

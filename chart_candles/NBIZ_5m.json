@@ -2,10 +2,10 @@
   "symbol": "NBIZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:52:54.264591",
+  "generated_at": "2026-12-28T08:02:49.317116",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 371,
+  "bar_count": 373,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3716,6 +3716,26 @@
       "low": 38.97,
       "close": 38.97,
       "volume": 9
+    },
+    {
+      "time": "2026-12-28T07:55:00",
+      "epoch": 1798462500,
+      "time_utc": "2026-12-28T12:55:00+00:00",
+      "open": 38.97,
+      "high": 38.97,
+      "low": 38.74,
+      "close": 38.74,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-28T08:00:00",
+      "epoch": 1798462800,
+      "time_utc": "2026-12-28T13:00:00+00:00",
+      "open": 38.74,
+      "high": 38.74,
+      "low": 38.74,
+      "close": 38.74,
+      "volume": 2
     }
   ]
 }
