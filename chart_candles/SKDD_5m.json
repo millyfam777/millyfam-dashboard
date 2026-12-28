@@ -2,10 +2,10 @@
   "symbol": "SKDD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:02:43.362450",
+  "generated_at": "2026-12-28T09:12:16.904522",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 385,
+  "bar_count": 387,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3853,9 +3853,29 @@
       "time_utc": "2026-12-28T14:00:00+00:00",
       "open": 8.08,
       "high": 8.09,
-      "low": 8.08,
-      "close": 8.09,
-      "volume": 7
+      "low": 8.03,
+      "close": 8.03,
+      "volume": 44
+    },
+    {
+      "time": "2026-12-28T09:05:00",
+      "epoch": 1798466700,
+      "time_utc": "2026-12-28T14:05:00+00:00",
+      "open": 8.04,
+      "high": 8.05,
+      "low": 8.03,
+      "close": 8.04,
+      "volume": 103
+    },
+    {
+      "time": "2026-12-28T09:10:00",
+      "epoch": 1798467000,
+      "time_utc": "2026-12-28T14:10:00+00:00",
+      "open": 8.01,
+      "high": 8.01,
+      "low": 8.01,
+      "close": 8.01,
+      "volume": 3
     }
   ]
 }
