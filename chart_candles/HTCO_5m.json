@@ -2,10 +2,10 @@
   "symbol": "HTCO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:27:38.555685",
+  "generated_at": "2026-12-28T10:42:11.929677",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 168,
+  "bar_count": 171,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1682,10 +1682,40 @@
       "epoch": 1798471500,
       "time_utc": "2026-12-28T15:25:00+00:00",
       "open": 1.2138,
-      "high": 1.2138,
+      "high": 1.24,
       "low": 1.2138,
-      "close": 1.2138,
-      "volume": 3
+      "close": 1.24,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-28T10:30:00",
+      "epoch": 1798471800,
+      "time_utc": "2026-12-28T15:30:00+00:00",
+      "open": 1.24,
+      "high": 1.24,
+      "low": 1.24,
+      "close": 1.24,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T10:35:00",
+      "epoch": 1798472100,
+      "time_utc": "2026-12-28T15:35:00+00:00",
+      "open": 1.2344,
+      "high": 1.2344,
+      "low": 1.22,
+      "close": 1.22,
+      "volume": 13
+    },
+    {
+      "time": "2026-12-28T10:40:00",
+      "epoch": 1798472400,
+      "time_utc": "2026-12-28T15:40:00+00:00",
+      "open": 1.2101,
+      "high": 1.2101,
+      "low": 1.2101,
+      "close": 1.2101,
+      "volume": 2
     }
   ]
 }

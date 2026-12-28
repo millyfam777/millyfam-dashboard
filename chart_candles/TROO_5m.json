@@ -2,10 +2,10 @@
   "symbol": "TROO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:32:15.230318",
+  "generated_at": "2026-12-28T10:37:09.154392",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 403,
+  "bar_count": 404,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -4033,9 +4033,19 @@
       "time_utc": "2026-12-28T15:30:00+00:00",
       "open": 0.4053,
       "high": 0.4099,
-      "low": 0.401,
-      "close": 0.4051,
-      "volume": 159
+      "low": 0.4005,
+      "close": 0.401,
+      "volume": 545
+    },
+    {
+      "time": "2026-12-28T10:35:00",
+      "epoch": 1798472100,
+      "time_utc": "2026-12-28T15:35:00+00:00",
+      "open": 0.4099,
+      "high": 0.4099,
+      "low": 0.405,
+      "close": 0.405,
+      "volume": 51
     }
   ]
 }

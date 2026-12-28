@@ -2,10 +2,10 @@
   "symbol": "MWYN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:33:14.991062",
+  "generated_at": "2026-12-28T10:43:08.394284",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 335,
+  "bar_count": 337,
   "candles": [
     {
       "time": "2026-12-24T02:40:00",
@@ -3354,8 +3354,28 @@
       "open": 1.2501,
       "high": 1.2899,
       "low": 1.24,
-      "close": 1.25,
-      "volume": 520
+      "close": 1.2706,
+      "volume": 640
+    },
+    {
+      "time": "2026-12-28T10:35:00",
+      "epoch": 1798472100,
+      "time_utc": "2026-12-28T15:35:00+00:00",
+      "open": 1.265,
+      "high": 1.266,
+      "low": 1.24,
+      "close": 1.245,
+      "volume": 945
+    },
+    {
+      "time": "2026-12-28T10:40:00",
+      "epoch": 1798472400,
+      "time_utc": "2026-12-28T15:40:00+00:00",
+      "open": 1.2499,
+      "high": 1.27,
+      "low": 1.23,
+      "close": 1.245,
+      "volume": 560
     }
   ]
 }
