@@ -2,10 +2,10 @@
   "symbol": "COHQ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:12:34.178094",
+  "generated_at": "2026-12-28T05:17:29.048766",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 298,
+  "bar_count": 299,
   "candles": [
     {
       "time": "2026-12-24T00:25:00",
@@ -2981,10 +2981,20 @@
       "time": "2026-12-28T05:10:00",
       "epoch": 1798452600,
       "time_utc": "2026-12-28T10:10:00+00:00",
-      "open": 14.8,
-      "high": 14.8,
-      "low": 14.8,
-      "close": 14.8,
+      "open": 14.71,
+      "high": 14.71,
+      "low": 14.71,
+      "close": 14.71,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-28T05:15:00",
+      "epoch": 1798452900,
+      "time_utc": "2026-12-28T10:15:00+00:00",
+      "open": 14.71,
+      "high": 14.71,
+      "low": 14.71,
+      "close": 14.71,
       "volume": 0
     }
   ]
