@@ -2,10 +2,10 @@
   "symbol": "RYDE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:32:46.280460",
+  "generated_at": "2026-12-28T11:52:22.708055",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 99,
+  "bar_count": 103,
   "candles": [
     {
       "time": "2026-12-24T09:35:00",
@@ -995,6 +995,46 @@
       "high": 20.7,
       "low": 20.7,
       "close": 20.7,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T11:35:00",
+      "epoch": 1798475700,
+      "time_utc": "2026-12-28T16:35:00+00:00",
+      "open": 22.6,
+      "high": 22.6,
+      "low": 22.6,
+      "close": 22.6,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-28T11:40:00",
+      "epoch": 1798476000,
+      "time_utc": "2026-12-28T16:40:00+00:00",
+      "open": 22.6,
+      "high": 22.6,
+      "low": 22.6,
+      "close": 22.6,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T11:45:00",
+      "epoch": 1798476300,
+      "time_utc": "2026-12-28T16:45:00+00:00",
+      "open": 22.83,
+      "high": 22.83,
+      "low": 22.83,
+      "close": 22.83,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-28T11:50:00",
+      "epoch": 1798476600,
+      "time_utc": "2026-12-28T16:50:00+00:00",
+      "open": 22.83,
+      "high": 22.83,
+      "low": 22.83,
+      "close": 22.83,
       "volume": 0
     }
   ]
