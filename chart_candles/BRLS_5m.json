@@ -2,10 +2,10 @@
   "symbol": "BRLS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T05:52:32.196423",
+  "generated_at": "2026-12-28T06:02:29.505432",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 262,
+  "bar_count": 264,
   "candles": [
     {
       "time": "2026-12-24T03:30:00",
@@ -2624,8 +2624,28 @@
       "open": 0.8516,
       "high": 0.8558,
       "low": 0.83,
-      "close": 0.8316,
-      "volume": 399
+      "close": 0.85,
+      "volume": 528
+    },
+    {
+      "time": "2026-12-28T05:55:00",
+      "epoch": 1798455300,
+      "time_utc": "2026-12-28T10:55:00+00:00",
+      "open": 0.8517,
+      "high": 0.8601,
+      "low": 0.8389,
+      "close": 0.839,
+      "volume": 98
+    },
+    {
+      "time": "2026-12-28T06:00:00",
+      "epoch": 1798455600,
+      "time_utc": "2026-12-28T11:00:00+00:00",
+      "open": 0.839,
+      "high": 0.865,
+      "low": 0.8314,
+      "close": 0.8456,
+      "volume": 176
     }
   ]
 }
