@@ -2,10 +2,10 @@
   "symbol": "SXTC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T12:03:35.039378",
+  "generated_at": "2026-12-28T12:14:05.122069",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 421,
+  "bar_count": 423,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -4214,8 +4214,28 @@
       "open": 0.885,
       "high": 0.918,
       "low": 0.8048,
-      "close": 0.8299,
-      "volume": 30249
+      "close": 0.8518,
+      "volume": 37047
+    },
+    {
+      "time": "2026-12-28T12:05:00",
+      "epoch": 1798477500,
+      "time_utc": "2026-12-28T17:05:00+00:00",
+      "open": 0.8518,
+      "high": 0.8846,
+      "low": 0.7714,
+      "close": 0.8205,
+      "volume": 30929
+    },
+    {
+      "time": "2026-12-28T12:10:00",
+      "epoch": 1798477800,
+      "time_utc": "2026-12-28T17:10:00+00:00",
+      "open": 0.8216,
+      "high": 0.8604,
+      "low": 0.8072,
+      "close": 0.842,
+      "volume": 17201
     }
   ]
 }

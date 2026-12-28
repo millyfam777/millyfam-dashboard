@@ -2,10 +2,10 @@
   "symbol": "RPGL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T12:03:20.262067",
+  "generated_at": "2026-12-28T12:13:34.992798",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 201,
+  "bar_count": 203,
   "candles": [
     {
       "time": "2026-12-24T05:40:00",
@@ -2011,6 +2011,26 @@
       "time": "2026-12-28T12:00:00",
       "epoch": 1798477200,
       "time_utc": "2026-12-28T17:00:00+00:00",
+      "open": 30.03,
+      "high": 30.03,
+      "low": 30.03,
+      "close": 30.03,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T12:05:00",
+      "epoch": 1798477500,
+      "time_utc": "2026-12-28T17:05:00+00:00",
+      "open": 30.03,
+      "high": 30.03,
+      "low": 30.03,
+      "close": 30.03,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T12:10:00",
+      "epoch": 1798477800,
+      "time_utc": "2026-12-28T17:10:00+00:00",
       "open": 30.03,
       "high": 30.03,
       "low": 30.03,
