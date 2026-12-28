@@ -2,10 +2,10 @@
   "symbol": "GVAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T12:43:24.757323",
+  "generated_at": "2026-12-28T12:53:21.915196",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 198,
+  "bar_count": 200,
   "candles": [
     {
       "time": "2026-12-24T08:50:00",
@@ -1984,8 +1984,28 @@
       "open": 6.179,
       "high": 6.179,
       "low": 6.055,
-      "close": 6.11,
-      "volume": 11
+      "close": 6.15,
+      "volume": 31
+    },
+    {
+      "time": "2026-12-28T12:45:00",
+      "epoch": 1798479900,
+      "time_utc": "2026-12-28T17:45:00+00:00",
+      "open": 6.1599,
+      "high": 6.1599,
+      "low": 6.0634,
+      "close": 6.1,
+      "volume": 18
+    },
+    {
+      "time": "2026-12-28T12:50:00",
+      "epoch": 1798480200,
+      "time_utc": "2026-12-28T17:50:00+00:00",
+      "open": 6.13,
+      "high": 6.29,
+      "low": 6.13,
+      "close": 6.29,
+      "volume": 58
     }
   ]
 }
