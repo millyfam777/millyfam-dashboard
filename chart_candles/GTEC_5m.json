@@ -2,10 +2,10 @@
   "symbol": "GTEC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:43:19.658632",
+  "generated_at": "2026-12-28T07:53:12.370993",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 212,
+  "bar_count": 214,
   "candles": [
     {
       "time": "2026-12-24T05:50:00",
@@ -2121,6 +2121,26 @@
       "time": "2026-12-28T07:40:00",
       "epoch": 1798461600,
       "time_utc": "2026-12-28T12:40:00+00:00",
+      "open": 0.4555,
+      "high": 0.4555,
+      "low": 0.4555,
+      "close": 0.4555,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:45:00",
+      "epoch": 1798461900,
+      "time_utc": "2026-12-28T12:45:00+00:00",
+      "open": 0.4555,
+      "high": 0.4555,
+      "low": 0.4555,
+      "close": 0.4555,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:50:00",
+      "epoch": 1798462200,
+      "time_utc": "2026-12-28T12:50:00+00:00",
       "open": 0.4555,
       "high": 0.4555,
       "low": 0.4555,

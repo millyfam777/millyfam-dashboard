@@ -2,10 +2,10 @@
   "symbol": "IREZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:43:12.866796",
+  "generated_at": "2026-12-28T07:53:16.859966",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 369,
+  "bar_count": 371,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3695,6 +3695,26 @@
       "high": 23.7,
       "low": 23.7,
       "close": 23.7,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:45:00",
+      "epoch": 1798461900,
+      "time_utc": "2026-12-28T12:45:00+00:00",
+      "open": 23.76,
+      "high": 23.93,
+      "low": 23.76,
+      "close": 23.93,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-28T07:50:00",
+      "epoch": 1798462200,
+      "time_utc": "2026-12-28T12:50:00+00:00",
+      "open": 23.93,
+      "high": 23.93,
+      "low": 23.93,
+      "close": 23.93,
       "volume": 0
     }
   ]
