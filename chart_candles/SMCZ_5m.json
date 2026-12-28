@@ -2,10 +2,10 @@
   "symbol": "SMCZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:13:18.433582",
+  "generated_at": "2026-12-28T07:23:19.123741",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 363,
+  "bar_count": 365,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3635,6 +3635,26 @@
       "high": 6.23,
       "low": 6.23,
       "close": 6.23,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:15:00",
+      "epoch": 1798460100,
+      "time_utc": "2026-12-28T12:15:00+00:00",
+      "open": 6.22,
+      "high": 6.22,
+      "low": 6.22,
+      "close": 6.22,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-28T07:20:00",
+      "epoch": 1798460400,
+      "time_utc": "2026-12-28T12:20:00+00:00",
+      "open": 6.22,
+      "high": 6.22,
+      "low": 6.22,
+      "close": 6.22,
       "volume": 0
     }
   ]
