@@ -2,10 +2,10 @@
   "symbol": "ERNA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:02:44.486624",
+  "generated_at": "2026-12-28T11:12:30.134555",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 259,
+  "bar_count": 261,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -2596,6 +2596,26 @@
       "low": 1.0391,
       "close": 1.0391,
       "volume": 10
+    },
+    {
+      "time": "2026-12-28T11:05:00",
+      "epoch": 1798473900,
+      "time_utc": "2026-12-28T16:05:00+00:00",
+      "open": 1.0391,
+      "high": 1.0391,
+      "low": 1.0391,
+      "close": 1.0391,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T11:10:00",
+      "epoch": 1798474200,
+      "time_utc": "2026-12-28T16:10:00+00:00",
+      "open": 0.9397,
+      "high": 0.9397,
+      "low": 0.9397,
+      "close": 0.9397,
+      "volume": 6
     }
   ]
 }
