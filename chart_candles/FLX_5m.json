@@ -2,10 +2,10 @@
   "symbol": "FLX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T13:53:00.803179",
+  "generated_at": "2026-12-28T14:03:15.621806",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 147,
+  "bar_count": 149,
   "candles": [
     {
       "time": "2026-12-24T09:10:00",
@@ -1474,8 +1474,28 @@
       "open": 2.23,
       "high": 2.24,
       "low": 2.23,
-      "close": 2.23,
-      "volume": 10
+      "close": 2.2322,
+      "volume": 14
+    },
+    {
+      "time": "2026-12-28T13:55:00",
+      "epoch": 1798484100,
+      "time_utc": "2026-12-28T18:55:00+00:00",
+      "open": 2.23,
+      "high": 2.24,
+      "low": 2.23,
+      "close": 2.24,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-28T14:00:00",
+      "epoch": 1798484400,
+      "time_utc": "2026-12-28T19:00:00+00:00",
+      "open": 2.24,
+      "high": 2.25,
+      "low": 2.24,
+      "close": 2.25,
+      "volume": 4
     }
   ]
 }
