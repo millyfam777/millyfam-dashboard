@@ -2,10 +2,10 @@
   "symbol": "PAX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T06:43:19.538122",
+  "generated_at": "2026-12-28T06:53:13.330765",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 123,
+  "bar_count": 125,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1231,6 +1231,26 @@
       "time": "2026-12-28T06:40:00",
       "epoch": 1798458000,
       "time_utc": "2026-12-28T11:40:00+00:00",
+      "open": 10.48,
+      "high": 10.48,
+      "low": 10.48,
+      "close": 10.48,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T06:45:00",
+      "epoch": 1798458300,
+      "time_utc": "2026-12-28T11:45:00+00:00",
+      "open": 10.48,
+      "high": 10.48,
+      "low": 10.48,
+      "close": 10.48,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T06:50:00",
+      "epoch": 1798458600,
+      "time_utc": "2026-12-28T11:50:00+00:00",
       "open": 10.48,
       "high": 10.48,
       "low": 10.48,
