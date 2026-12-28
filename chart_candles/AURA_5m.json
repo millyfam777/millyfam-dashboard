@@ -2,10 +2,10 @@
   "symbol": "AURA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T04:52:09.593538",
+  "generated_at": "2026-12-28T05:02:13.409356",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 101,
+  "bar_count": 103,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1011,6 +1011,26 @@
       "time": "2026-12-28T04:50:00",
       "epoch": 1798451400,
       "time_utc": "2026-12-28T09:50:00+00:00",
+      "open": 7.42,
+      "high": 7.42,
+      "low": 7.42,
+      "close": 7.42,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T04:55:00",
+      "epoch": 1798451700,
+      "time_utc": "2026-12-28T09:55:00+00:00",
+      "open": 7.42,
+      "high": 7.42,
+      "low": 7.42,
+      "close": 7.42,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T05:00:00",
+      "epoch": 1798452000,
+      "time_utc": "2026-12-28T10:00:00+00:00",
       "open": 7.42,
       "high": 7.42,
       "low": 7.42,
