@@ -2,10 +2,10 @@
   "symbol": "ANVS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:22:08.510253",
+  "generated_at": "2026-12-28T11:32:02.604969",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 305,
+  "bar_count": 307,
   "candles": [
     {
       "time": "2026-12-24T05:50:00",
@@ -3053,9 +3053,29 @@
       "time_utc": "2026-12-28T16:20:00+00:00",
       "open": 1.9963,
       "high": 2.0,
-      "low": 1.9839,
+      "low": 1.98,
+      "close": 1.9894,
+      "volume": 147
+    },
+    {
+      "time": "2026-12-28T11:25:00",
+      "epoch": 1798475100,
+      "time_utc": "2026-12-28T16:25:00+00:00",
+      "open": 1.99,
+      "high": 2.0,
+      "low": 1.9808,
+      "close": 1.9808,
+      "volume": 194
+    },
+    {
+      "time": "2026-12-28T11:30:00",
+      "epoch": 1798475400,
+      "time_utc": "2026-12-28T16:30:00+00:00",
+      "open": 1.98,
+      "high": 1.985,
+      "low": 1.975,
       "close": 1.985,
-      "volume": 97
+      "volume": 111
     }
   ]
 }
