@@ -2,10 +2,10 @@
   "symbol": "RYDE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T12:22:56.399447",
+  "generated_at": "2026-12-28T12:33:00.616070",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 109,
+  "bar_count": 111,
   "candles": [
     {
       "time": "2026-12-24T09:35:00",
@@ -1096,6 +1096,26 @@
       "low": 24.3,
       "close": 24.3,
       "volume": 1
+    },
+    {
+      "time": "2026-12-28T12:25:00",
+      "epoch": 1798478700,
+      "time_utc": "2026-12-28T17:25:00+00:00",
+      "open": 24.4,
+      "high": 24.43,
+      "low": 24.4,
+      "close": 24.43,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-28T12:30:00",
+      "epoch": 1798479000,
+      "time_utc": "2026-12-28T17:30:00+00:00",
+      "open": 24.5,
+      "high": 24.5,
+      "low": 24.29,
+      "close": 24.44,
+      "volume": 4
     }
   ]
 }

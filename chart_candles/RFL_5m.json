@@ -2,10 +2,10 @@
   "symbol": "RFL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T12:22:25.131570",
+  "generated_at": "2026-12-28T12:32:11.974719",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 206,
+  "bar_count": 208,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -2064,8 +2064,28 @@
       "open": 1.065,
       "high": 1.07,
       "low": 1.04,
-      "close": 1.0597,
-      "volume": 413
+      "close": 1.0503,
+      "volume": 510
+    },
+    {
+      "time": "2026-12-28T12:25:00",
+      "epoch": 1798478700,
+      "time_utc": "2026-12-28T17:25:00+00:00",
+      "open": 1.0585,
+      "high": 1.0589,
+      "low": 1.04,
+      "close": 1.055,
+      "volume": 216
+    },
+    {
+      "time": "2026-12-28T12:30:00",
+      "epoch": 1798479000,
+      "time_utc": "2026-12-28T17:30:00+00:00",
+      "open": 1.05,
+      "high": 1.065,
+      "low": 1.05,
+      "close": 1.065,
+      "volume": 256
     }
   ]
 }
