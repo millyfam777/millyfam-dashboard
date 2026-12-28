@@ -2,10 +2,10 @@
   "symbol": "IGC",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T07:02:19.280445",
+  "generated_at": "2026-12-28T07:07:10.613829",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 514,
+  "bar_count": 516,
   "candles": [
     {
       "time": "2026-12-24T04:34:00",
@@ -5146,6 +5146,26 @@
       "low": 2.5195,
       "close": 2.5195,
       "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:04:00",
+      "epoch": 1798459440,
+      "time_utc": "2026-12-28T12:04:00+00:00",
+      "open": 2.5195,
+      "high": 2.5195,
+      "low": 2.5195,
+      "close": 2.5195,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T07:06:00",
+      "epoch": 1798459560,
+      "time_utc": "2026-12-28T12:06:00+00:00",
+      "open": 2.2753,
+      "high": 2.2753,
+      "low": 2.2753,
+      "close": 2.2753,
+      "volume": 2
     }
   ]
 }
