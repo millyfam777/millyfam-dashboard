@@ -2,10 +2,10 @@
   "symbol": "TZOO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:42:44.500490",
+  "generated_at": "2026-12-28T09:47:22.179531",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 99,
+  "bar_count": 100,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -992,10 +992,20 @@
       "epoch": 1798468800,
       "time_utc": "2026-12-28T14:40:00+00:00",
       "open": 7.01,
-      "high": 7.02,
-      "low": 7.01,
-      "close": 7.02,
-      "volume": 19
+      "high": 7.07,
+      "low": 7.0,
+      "close": 7.0,
+      "volume": 25
+    },
+    {
+      "time": "2026-12-28T09:45:00",
+      "epoch": 1798469100,
+      "time_utc": "2026-12-28T14:45:00+00:00",
+      "open": 6.91,
+      "high": 6.93,
+      "low": 6.77,
+      "close": 6.77,
+      "volume": 17
     }
   ]
 }

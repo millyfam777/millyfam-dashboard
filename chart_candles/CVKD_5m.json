@@ -2,10 +2,10 @@
   "symbol": "CVKD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:42:23.233571",
+  "generated_at": "2026-12-28T09:47:19.134980",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 90,
+  "bar_count": 91,
   "candles": [
     {
       "time": "2026-12-24T09:45:00",
@@ -901,6 +901,16 @@
       "time": "2026-12-28T09:40:00",
       "epoch": 1798468800,
       "time_utc": "2026-12-28T14:40:00+00:00",
+      "open": 2.2921,
+      "high": 2.2921,
+      "low": 2.2921,
+      "close": 2.2921,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T09:45:00",
+      "epoch": 1798469100,
+      "time_utc": "2026-12-28T14:45:00+00:00",
       "open": 2.2921,
       "high": 2.2921,
       "low": 2.2921,

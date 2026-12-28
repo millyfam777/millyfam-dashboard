@@ -2,10 +2,10 @@
   "symbol": "HCWB",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:42:42.304988",
+  "generated_at": "2026-12-28T09:48:10.015675",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 383,
+  "bar_count": 384,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3834,8 +3834,18 @@
       "open": 2.0901,
       "high": 2.2,
       "low": 2.09,
-      "close": 2.17,
-      "volume": 219
+      "close": 2.1464,
+      "volume": 292
+    },
+    {
+      "time": "2026-12-28T09:45:00",
+      "epoch": 1798469100,
+      "time_utc": "2026-12-28T14:45:00+00:00",
+      "open": 2.1353,
+      "high": 2.1353,
+      "low": 2.07,
+      "close": 2.13,
+      "volume": 277
     }
   ]
 }
