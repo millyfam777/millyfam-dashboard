@@ -2,10 +2,10 @@
   "symbol": "MSN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T06:32:27.052708",
+  "generated_at": "2026-12-28T06:42:33.276295",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 170,
+  "bar_count": 172,
   "candles": [
     {
       "time": "2026-12-24T04:40:00",
@@ -1706,6 +1706,26 @@
       "low": 0.269,
       "close": 0.269,
       "volume": 0
+    },
+    {
+      "time": "2026-12-28T06:35:00",
+      "epoch": 1798457700,
+      "time_utc": "2026-12-28T11:35:00+00:00",
+      "open": 0.269,
+      "high": 0.269,
+      "low": 0.269,
+      "close": 0.269,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T06:40:00",
+      "epoch": 1798458000,
+      "time_utc": "2026-12-28T11:40:00+00:00",
+      "open": 0.255,
+      "high": 0.255,
+      "low": 0.255,
+      "close": 0.255,
+      "volume": 1
     }
   ]
 }
