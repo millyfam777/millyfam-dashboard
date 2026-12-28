@@ -2,10 +2,10 @@
   "symbol": "BLNE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T15:12:13.811826",
+  "generated_at": "2026-12-28T15:22:16.680043",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 163,
+  "bar_count": 165,
   "candles": [
     {
       "time": "2026-12-24T09:15:00",
@@ -1633,9 +1633,29 @@
       "time_utc": "2026-12-28T20:10:00+00:00",
       "open": 0.3246,
       "high": 0.3275,
-      "low": 0.3246,
-      "close": 0.3274,
-      "volume": 71
+      "low": 0.3195,
+      "close": 0.3273,
+      "volume": 76
+    },
+    {
+      "time": "2026-12-28T15:15:00",
+      "epoch": 1798488900,
+      "time_utc": "2026-12-28T20:15:00+00:00",
+      "open": 0.3234,
+      "high": 0.3273,
+      "low": 0.3234,
+      "close": 0.3273,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-28T15:20:00",
+      "epoch": 1798489200,
+      "time_utc": "2026-12-28T20:20:00+00:00",
+      "open": 0.3273,
+      "high": 0.3273,
+      "low": 0.3273,
+      "close": 0.3273,
+      "volume": 0
     }
   ]
 }

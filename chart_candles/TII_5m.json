@@ -2,10 +2,10 @@
   "symbol": "TII",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T15:12:51.654423",
+  "generated_at": "2026-12-28T15:22:54.586534",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 373,
+  "bar_count": 375,
   "candles": [
     {
       "time": "2026-12-24T04:10:00",
@@ -3735,7 +3735,27 @@
       "high": 1.768,
       "low": 1.75,
       "close": 1.755,
-      "volume": 63
+      "volume": 144
+    },
+    {
+      "time": "2026-12-28T15:15:00",
+      "epoch": 1798488900,
+      "time_utc": "2026-12-28T20:15:00+00:00",
+      "open": 1.75,
+      "high": 1.755,
+      "low": 1.7407,
+      "close": 1.75,
+      "volume": 55
+    },
+    {
+      "time": "2026-12-28T15:20:00",
+      "epoch": 1798489200,
+      "time_utc": "2026-12-28T20:20:00+00:00",
+      "open": 1.74,
+      "high": 1.76,
+      "low": 1.74,
+      "close": 1.7427,
+      "volume": 23
     }
   ]
 }
