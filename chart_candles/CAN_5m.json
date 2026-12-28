@@ -2,10 +2,10 @@
   "symbol": "CAN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T10:02:11.185774",
+  "generated_at": "2026-12-28T10:07:11.968502",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 390,
+  "bar_count": 391,
   "candles": [
     {
       "time": "2026-12-23T21:35:00",
@@ -3903,9 +3903,19 @@
       "time_utc": "2026-12-28T15:00:00+00:00",
       "open": 1.99,
       "high": 2.005,
-      "low": 1.98,
-      "close": 1.99,
-      "volume": 260
+      "low": 1.9501,
+      "close": 1.97,
+      "volume": 345
+    },
+    {
+      "time": "2026-12-28T10:05:00",
+      "epoch": 1798470300,
+      "time_utc": "2026-12-28T15:05:00+00:00",
+      "open": 1.97,
+      "high": 1.98,
+      "low": 1.96,
+      "close": 1.96,
+      "volume": 142
     }
   ]
 }
