@@ -2,10 +2,10 @@
   "symbol": "CORD",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:22:03.836925",
+  "generated_at": "2026-12-28T09:27:08.702734",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 971,
+  "bar_count": 974,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -9716,6 +9716,36 @@
       "low": 2.15,
       "close": 2.16,
       "volume": 161
+    },
+    {
+      "time": "2026-12-28T09:22:00",
+      "epoch": 1798467720,
+      "time_utc": "2026-12-28T14:22:00+00:00",
+      "open": 2.16,
+      "high": 2.16,
+      "low": 2.15,
+      "close": 2.15,
+      "volume": 97
+    },
+    {
+      "time": "2026-12-28T09:24:00",
+      "epoch": 1798467840,
+      "time_utc": "2026-12-28T14:24:00+00:00",
+      "open": 2.15,
+      "high": 2.15,
+      "low": 2.13,
+      "close": 2.13,
+      "volume": 476
+    },
+    {
+      "time": "2026-12-28T09:26:00",
+      "epoch": 1798467960,
+      "time_utc": "2026-12-28T14:26:00+00:00",
+      "open": 2.13,
+      "high": 2.1397,
+      "low": 2.13,
+      "close": 2.1397,
+      "volume": 87
     }
   ]
 }

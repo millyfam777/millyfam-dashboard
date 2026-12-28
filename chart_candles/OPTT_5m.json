@@ -2,10 +2,10 @@
   "symbol": "OPTT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:22:33.279331",
+  "generated_at": "2026-12-28T09:33:00.199427",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 389,
+  "bar_count": 391,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3892,10 +3892,30 @@
       "epoch": 1798467600,
       "time_utc": "2026-12-28T14:20:00+00:00",
       "open": 0.2304,
-      "high": 0.2305,
-      "low": 0.2264,
-      "close": 0.229,
-      "volume": 39
+      "high": 0.2339,
+      "low": 0.226,
+      "close": 0.2305,
+      "volume": 81
+    },
+    {
+      "time": "2026-12-28T09:25:00",
+      "epoch": 1798467900,
+      "time_utc": "2026-12-28T14:25:00+00:00",
+      "open": 0.23,
+      "high": 0.2385,
+      "low": 0.2269,
+      "close": 0.2309,
+      "volume": 1182
+    },
+    {
+      "time": "2026-12-28T09:30:00",
+      "epoch": 1798468200,
+      "time_utc": "2026-12-28T14:30:00+00:00",
+      "open": 0.2319,
+      "high": 0.2719,
+      "low": 0.2306,
+      "close": 0.258,
+      "volume": 10157
     }
   ]
 }

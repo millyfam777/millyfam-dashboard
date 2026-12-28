@@ -2,10 +2,10 @@
   "symbol": "MUZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:22:21.478765",
+  "generated_at": "2026-12-28T09:32:38.413849",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 389,
+  "bar_count": 391,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -3895,7 +3895,27 @@
       "high": 7.03,
       "low": 7.02,
       "close": 7.02,
-      "volume": 503
+      "volume": 728
+    },
+    {
+      "time": "2026-12-28T09:25:00",
+      "epoch": 1798467900,
+      "time_utc": "2026-12-28T14:25:00+00:00",
+      "open": 7.02,
+      "high": 7.05,
+      "low": 7.0,
+      "close": 7.04,
+      "volume": 1216
+    },
+    {
+      "time": "2026-12-28T09:30:00",
+      "epoch": 1798468200,
+      "time_utc": "2026-12-28T14:30:00+00:00",
+      "open": 7.03,
+      "high": 7.04,
+      "low": 6.92,
+      "close": 7.03,
+      "volume": 2579
     }
   ]
 }

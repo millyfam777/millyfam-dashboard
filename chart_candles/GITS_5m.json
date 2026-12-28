@@ -2,10 +2,10 @@
   "symbol": "GITS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T09:22:23.715146",
+  "generated_at": "2026-12-28T09:32:17.121552",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 149,
+  "bar_count": 151,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1496,6 +1496,26 @@
       "low": 1.2505,
       "close": 1.2505,
       "volume": 0
+    },
+    {
+      "time": "2026-12-28T09:25:00",
+      "epoch": 1798467900,
+      "time_utc": "2026-12-28T14:25:00+00:00",
+      "open": 1.23,
+      "high": 1.23,
+      "low": 1.23,
+      "close": 1.23,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-28T09:30:00",
+      "epoch": 1798468200,
+      "time_utc": "2026-12-28T14:30:00+00:00",
+      "open": 1.2,
+      "high": 1.2,
+      "low": 1.2,
+      "close": 1.2,
+      "volume": 2
     }
   ]
 }
