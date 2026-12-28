@@ -2,10 +2,10 @@
   "symbol": "ILAG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T16:03:10.491030",
+  "generated_at": "2026-12-28T16:12:14.500058",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 169,
+  "bar_count": 171,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1691,6 +1691,26 @@
       "time": "2026-12-28T16:00:00",
       "epoch": 1798491600,
       "time_utc": "2026-12-28T21:00:00+00:00",
+      "open": 1.91,
+      "high": 1.91,
+      "low": 1.91,
+      "close": 1.91,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T16:05:00",
+      "epoch": 1798491900,
+      "time_utc": "2026-12-28T21:05:00+00:00",
+      "open": 1.91,
+      "high": 1.91,
+      "low": 1.91,
+      "close": 1.91,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T16:10:00",
+      "epoch": 1798492200,
+      "time_utc": "2026-12-28T21:10:00+00:00",
       "open": 1.91,
       "high": 1.91,
       "low": 1.91,
