@@ -2,10 +2,10 @@
   "symbol": "TWFG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T08:32:52.170589",
+  "generated_at": "2026-12-28T08:42:49.727232",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 101,
+  "bar_count": 103,
   "candles": [
     {
       "time": "2026-12-24T09:30:00",
@@ -1011,6 +1011,26 @@
       "time": "2026-12-28T08:30:00",
       "epoch": 1798464600,
       "time_utc": "2026-12-28T13:30:00+00:00",
+      "open": 24.9,
+      "high": 24.9,
+      "low": 24.9,
+      "close": 24.9,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T08:35:00",
+      "epoch": 1798464900,
+      "time_utc": "2026-12-28T13:35:00+00:00",
+      "open": 24.9,
+      "high": 24.9,
+      "low": 24.9,
+      "close": 24.9,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T08:40:00",
+      "epoch": 1798465200,
+      "time_utc": "2026-12-28T13:40:00+00:00",
       "open": 24.9,
       "high": 24.9,
       "low": 24.9,
