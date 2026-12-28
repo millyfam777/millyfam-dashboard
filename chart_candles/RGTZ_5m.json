@@ -2,10 +2,10 @@
   "symbol": "RGTZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T08:42:05.003368",
+  "generated_at": "2026-12-28T08:47:04.857857",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 380,
+  "bar_count": 381,
   "candles": [
     {
       "time": "2026-12-23T21:05:00",
@@ -3801,10 +3801,20 @@
       "time": "2026-12-28T08:40:00",
       "epoch": 1798465200,
       "time_utc": "2026-12-28T13:40:00+00:00",
-      "open": 11.99,
-      "high": 11.99,
-      "low": 11.99,
-      "close": 11.99,
+      "open": 11.95,
+      "high": 11.95,
+      "low": 11.94,
+      "close": 11.94,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-28T08:45:00",
+      "epoch": 1798465500,
+      "time_utc": "2026-12-28T13:45:00+00:00",
+      "open": 11.94,
+      "high": 11.94,
+      "low": 11.94,
+      "close": 11.94,
       "volume": 0
     }
   ]
