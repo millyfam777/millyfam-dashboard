@@ -2,10 +2,10 @@
   "symbol": "USAX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:47:26.752849",
+  "generated_at": "2026-12-28T11:57:14.231274",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 412,
+  "bar_count": 414,
   "candles": [
     {
       "time": "2026-12-23T21:25:00",
@@ -4126,6 +4126,26 @@
       "low": 16.3,
       "close": 16.3,
       "volume": 0
+    },
+    {
+      "time": "2026-12-28T11:50:00",
+      "epoch": 1798476600,
+      "time_utc": "2026-12-28T16:50:00+00:00",
+      "open": 16.53,
+      "high": 16.6,
+      "low": 16.27,
+      "close": 16.27,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-28T11:55:00",
+      "epoch": 1798476900,
+      "time_utc": "2026-12-28T16:55:00+00:00",
+      "open": 16.35,
+      "high": 16.35,
+      "low": 16.35,
+      "close": 16.35,
+      "volume": 6
     }
   ]
 }

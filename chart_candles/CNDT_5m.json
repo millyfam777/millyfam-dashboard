@@ -2,10 +2,10 @@
   "symbol": "CNDT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T11:52:50.828530",
+  "generated_at": "2026-12-28T12:03:08.781942",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 280,
+  "bar_count": 282,
   "candles": [
     {
       "time": "2026-12-24T06:30:00",
@@ -2804,8 +2804,28 @@
       "open": 0.9893,
       "high": 1.03,
       "low": 0.954,
-      "close": 1.0,
-      "volume": 2290
+      "close": 1.015,
+      "volume": 3536
+    },
+    {
+      "time": "2026-12-28T11:55:00",
+      "epoch": 1798476900,
+      "time_utc": "2026-12-28T16:55:00+00:00",
+      "open": 1.0188,
+      "high": 1.025,
+      "low": 1.01,
+      "close": 1.01,
+      "volume": 701
+    },
+    {
+      "time": "2026-12-28T12:00:00",
+      "epoch": 1798477200,
+      "time_utc": "2026-12-28T17:00:00+00:00",
+      "open": 1.0122,
+      "high": 1.02,
+      "low": 1.01,
+      "close": 1.0104,
+      "volume": 564
     }
   ]
 }
