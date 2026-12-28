@@ -2,10 +2,10 @@
   "symbol": "UCAR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T17:03:30.716533",
+  "generated_at": "2026-12-28T17:13:33.569860",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 363,
+  "bar_count": 365,
   "candles": [
     {
       "time": "2026-12-24T06:50:00",
@@ -3632,10 +3632,30 @@
       "epoch": 1798495200,
       "time_utc": "2026-12-28T22:00:00+00:00",
       "open": 6.95,
-      "high": 6.99,
+      "high": 7.02,
       "low": 6.86,
+      "close": 7.02,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-28T17:05:00",
+      "epoch": 1798495500,
+      "time_utc": "2026-12-28T22:05:00+00:00",
+      "open": 7.01,
+      "high": 7.01,
+      "low": 6.89,
+      "close": 6.9,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-28T17:10:00",
+      "epoch": 1798495800,
+      "time_utc": "2026-12-28T22:10:00+00:00",
+      "open": 6.89,
+      "high": 6.99,
+      "low": 6.89,
       "close": 6.99,
-      "volume": 5
+      "volume": 4
     }
   ]
 }
