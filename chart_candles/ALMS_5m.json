@@ -2,10 +2,10 @@
   "symbol": "ALMS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T04:22:45.694487",
+  "generated_at": "2026-12-29T04:32:49.506298",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 280,
+  "bar_count": 282,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -2806,6 +2806,26 @@
       "low": 3.7,
       "close": 3.7,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T04:25:00",
+      "epoch": 1798536300,
+      "time_utc": "2026-12-29T09:25:00+00:00",
+      "open": 3.7,
+      "high": 3.7,
+      "low": 3.7,
+      "close": 3.7,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T04:30:00",
+      "epoch": 1798536600,
+      "time_utc": "2026-12-29T09:30:00+00:00",
+      "open": 3.38,
+      "high": 3.38,
+      "low": 3.38,
+      "close": 3.38,
+      "volume": 43
     }
   ]
 }
