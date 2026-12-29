@@ -2,10 +2,10 @@
   "symbol": "RMBI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:02:27.036429",
+  "generated_at": "2026-12-29T09:12:31.288981",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 137,
+  "bar_count": 139,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -1371,6 +1371,26 @@
       "time": "2026-12-29T09:00:00",
       "epoch": 1798552800,
       "time_utc": "2026-12-29T14:00:00+00:00",
+      "open": 14.9,
+      "high": 14.9,
+      "low": 14.9,
+      "close": 14.9,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:05:00",
+      "epoch": 1798553100,
+      "time_utc": "2026-12-29T14:05:00+00:00",
+      "open": 14.9,
+      "high": 14.9,
+      "low": 14.9,
+      "close": 14.9,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:10:00",
+      "epoch": 1798553400,
+      "time_utc": "2026-12-29T14:10:00+00:00",
       "open": 14.9,
       "high": 14.9,
       "low": 14.9,
