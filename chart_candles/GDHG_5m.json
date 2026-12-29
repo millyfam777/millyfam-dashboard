@@ -2,10 +2,10 @@
   "symbol": "GDHG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T13:52:08.561403",
+  "generated_at": "2026-12-29T13:57:02.604916",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 477,
+  "bar_count": 478,
   "candles": [
     {
       "time": "2026-12-27T21:10:00",
@@ -4772,10 +4772,20 @@
       "epoch": 1798570200,
       "time_utc": "2026-12-29T18:50:00+00:00",
       "open": 1.19,
-      "high": 1.1992,
+      "high": 1.1994,
       "low": 1.18,
-      "close": 1.1988,
-      "volume": 40
+      "close": 1.1994,
+      "volume": 42
+    },
+    {
+      "time": "2026-12-29T13:55:00",
+      "epoch": 1798570500,
+      "time_utc": "2026-12-29T18:55:00+00:00",
+      "open": 1.1995,
+      "high": 1.1995,
+      "low": 1.19,
+      "close": 1.19,
+      "volume": 4
     }
   ]
 }
