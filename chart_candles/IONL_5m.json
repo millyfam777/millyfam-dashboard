@@ -2,10 +2,10 @@
   "symbol": "IONL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:23:24.788239",
+  "generated_at": "2026-12-29T09:33:27.206454",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 425,
+  "bar_count": 427,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4254,8 +4254,28 @@
       "open": 5.84,
       "high": 5.89,
       "low": 5.82,
-      "close": 5.88,
-      "volume": 74
+      "close": 5.86,
+      "volume": 107
+    },
+    {
+      "time": "2026-12-29T09:25:00",
+      "epoch": 1798554300,
+      "time_utc": "2026-12-29T14:25:00+00:00",
+      "open": 5.85,
+      "high": 5.88,
+      "low": 5.8,
+      "close": 5.85,
+      "volume": 83
+    },
+    {
+      "time": "2026-12-29T09:30:00",
+      "epoch": 1798554600,
+      "time_utc": "2026-12-29T14:30:00+00:00",
+      "open": 5.82,
+      "high": 6.34,
+      "low": 5.79,
+      "close": 6.22,
+      "volume": 3145
     }
   ]
 }

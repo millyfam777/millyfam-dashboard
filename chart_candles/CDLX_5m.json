@@ -2,10 +2,10 @@
   "symbol": "CDLX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:22:39.488109",
+  "generated_at": "2026-12-29T09:32:41.411546",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 282,
+  "bar_count": 284,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -2826,6 +2826,26 @@
       "low": 0.7611,
       "close": 0.7611,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:25:00",
+      "epoch": 1798554300,
+      "time_utc": "2026-12-29T14:25:00+00:00",
+      "open": 0.7611,
+      "high": 0.7611,
+      "low": 0.7611,
+      "close": 0.7611,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:30:00",
+      "epoch": 1798554600,
+      "time_utc": "2026-12-29T14:30:00+00:00",
+      "open": 0.671,
+      "high": 0.68,
+      "low": 0.671,
+      "close": 0.68,
+      "volume": 15
     }
   ]
 }
