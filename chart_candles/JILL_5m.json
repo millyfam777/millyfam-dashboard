@@ -2,10 +2,10 @@
   "symbol": "JILL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T08:12:02.328649",
+  "generated_at": "2026-12-29T08:17:04.638648",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 141,
+  "bar_count": 142,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -1416,6 +1416,16 @@
       "low": 12.87,
       "close": 12.87,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T08:15:00",
+      "epoch": 1798550100,
+      "time_utc": "2026-12-29T13:15:00+00:00",
+      "open": 12.5,
+      "high": 12.5,
+      "low": 12.5,
+      "close": 12.5,
+      "volume": 1
     }
   ]
 }
