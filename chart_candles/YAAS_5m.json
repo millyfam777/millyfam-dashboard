@@ -2,10 +2,10 @@
   "symbol": "YAAS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T13:13:00.711273",
+  "generated_at": "2026-12-29T13:23:02.104086",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 231,
+  "bar_count": 233,
   "candles": [
     {
       "time": "2026-12-28T04:30:00",
@@ -2313,9 +2313,29 @@
       "time_utc": "2026-12-29T18:10:00+00:00",
       "open": 5.25,
       "high": 5.25,
-      "low": 5.22,
-      "close": 5.23,
-      "volume": 5
+      "low": 5.1601,
+      "close": 5.21,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-29T13:15:00",
+      "epoch": 1798568100,
+      "time_utc": "2026-12-29T18:15:00+00:00",
+      "open": 5.16,
+      "high": 5.16,
+      "low": 5.1201,
+      "close": 5.1201,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-29T13:20:00",
+      "epoch": 1798568400,
+      "time_utc": "2026-12-29T18:20:00+00:00",
+      "open": 5.12,
+      "high": 5.19,
+      "low": 5.1,
+      "close": 5.19,
+      "volume": 30
     }
   ]
 }
