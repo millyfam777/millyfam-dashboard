@@ -2,10 +2,10 @@
   "symbol": "SUNE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T12:43:00.729277",
+  "generated_at": "2026-12-29T12:53:02.379068",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 416,
+  "bar_count": 418,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4164,8 +4164,28 @@
       "open": 0.8775,
       "high": 0.8946,
       "low": 0.8775,
-      "close": 0.89,
-      "volume": 48
+      "close": 0.8859,
+      "volume": 61
+    },
+    {
+      "time": "2026-12-29T12:45:00",
+      "epoch": 1798566300,
+      "time_utc": "2026-12-29T17:45:00+00:00",
+      "open": 0.8774,
+      "high": 0.888,
+      "low": 0.8774,
+      "close": 0.888,
+      "volume": 20
+    },
+    {
+      "time": "2026-12-29T12:50:00",
+      "epoch": 1798566600,
+      "time_utc": "2026-12-29T17:50:00+00:00",
+      "open": 0.885,
+      "high": 0.885,
+      "low": 0.8849,
+      "close": 0.8849,
+      "volume": 31
     }
   ]
 }
