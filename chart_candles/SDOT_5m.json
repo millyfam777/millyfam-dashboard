@@ -2,10 +2,10 @@
   "symbol": "SDOT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T06:52:30.523412",
+  "generated_at": "2026-12-29T07:02:18.042039",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 395,
+  "bar_count": 397,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -3952,10 +3952,30 @@
       "epoch": 1798545000,
       "time_utc": "2026-12-29T11:50:00+00:00",
       "open": 1.278,
-      "high": 1.278,
+      "high": 1.28,
       "low": 1.278,
-      "close": 1.278,
-      "volume": 1
+      "close": 1.28,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-29T06:55:00",
+      "epoch": 1798545300,
+      "time_utc": "2026-12-29T11:55:00+00:00",
+      "open": 1.2795,
+      "high": 1.2795,
+      "low": 1.2795,
+      "close": 1.2795,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-29T07:00:00",
+      "epoch": 1798545600,
+      "time_utc": "2026-12-29T12:00:00+00:00",
+      "open": 1.27,
+      "high": 1.2731,
+      "low": 1.26,
+      "close": 1.26,
+      "volume": 32
     }
   ]
 }
