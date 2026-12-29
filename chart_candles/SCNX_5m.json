@@ -2,10 +2,10 @@
   "symbol": "SCNX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T04:13:30.459914",
+  "generated_at": "2026-12-29T04:18:29.259439",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 236,
+  "bar_count": 237,
   "candles": [
     {
       "time": "2026-12-28T07:20:00",
@@ -2366,6 +2366,16 @@
       "low": 1.16,
       "close": 1.16,
       "volume": 1
+    },
+    {
+      "time": "2026-12-29T04:15:00",
+      "epoch": 1798535700,
+      "time_utc": "2026-12-29T09:15:00+00:00",
+      "open": 1.16,
+      "high": 1.16,
+      "low": 1.16,
+      "close": 1.16,
+      "volume": 0
     }
   ]
 }

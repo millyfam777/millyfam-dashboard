@@ -2,10 +2,10 @@
   "symbol": "TULP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T04:12:37.773939",
+  "generated_at": "2026-12-29T04:22:36.774242",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 363,
+  "bar_count": 365,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -3631,6 +3631,26 @@
       "time": "2026-12-29T04:10:00",
       "epoch": 1798535400,
       "time_utc": "2026-12-29T09:10:00+00:00",
+      "open": 2.01,
+      "high": 2.01,
+      "low": 2.01,
+      "close": 2.01,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T04:15:00",
+      "epoch": 1798535700,
+      "time_utc": "2026-12-29T09:15:00+00:00",
+      "open": 2.01,
+      "high": 2.01,
+      "low": 2.01,
+      "close": 2.01,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T04:20:00",
+      "epoch": 1798536000,
+      "time_utc": "2026-12-29T09:20:00+00:00",
       "open": 2.01,
       "high": 2.01,
       "low": 2.01,
