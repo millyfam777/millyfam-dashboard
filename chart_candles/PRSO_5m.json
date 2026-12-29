@@ -2,10 +2,10 @@
   "symbol": "PRSO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T05:22:49.687970",
+  "generated_at": "2026-12-29T05:32:49.301090",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 377,
+  "bar_count": 379,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -3775,6 +3775,26 @@
       "high": 0.24,
       "low": 0.24,
       "close": 0.24,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T05:25:00",
+      "epoch": 1798539900,
+      "time_utc": "2026-12-29T10:25:00+00:00",
+      "open": 0.225,
+      "high": 0.225,
+      "low": 0.2207,
+      "close": 0.2207,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-29T05:30:00",
+      "epoch": 1798540200,
+      "time_utc": "2026-12-29T10:30:00+00:00",
+      "open": 0.2207,
+      "high": 0.2207,
+      "low": 0.2207,
+      "close": 0.2207,
       "volume": 0
     }
   ]
