@@ -2,10 +2,10 @@
   "symbol": "SGLD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:52:25.087365",
+  "generated_at": "2026-12-29T09:57:11.737080",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 293,
+  "bar_count": 294,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -2936,6 +2936,16 @@
       "low": 2.393,
       "close": 2.393,
       "volume": 1
+    },
+    {
+      "time": "2026-12-29T09:55:00",
+      "epoch": 1798556100,
+      "time_utc": "2026-12-29T14:55:00+00:00",
+      "open": 2.393,
+      "high": 2.393,
+      "low": 2.393,
+      "close": 2.393,
+      "volume": 0
     }
   ]
 }

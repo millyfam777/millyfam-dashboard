@@ -2,10 +2,10 @@
   "symbol": "BVC",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:53:33.453278",
+  "generated_at": "2026-12-29T09:57:57.252755",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 327,
+  "bar_count": 329,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -3271,10 +3271,30 @@
       "time": "2026-12-29T09:52:00",
       "epoch": 1798555920,
       "time_utc": "2026-12-29T14:52:00+00:00",
-      "open": 3.61,
-      "high": 3.61,
-      "low": 3.61,
-      "close": 3.61,
+      "open": 3.3,
+      "high": 3.45,
+      "low": 3.3,
+      "close": 3.45,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-29T09:54:00",
+      "epoch": 1798556040,
+      "time_utc": "2026-12-29T14:54:00+00:00",
+      "open": 3.45,
+      "high": 3.45,
+      "low": 3.45,
+      "close": 3.45,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:56:00",
+      "epoch": 1798556160,
+      "time_utc": "2026-12-29T14:56:00+00:00",
+      "open": 3.45,
+      "high": 3.45,
+      "low": 3.45,
+      "close": 3.45,
       "volume": 0
     }
   ]
