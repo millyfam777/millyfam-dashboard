@@ -2,10 +2,10 @@
   "symbol": "ROMA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T11:42:41.007947",
+  "generated_at": "2026-12-29T11:52:38.261563",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 147,
+  "bar_count": 149,
   "candles": [
     {
       "time": "2026-12-28T09:40:00",
@@ -1475,6 +1475,26 @@
       "high": 6.0,
       "low": 6.0,
       "close": 6.0,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T11:45:00",
+      "epoch": 1798562700,
+      "time_utc": "2026-12-29T16:45:00+00:00",
+      "open": 5.92,
+      "high": 5.92,
+      "low": 5.92,
+      "close": 5.92,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-29T11:50:00",
+      "epoch": 1798563000,
+      "time_utc": "2026-12-29T16:50:00+00:00",
+      "open": 5.92,
+      "high": 5.92,
+      "low": 5.92,
+      "close": 5.92,
       "volume": 0
     }
   ]
