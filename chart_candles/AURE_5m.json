@@ -2,10 +2,10 @@
   "symbol": "AURE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T19:02:48.384553",
+  "generated_at": "2026-12-28T19:12:50.214275",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 247,
+  "bar_count": 249,
   "candles": [
     {
       "time": "2026-12-24T06:00:00",
@@ -2476,6 +2476,26 @@
       "low": 1.0,
       "close": 1.0,
       "volume": 1
+    },
+    {
+      "time": "2026-12-28T19:05:00",
+      "epoch": 1798502700,
+      "time_utc": "2026-12-29T00:05:00+00:00",
+      "open": 1.0,
+      "high": 1.0,
+      "low": 1.0,
+      "close": 1.0,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T19:10:00",
+      "epoch": 1798503000,
+      "time_utc": "2026-12-29T00:10:00+00:00",
+      "open": 1.0,
+      "high": 1.0,
+      "low": 1.0,
+      "close": 1.0,
+      "volume": 0
     }
   ]
 }

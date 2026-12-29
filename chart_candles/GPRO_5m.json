@@ -2,10 +2,10 @@
   "symbol": "GPRO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T19:02:34.890862",
+  "generated_at": "2026-12-28T19:12:36.509335",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 505,
+  "bar_count": 507,
   "candles": [
     {
       "time": "2026-12-23T21:00:00",
@@ -5053,9 +5053,29 @@
       "time_utc": "2026-12-29T00:00:00+00:00",
       "open": 0.9321,
       "high": 0.939,
-      "low": 0.9301,
-      "close": 0.9343,
-      "volume": 325
+      "low": 0.915,
+      "close": 0.92,
+      "volume": 848
+    },
+    {
+      "time": "2026-12-28T19:05:00",
+      "epoch": 1798502700,
+      "time_utc": "2026-12-29T00:05:00+00:00",
+      "open": 0.9195,
+      "high": 0.92,
+      "low": 0.9164,
+      "close": 0.9196,
+      "volume": 286
+    },
+    {
+      "time": "2026-12-28T19:10:00",
+      "epoch": 1798503000,
+      "time_utc": "2026-12-29T00:10:00+00:00",
+      "open": 0.92,
+      "high": 0.9249,
+      "low": 0.9195,
+      "close": 0.9247,
+      "volume": 135
     }
   ]
 }
