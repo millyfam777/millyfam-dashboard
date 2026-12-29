@@ -2,10 +2,10 @@
   "symbol": "SPRC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T12:02:38.235785",
+  "generated_at": "2026-12-29T12:12:47.886935",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 457,
+  "bar_count": 459,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4572,10 +4572,30 @@
       "epoch": 1798563600,
       "time_utc": "2026-12-29T17:00:00+00:00",
       "open": 0.3171,
-      "high": 0.325,
+      "high": 0.3299,
       "low": 0.3115,
-      "close": 0.3179,
-      "volume": 791
+      "close": 0.322,
+      "volume": 1219
+    },
+    {
+      "time": "2026-12-29T12:05:00",
+      "epoch": 1798563900,
+      "time_utc": "2026-12-29T17:05:00+00:00",
+      "open": 0.324,
+      "high": 0.3299,
+      "low": 0.3158,
+      "close": 0.3247,
+      "volume": 539
+    },
+    {
+      "time": "2026-12-29T12:10:00",
+      "epoch": 1798564200,
+      "time_utc": "2026-12-29T17:10:00+00:00",
+      "open": 0.3251,
+      "high": 0.3251,
+      "low": 0.3159,
+      "close": 0.3169,
+      "volume": 90
     }
   ]
 }

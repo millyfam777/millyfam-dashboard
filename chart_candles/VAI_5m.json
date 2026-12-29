@@ -2,10 +2,10 @@
   "symbol": "VAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T12:03:28.117378",
+  "generated_at": "2026-12-29T12:13:24.763439",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 221,
+  "bar_count": 223,
   "candles": [
     {
       "time": "2026-12-28T04:10:00",
@@ -2213,9 +2213,29 @@
       "time_utc": "2026-12-29T17:00:00+00:00",
       "open": 3.8252,
       "high": 3.8999,
-      "low": 3.82,
-      "close": 3.8301,
-      "volume": 101
+      "low": 3.8,
+      "close": 3.88,
+      "volume": 152
+    },
+    {
+      "time": "2026-12-29T12:05:00",
+      "epoch": 1798563900,
+      "time_utc": "2026-12-29T17:05:00+00:00",
+      "open": 3.86,
+      "high": 3.88,
+      "low": 3.8,
+      "close": 3.8299,
+      "volume": 241
+    },
+    {
+      "time": "2026-12-29T12:10:00",
+      "epoch": 1798564200,
+      "time_utc": "2026-12-29T17:10:00+00:00",
+      "open": 3.82,
+      "high": 3.83,
+      "low": 3.75,
+      "close": 3.805,
+      "volume": 297
     }
   ]
 }
