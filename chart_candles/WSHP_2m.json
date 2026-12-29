@@ -2,10 +2,10 @@
   "symbol": "WSHP",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T15:02:11.882959",
+  "generated_at": "2026-12-29T15:07:08.865965",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 1232,
+  "bar_count": 1234,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -12325,7 +12325,27 @@
       "high": 0.5705,
       "low": 0.5705,
       "close": 0.5705,
-      "volume": 0
+      "volume": 1
+    },
+    {
+      "time": "2026-12-29T15:04:00",
+      "epoch": 1798574640,
+      "time_utc": "2026-12-29T20:04:00+00:00",
+      "open": 0.5434,
+      "high": 0.5434,
+      "low": 0.5434,
+      "close": 0.5434,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-29T15:06:00",
+      "epoch": 1798574760,
+      "time_utc": "2026-12-29T20:06:00+00:00",
+      "open": 0.5502,
+      "high": 0.5502,
+      "low": 0.5502,
+      "close": 0.5502,
+      "volume": 1
     }
   ]
 }
