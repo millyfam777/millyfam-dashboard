@@ -2,10 +2,10 @@
   "symbol": "DLXY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T06:02:26.961475",
+  "generated_at": "2026-12-29T06:12:25.333913",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 213,
+  "bar_count": 215,
   "candles": [
     {
       "time": "2026-12-28T04:20:00",
@@ -2136,6 +2136,26 @@
       "low": 1.15,
       "close": 1.15,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T06:05:00",
+      "epoch": 1798542300,
+      "time_utc": "2026-12-29T11:05:00+00:00",
+      "open": 1.15,
+      "high": 1.15,
+      "low": 1.15,
+      "close": 1.15,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T06:10:00",
+      "epoch": 1798542600,
+      "time_utc": "2026-12-29T11:10:00+00:00",
+      "open": 1.09,
+      "high": 1.09,
+      "low": 1.09,
+      "close": 1.09,
+      "volume": 1
     }
   ]
 }

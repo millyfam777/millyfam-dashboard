@@ -2,10 +2,10 @@
   "symbol": "ATOS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T06:02:53.878875",
+  "generated_at": "2026-12-29T06:12:53.328965",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 151,
+  "bar_count": 153,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -1511,6 +1511,26 @@
       "time": "2026-12-29T06:00:00",
       "epoch": 1798542000,
       "time_utc": "2026-12-29T11:00:00+00:00",
+      "open": 1.83,
+      "high": 1.83,
+      "low": 1.83,
+      "close": 1.83,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T06:05:00",
+      "epoch": 1798542300,
+      "time_utc": "2026-12-29T11:05:00+00:00",
+      "open": 1.83,
+      "high": 1.83,
+      "low": 1.83,
+      "close": 1.83,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T06:10:00",
+      "epoch": 1798542600,
+      "time_utc": "2026-12-29T11:10:00+00:00",
       "open": 1.83,
       "high": 1.83,
       "low": 1.83,
