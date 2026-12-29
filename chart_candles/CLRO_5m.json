@@ -2,10 +2,10 @@
   "symbol": "CLRO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:33:29.750387",
+  "generated_at": "2026-12-29T09:42:59.184347",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 316,
+  "bar_count": 318,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -3163,9 +3163,29 @@
       "time_utc": "2026-12-29T14:30:00+00:00",
       "open": 4.81,
       "high": 5.243,
-      "low": 4.56,
-      "close": 4.65,
-      "volume": 2340
+      "low": 4.51,
+      "close": 4.57,
+      "volume": 2648
+    },
+    {
+      "time": "2026-12-29T09:35:00",
+      "epoch": 1798554900,
+      "time_utc": "2026-12-29T14:35:00+00:00",
+      "open": 4.58,
+      "high": 4.68,
+      "low": 4.42,
+      "close": 4.6277,
+      "volume": 417
+    },
+    {
+      "time": "2026-12-29T09:40:00",
+      "epoch": 1798555200,
+      "time_utc": "2026-12-29T14:40:00+00:00",
+      "open": 4.65,
+      "high": 4.65,
+      "low": 4.5,
+      "close": 4.52,
+      "volume": 167
     }
   ]
 }

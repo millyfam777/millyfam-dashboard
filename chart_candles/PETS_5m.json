@@ -2,10 +2,10 @@
   "symbol": "PETS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:32:47.048122",
+  "generated_at": "2026-12-29T09:38:01.770338",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 169,
+  "bar_count": 170,
   "candles": [
     {
       "time": "2026-12-28T07:00:00",
@@ -1695,7 +1695,17 @@
       "high": 1.09,
       "low": 1.02,
       "close": 1.04,
-      "volume": 1444
+      "volume": 1507
+    },
+    {
+      "time": "2026-12-29T09:35:00",
+      "epoch": 1798554900,
+      "time_utc": "2026-12-29T14:35:00+00:00",
+      "open": 1.03,
+      "high": 1.04,
+      "low": 1.02,
+      "close": 1.025,
+      "volume": 128
     }
   ]
 }
