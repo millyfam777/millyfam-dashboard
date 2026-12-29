@@ -2,10 +2,10 @@
   "symbol": "BDAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T08:23:18.707197",
+  "generated_at": "2026-12-29T08:33:20.983157",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 413,
+  "bar_count": 415,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4134,8 +4134,28 @@
       "open": 2.8,
       "high": 2.81,
       "low": 2.77,
-      "close": 2.77,
-      "volume": 133
+      "close": 2.8,
+      "volume": 226
+    },
+    {
+      "time": "2026-12-29T08:25:00",
+      "epoch": 1798550700,
+      "time_utc": "2026-12-29T13:25:00+00:00",
+      "open": 2.8089,
+      "high": 2.81,
+      "low": 2.77,
+      "close": 2.78,
+      "volume": 170
+    },
+    {
+      "time": "2026-12-29T08:30:00",
+      "epoch": 1798551000,
+      "time_utc": "2026-12-29T13:30:00+00:00",
+      "open": 2.79,
+      "high": 2.79,
+      "low": 2.78,
+      "close": 2.78,
+      "volume": 49
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "RGTX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T08:22:14.342468",
+  "generated_at": "2026-12-29T08:27:13.934584",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 413,
+  "bar_count": 414,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4133,9 +4133,19 @@
       "time_utc": "2026-12-29T13:20:00+00:00",
       "open": 2.86,
       "high": 2.8661,
-      "low": 2.85,
-      "close": 2.85,
-      "volume": 87
+      "low": 2.8389,
+      "close": 2.845,
+      "volume": 105
+    },
+    {
+      "time": "2026-12-29T08:25:00",
+      "epoch": 1798550700,
+      "time_utc": "2026-12-29T13:25:00+00:00",
+      "open": 2.82,
+      "high": 2.825,
+      "low": 2.79,
+      "close": 2.799,
+      "volume": 60
     }
   ]
 }
