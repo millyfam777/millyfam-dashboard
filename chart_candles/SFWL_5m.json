@@ -2,10 +2,10 @@
   "symbol": "SFWL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T14:22:21.922249",
+  "generated_at": "2026-12-29T14:32:28.091710",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 173,
+  "bar_count": 175,
   "candles": [
     {
       "time": "2026-12-28T10:30:00",
@@ -1736,6 +1736,26 @@
       "low": 5.815,
       "close": 5.815,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T14:25:00",
+      "epoch": 1798572300,
+      "time_utc": "2026-12-29T19:25:00+00:00",
+      "open": 5.815,
+      "high": 5.815,
+      "low": 5.815,
+      "close": 5.815,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T14:30:00",
+      "epoch": 1798572600,
+      "time_utc": "2026-12-29T19:30:00+00:00",
+      "open": 5.815,
+      "high": 5.815,
+      "low": 5.815,
+      "close": 5.815,
+      "volume": 1
     }
   ]
 }
