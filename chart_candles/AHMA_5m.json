@@ -2,10 +2,10 @@
   "symbol": "AHMA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T17:23:13.611406",
+  "generated_at": "2026-12-29T17:33:13.617196",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 252,
+  "bar_count": 254,
   "candles": [
     {
       "time": "2026-12-28T07:55:00",
@@ -2525,6 +2525,26 @@
       "high": 0.98,
       "low": 0.98,
       "close": 0.98,
+      "volume": 20
+    },
+    {
+      "time": "2026-12-29T17:25:00",
+      "epoch": 1798583100,
+      "time_utc": "2026-12-29T22:25:00+00:00",
+      "open": 0.98,
+      "high": 0.98,
+      "low": 0.975,
+      "close": 0.975,
+      "volume": 30
+    },
+    {
+      "time": "2026-12-29T17:30:00",
+      "epoch": 1798583400,
+      "time_utc": "2026-12-29T22:30:00+00:00",
+      "open": 0.975,
+      "high": 0.975,
+      "low": 0.975,
+      "close": 0.975,
       "volume": 0
     }
   ]
