@@ -2,10 +2,10 @@
   "symbol": "ZBAO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T05:52:02.913010",
+  "generated_at": "2026-12-29T06:02:06.866107",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 292,
+  "bar_count": 294,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -2925,6 +2925,26 @@
       "high": 3.66,
       "low": 3.66,
       "close": 3.66,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T05:55:00",
+      "epoch": 1798541700,
+      "time_utc": "2026-12-29T10:55:00+00:00",
+      "open": 3.6,
+      "high": 3.6,
+      "low": 3.6,
+      "close": 3.6,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-29T06:00:00",
+      "epoch": 1798542000,
+      "time_utc": "2026-12-29T11:00:00+00:00",
+      "open": 3.6,
+      "high": 3.6,
+      "low": 3.6,
+      "close": 3.6,
       "volume": 0
     }
   ]
