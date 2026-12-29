@@ -2,10 +2,10 @@
   "symbol": "NFE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T10:22:06.654482",
+  "generated_at": "2026-12-29T10:32:30.472398",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 322,
+  "bar_count": 324,
   "candles": [
     {
       "time": "2026-12-28T04:00:00",
@@ -3224,8 +3224,28 @@
       "open": 6.49,
       "high": 6.58,
       "low": 6.47,
-      "close": 6.51,
-      "volume": 181
+      "close": 6.48,
+      "volume": 257
+    },
+    {
+      "time": "2026-12-29T10:25:00",
+      "epoch": 1798557900,
+      "time_utc": "2026-12-29T15:25:00+00:00",
+      "open": 6.48,
+      "high": 6.84,
+      "low": 6.47,
+      "close": 6.82,
+      "volume": 424
+    },
+    {
+      "time": "2026-12-29T10:30:00",
+      "epoch": 1798558200,
+      "time_utc": "2026-12-29T15:30:00+00:00",
+      "open": 6.83,
+      "high": 6.87,
+      "low": 6.62,
+      "close": 6.62,
+      "volume": 125
     }
   ]
 }
