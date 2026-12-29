@@ -2,10 +2,10 @@
   "symbol": "PRFX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:42:07.383222",
+  "generated_at": "2026-12-29T09:47:13.901481",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 299,
+  "bar_count": 300,
   "candles": [
     {
       "time": "2026-12-27T21:30:00",
@@ -2995,7 +2995,17 @@
       "high": 1.7899,
       "low": 1.75,
       "close": 1.77,
-      "volume": 24
+      "volume": 30
+    },
+    {
+      "time": "2026-12-29T09:45:00",
+      "epoch": 1798555500,
+      "time_utc": "2026-12-29T14:45:00+00:00",
+      "open": 1.77,
+      "high": 1.7899,
+      "low": 1.77,
+      "close": 1.7899,
+      "volume": 2
     }
   ]
 }

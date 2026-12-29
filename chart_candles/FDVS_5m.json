@@ -2,10 +2,10 @@
   "symbol": "FDVS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:42:32.932700",
+  "generated_at": "2026-12-29T09:47:37.078100",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 233,
+  "bar_count": 234,
   "candles": [
     {
       "time": "2026-12-28T10:00:00",
@@ -2331,10 +2331,20 @@
       "time": "2026-12-29T09:40:00",
       "epoch": 1798555200,
       "time_utc": "2026-12-29T14:40:00+00:00",
-      "open": 1.7486,
-      "high": 1.7486,
-      "low": 1.7486,
-      "close": 1.7486,
+      "open": 1.545,
+      "high": 1.545,
+      "low": 1.545,
+      "close": 1.545,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-29T09:45:00",
+      "epoch": 1798555500,
+      "time_utc": "2026-12-29T14:45:00+00:00",
+      "open": 1.545,
+      "high": 1.545,
+      "low": 1.545,
+      "close": 1.545,
       "volume": 0
     }
   ]
