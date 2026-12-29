@@ -2,10 +2,10 @@
   "symbol": "SRTM",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T19:52:09.454347",
+  "generated_at": "2026-12-28T20:02:10.224210",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 143,
+  "bar_count": 144,
   "candles": [
     {
       "time": "2026-12-28T08:00:00",
@@ -1431,6 +1431,16 @@
       "time": "2026-12-28T19:50:00",
       "epoch": 1798505400,
       "time_utc": "2026-12-29T00:50:00+00:00",
+      "open": 1.07,
+      "high": 1.07,
+      "low": 1.07,
+      "close": 1.07,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T19:55:00",
+      "epoch": 1798505700,
+      "time_utc": "2026-12-29T00:55:00+00:00",
       "open": 1.07,
       "high": 1.07,
       "low": 1.07,

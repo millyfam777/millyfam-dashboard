@@ -2,10 +2,10 @@
   "symbol": "SCAG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T19:53:09.933724",
+  "generated_at": "2026-12-28T20:03:09.401570",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 186,
+  "bar_count": 187,
   "candles": [
     {
       "time": "2026-12-24T11:20:00",
@@ -1861,6 +1861,16 @@
       "time": "2026-12-28T19:50:00",
       "epoch": 1798505400,
       "time_utc": "2026-12-29T00:50:00+00:00",
+      "open": 1.55,
+      "high": 1.55,
+      "low": 1.55,
+      "close": 1.55,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-28T19:55:00",
+      "epoch": 1798505700,
+      "time_utc": "2026-12-29T00:55:00+00:00",
       "open": 1.55,
       "high": 1.55,
       "low": 1.55,
