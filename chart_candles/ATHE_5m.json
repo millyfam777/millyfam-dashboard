@@ -2,10 +2,10 @@
   "symbol": "ATHE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T11:32:16.741198",
+  "generated_at": "2026-12-29T11:42:38.660319",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 151,
+  "bar_count": 153,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -1516,6 +1516,26 @@
       "low": 1.73,
       "close": 1.77,
       "volume": 30
+    },
+    {
+      "time": "2026-12-29T11:35:00",
+      "epoch": 1798562100,
+      "time_utc": "2026-12-29T16:35:00+00:00",
+      "open": 1.78,
+      "high": 1.82,
+      "low": 1.775,
+      "close": 1.81,
+      "volume": 127
+    },
+    {
+      "time": "2026-12-29T11:40:00",
+      "epoch": 1798562400,
+      "time_utc": "2026-12-29T16:40:00+00:00",
+      "open": 1.81,
+      "high": 1.81,
+      "low": 1.81,
+      "close": 1.81,
+      "volume": 0
     }
   ]
 }
