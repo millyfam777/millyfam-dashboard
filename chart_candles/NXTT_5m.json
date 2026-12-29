@@ -2,10 +2,10 @@
   "symbol": "NXTT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T10:12:51.553124",
+  "generated_at": "2026-12-29T10:22:13.837796",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 138,
+  "bar_count": 140,
   "candles": [
     {
       "time": "2026-12-28T09:45:00",
@@ -1382,10 +1382,30 @@
       "epoch": 1798557000,
       "time_utc": "2026-12-29T15:10:00+00:00",
       "open": 6.71,
-      "high": 6.71,
+      "high": 7.2,
       "low": 6.71,
-      "close": 6.71,
-      "volume": 1
+      "close": 7.2,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-29T10:15:00",
+      "epoch": 1798557300,
+      "time_utc": "2026-12-29T15:15:00+00:00",
+      "open": 6.92,
+      "high": 7.0,
+      "low": 6.92,
+      "close": 7.0,
+      "volume": 13
+    },
+    {
+      "time": "2026-12-29T10:20:00",
+      "epoch": 1798557600,
+      "time_utc": "2026-12-29T15:20:00+00:00",
+      "open": 7.0,
+      "high": 7.0,
+      "low": 7.0,
+      "close": 7.0,
+      "volume": 0
     }
   ]
 }
