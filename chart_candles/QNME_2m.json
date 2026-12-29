@@ -2,10 +2,10 @@
   "symbol": "QNME",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T13:22:58.286463",
+  "generated_at": "2026-12-29T13:27:45.823615",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 804,
+  "bar_count": 806,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -8044,8 +8044,28 @@
       "open": 3.47,
       "high": 3.48,
       "low": 3.23,
-      "close": 3.41,
-      "volume": 424
+      "close": 3.26,
+      "volume": 1352
+    },
+    {
+      "time": "2026-12-29T13:24:00",
+      "epoch": 1798568640,
+      "time_utc": "2026-12-29T18:24:00+00:00",
+      "open": 3.27,
+      "high": 3.37,
+      "low": 3.02,
+      "close": 3.02,
+      "volume": 1797
+    },
+    {
+      "time": "2026-12-29T13:26:00",
+      "epoch": 1798568760,
+      "time_utc": "2026-12-29T18:26:00+00:00",
+      "open": 3.11,
+      "high": 3.11,
+      "low": 2.43,
+      "close": 2.53,
+      "volume": 3019
     }
   ]
 }
