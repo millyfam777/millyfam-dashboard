@@ -2,10 +2,10 @@
   "symbol": "JWEL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T15:12:12.301617",
+  "generated_at": "2026-12-29T15:22:09.884338",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 195,
+  "bar_count": 197,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -1951,6 +1951,26 @@
       "time": "2026-12-29T15:10:00",
       "epoch": 1798575000,
       "time_utc": "2026-12-29T20:10:00+00:00",
+      "open": 1.525,
+      "high": 1.525,
+      "low": 1.525,
+      "close": 1.525,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T15:15:00",
+      "epoch": 1798575300,
+      "time_utc": "2026-12-29T20:15:00+00:00",
+      "open": 1.525,
+      "high": 1.525,
+      "low": 1.525,
+      "close": 1.525,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T15:20:00",
+      "epoch": 1798575600,
+      "time_utc": "2026-12-29T20:20:00+00:00",
       "open": 1.525,
       "high": 1.525,
       "low": 1.525,
