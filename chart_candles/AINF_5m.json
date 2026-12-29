@@ -2,10 +2,10 @@
   "symbol": "AINF",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:43:31.546879",
+  "generated_at": "2026-12-29T07:53:27.968655",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 128,
+  "bar_count": 130,
   "candles": [
     {
       "time": "2026-12-28T09:35:00",
@@ -1281,6 +1281,26 @@
       "time": "2026-12-29T07:40:00",
       "epoch": 1798548000,
       "time_utc": "2026-12-29T12:40:00+00:00",
+      "open": 17.68,
+      "high": 17.68,
+      "low": 17.68,
+      "close": 17.68,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:45:00",
+      "epoch": 1798548300,
+      "time_utc": "2026-12-29T12:45:00+00:00",
+      "open": 17.68,
+      "high": 17.68,
+      "low": 17.68,
+      "close": 17.68,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:50:00",
+      "epoch": 1798548600,
+      "time_utc": "2026-12-29T12:50:00+00:00",
       "open": 17.68,
       "high": 17.68,
       "low": 17.68,

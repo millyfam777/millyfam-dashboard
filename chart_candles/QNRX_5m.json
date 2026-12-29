@@ -2,10 +2,10 @@
   "symbol": "QNRX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:42:07.260304",
+  "generated_at": "2026-12-29T07:47:02.400226",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 223,
+  "bar_count": 224,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -2231,6 +2231,16 @@
       "time": "2026-12-29T07:40:00",
       "epoch": 1798548000,
       "time_utc": "2026-12-29T12:40:00+00:00",
+      "open": 3.59,
+      "high": 3.59,
+      "low": 3.59,
+      "close": 3.59,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:45:00",
+      "epoch": 1798548300,
+      "time_utc": "2026-12-29T12:45:00+00:00",
       "open": 3.59,
       "high": 3.59,
       "low": 3.59,

@@ -2,10 +2,10 @@
   "symbol": "CIIT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:42:37.792112",
+  "generated_at": "2026-12-29T07:52:39.144970",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 232,
+  "bar_count": 234,
   "candles": [
     {
       "time": "2026-12-28T06:40:00",
@@ -2325,6 +2325,26 @@
       "high": 1.5524,
       "low": 1.5524,
       "close": 1.5524,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:45:00",
+      "epoch": 1798548300,
+      "time_utc": "2026-12-29T12:45:00+00:00",
+      "open": 1.44,
+      "high": 1.44,
+      "low": 1.44,
+      "close": 1.44,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-29T07:50:00",
+      "epoch": 1798548600,
+      "time_utc": "2026-12-29T12:50:00+00:00",
+      "open": 1.44,
+      "high": 1.44,
+      "low": 1.44,
+      "close": 1.44,
       "volume": 0
     }
   ]

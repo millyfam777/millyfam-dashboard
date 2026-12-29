@@ -2,10 +2,10 @@
   "symbol": "HDRN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:42:53.762953",
+  "generated_at": "2026-12-29T07:52:28.165534",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 285,
+  "bar_count": 287,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -2856,6 +2856,26 @@
       "low": 0.2152,
       "close": 0.2152,
       "volume": 1
+    },
+    {
+      "time": "2026-12-29T07:45:00",
+      "epoch": 1798548300,
+      "time_utc": "2026-12-29T12:45:00+00:00",
+      "open": 0.2152,
+      "high": 0.2152,
+      "low": 0.2152,
+      "close": 0.2152,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:50:00",
+      "epoch": 1798548600,
+      "time_utc": "2026-12-29T12:50:00+00:00",
+      "open": 0.2152,
+      "high": 0.2152,
+      "low": 0.2152,
+      "close": 0.2152,
+      "volume": 0
     }
   ]
 }
