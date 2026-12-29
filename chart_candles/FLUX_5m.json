@@ -2,10 +2,10 @@
   "symbol": "FLUX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T05:02:15.937165",
+  "generated_at": "2026-12-29T05:12:13.890873",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 272,
+  "bar_count": 274,
   "candles": [
     {
       "time": "2026-12-28T05:25:00",
@@ -2721,6 +2721,26 @@
       "time": "2026-12-29T05:00:00",
       "epoch": 1798538400,
       "time_utc": "2026-12-29T10:00:00+00:00",
+      "open": 0.19,
+      "high": 0.19,
+      "low": 0.19,
+      "close": 0.19,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T05:05:00",
+      "epoch": 1798538700,
+      "time_utc": "2026-12-29T10:05:00+00:00",
+      "open": 0.19,
+      "high": 0.19,
+      "low": 0.19,
+      "close": 0.19,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T05:10:00",
+      "epoch": 1798539000,
+      "time_utc": "2026-12-29T10:10:00+00:00",
       "open": 0.19,
       "high": 0.19,
       "low": 0.19,
