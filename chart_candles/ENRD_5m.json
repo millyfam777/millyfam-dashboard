@@ -2,10 +2,10 @@
   "symbol": "ENRD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T15:53:34.440070",
+  "generated_at": "2026-12-29T15:58:36.460589",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 490,
+  "bar_count": 491,
   "candles": [
     {
       "time": "2026-12-27T22:05:00",
@@ -4902,10 +4902,20 @@
       "epoch": 1798577400,
       "time_utc": "2026-12-29T20:50:00+00:00",
       "open": 0.7436,
-      "high": 0.75,
+      "high": 0.7501,
       "low": 0.7366,
-      "close": 0.7484,
-      "volume": 1236
+      "close": 0.75,
+      "volume": 2090
+    },
+    {
+      "time": "2026-12-29T15:55:00",
+      "epoch": 1798577700,
+      "time_utc": "2026-12-29T20:55:00+00:00",
+      "open": 0.75,
+      "high": 0.8032,
+      "low": 0.7499,
+      "close": 0.7999,
+      "volume": 6588
     }
   ]
 }
