@@ -2,10 +2,10 @@
   "symbol": "CLDI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T12:52:38.480209",
+  "generated_at": "2026-12-29T13:02:31.678792",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 467,
+  "bar_count": 469,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4673,9 +4673,29 @@
       "time_utc": "2026-12-29T17:50:00+00:00",
       "open": 1.215,
       "high": 1.22,
-      "low": 1.2111,
-      "close": 1.215,
-      "volume": 39
+      "low": 1.21,
+      "close": 1.2107,
+      "volume": 61
+    },
+    {
+      "time": "2026-12-29T12:55:00",
+      "epoch": 1798566900,
+      "time_utc": "2026-12-29T17:55:00+00:00",
+      "open": 1.22,
+      "high": 1.22,
+      "low": 1.18,
+      "close": 1.21,
+      "volume": 108
+    },
+    {
+      "time": "2026-12-29T13:00:00",
+      "epoch": 1798567200,
+      "time_utc": "2026-12-29T18:00:00+00:00",
+      "open": 1.215,
+      "high": 1.215,
+      "low": 1.2102,
+      "close": 1.2102,
+      "volume": 15
     }
   ]
 }
