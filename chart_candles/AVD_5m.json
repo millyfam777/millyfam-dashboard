@@ -2,10 +2,10 @@
   "symbol": "AVD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:52:23.167041",
+  "generated_at": "2026-12-29T07:57:26.308401",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 230,
+  "bar_count": 231,
   "candles": [
     {
       "time": "2026-12-28T08:35:00",
@@ -2306,6 +2306,16 @@
       "low": 0.84,
       "close": 0.84,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:55:00",
+      "epoch": 1798548900,
+      "time_utc": "2026-12-29T12:55:00+00:00",
+      "open": 0.91,
+      "high": 0.91,
+      "low": 0.91,
+      "close": 0.91,
+      "volume": 3
     }
   ]
 }

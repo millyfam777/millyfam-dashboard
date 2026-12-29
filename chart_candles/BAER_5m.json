@@ -2,10 +2,10 @@
   "symbol": "BAER",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:52:46.405714",
+  "generated_at": "2026-12-29T08:02:31.384186",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 291,
+  "bar_count": 293,
   "candles": [
     {
       "time": "2026-12-28T06:40:00",
@@ -2916,6 +2916,26 @@
       "low": 0.184,
       "close": 0.184,
       "volume": 1
+    },
+    {
+      "time": "2026-12-29T07:55:00",
+      "epoch": 1798548900,
+      "time_utc": "2026-12-29T12:55:00+00:00",
+      "open": 0.184,
+      "high": 0.184,
+      "low": 0.184,
+      "close": 0.184,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T08:00:00",
+      "epoch": 1798549200,
+      "time_utc": "2026-12-29T13:00:00+00:00",
+      "open": 0.1839,
+      "high": 0.1839,
+      "low": 0.1839,
+      "close": 0.1839,
+      "volume": 8
     }
   ]
 }
