@@ -2,10 +2,10 @@
   "symbol": "QUAT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T10:02:38.157532",
+  "generated_at": "2026-12-29T10:12:49.265484",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 150,
+  "bar_count": 152,
   "candles": [
     {
       "time": "2026-12-28T08:45:00",
@@ -1501,6 +1501,26 @@
       "time": "2026-12-29T10:00:00",
       "epoch": 1798556400,
       "time_utc": "2026-12-29T15:00:00+00:00",
+      "open": 28.2,
+      "high": 28.2,
+      "low": 28.2,
+      "close": 28.2,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T10:05:00",
+      "epoch": 1798556700,
+      "time_utc": "2026-12-29T15:05:00+00:00",
+      "open": 28.2,
+      "high": 28.2,
+      "low": 28.2,
+      "close": 28.2,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T10:10:00",
+      "epoch": 1798557000,
+      "time_utc": "2026-12-29T15:10:00+00:00",
       "open": 28.2,
       "high": 28.2,
       "low": 28.2,
