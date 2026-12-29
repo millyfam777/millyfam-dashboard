@@ -2,10 +2,10 @@
   "symbol": "CTW",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-28T19:43:28.034664",
+  "generated_at": "2026-12-28T19:53:27.890479",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 210,
+  "bar_count": 212,
   "candles": [
     {
       "time": "2026-12-24T09:45:00",
@@ -2104,8 +2104,28 @@
       "open": 1.51,
       "high": 1.6,
       "low": 1.51,
-      "close": 1.6,
-      "volume": 23
+      "close": 1.56,
+      "volume": 27
+    },
+    {
+      "time": "2026-12-28T19:45:00",
+      "epoch": 1798505100,
+      "time_utc": "2026-12-29T00:45:00+00:00",
+      "open": 1.51,
+      "high": 1.51,
+      "low": 1.51,
+      "close": 1.51,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-28T19:50:00",
+      "epoch": 1798505400,
+      "time_utc": "2026-12-29T00:50:00+00:00",
+      "open": 1.51,
+      "high": 1.51,
+      "low": 1.51,
+      "close": 1.51,
+      "volume": 1
     }
   ]
 }
