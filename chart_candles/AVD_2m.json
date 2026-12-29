@@ -2,10 +2,10 @@
   "symbol": "AVD",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:03:26.359111",
+  "generated_at": "2026-12-29T07:08:28.505251",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 549,
+  "bar_count": 552,
   "candles": [
     {
       "time": "2026-12-28T08:34:00",
@@ -5496,6 +5496,36 @@
       "low": 0.887,
       "close": 0.887,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:04:00",
+      "epoch": 1798545840,
+      "time_utc": "2026-12-29T12:04:00+00:00",
+      "open": 0.887,
+      "high": 0.887,
+      "low": 0.887,
+      "close": 0.887,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:06:00",
+      "epoch": 1798545960,
+      "time_utc": "2026-12-29T12:06:00+00:00",
+      "open": 0.887,
+      "high": 0.887,
+      "low": 0.887,
+      "close": 0.887,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:08:00",
+      "epoch": 1798546080,
+      "time_utc": "2026-12-29T12:08:00+00:00",
+      "open": 0.852,
+      "high": 0.9047,
+      "low": 0.852,
+      "close": 0.9047,
+      "volume": 17
     }
   ]
 }

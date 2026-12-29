@@ -2,10 +2,10 @@
   "symbol": "WRN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T07:03:19.992603",
+  "generated_at": "2026-12-29T07:13:24.866318",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 312,
+  "bar_count": 314,
   "candles": [
     {
       "time": "2026-12-28T02:30:00",
@@ -3121,6 +3121,26 @@
       "time": "2026-12-29T07:00:00",
       "epoch": 1798545600,
       "time_utc": "2026-12-29T12:00:00+00:00",
+      "open": 1.3621,
+      "high": 1.3621,
+      "low": 1.3621,
+      "close": 1.3621,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:05:00",
+      "epoch": 1798545900,
+      "time_utc": "2026-12-29T12:05:00+00:00",
+      "open": 1.3621,
+      "high": 1.3621,
+      "low": 1.3621,
+      "close": 1.3621,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T07:10:00",
+      "epoch": 1798546200,
+      "time_utc": "2026-12-29T12:10:00+00:00",
       "open": 1.3621,
       "high": 1.3621,
       "low": 1.3621,
