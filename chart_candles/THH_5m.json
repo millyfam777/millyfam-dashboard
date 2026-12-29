@@ -2,10 +2,10 @@
   "symbol": "THH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T14:02:43.250732",
+  "generated_at": "2026-12-29T14:12:46.544711",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 235,
+  "bar_count": 237,
   "candles": [
     {
       "time": "2026-12-28T04:55:00",
@@ -2356,6 +2356,26 @@
       "low": 2.78,
       "close": 2.78,
       "volume": 18
+    },
+    {
+      "time": "2026-12-29T14:05:00",
+      "epoch": 1798571100,
+      "time_utc": "2026-12-29T19:05:00+00:00",
+      "open": 2.76,
+      "high": 2.76,
+      "low": 2.76,
+      "close": 2.76,
+      "volume": 19
+    },
+    {
+      "time": "2026-12-29T14:10:00",
+      "epoch": 1798571400,
+      "time_utc": "2026-12-29T19:10:00+00:00",
+      "open": 2.78,
+      "high": 2.78,
+      "low": 2.78,
+      "close": 2.78,
+      "volume": 1
     }
   ]
 }

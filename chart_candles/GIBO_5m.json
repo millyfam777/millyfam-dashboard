@@ -2,10 +2,10 @@
   "symbol": "GIBO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T14:02:19.772120",
+  "generated_at": "2026-12-29T14:07:15.320420",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 247,
+  "bar_count": 248,
   "candles": [
     {
       "time": "2026-12-28T08:30:00",
@@ -2476,6 +2476,16 @@
       "low": 67.58,
       "close": 67.58,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T14:05:00",
+      "epoch": 1798571100,
+      "time_utc": "2026-12-29T19:05:00+00:00",
+      "open": 65.49,
+      "high": 65.49,
+      "low": 65.49,
+      "close": 65.49,
+      "volume": 5
     }
   ]
 }
