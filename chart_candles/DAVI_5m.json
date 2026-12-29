@@ -2,10 +2,10 @@
   "symbol": "DAVI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T16:12:21.858078",
+  "generated_at": "2026-12-29T16:22:18.908287",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 473,
+  "bar_count": 475,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4734,8 +4734,28 @@
       "open": 0.3164,
       "high": 0.3165,
       "low": 0.3071,
-      "close": 0.3165,
-      "volume": 41
+      "close": 0.309,
+      "volume": 48
+    },
+    {
+      "time": "2026-12-29T16:15:00",
+      "epoch": 1798578900,
+      "time_utc": "2026-12-29T21:15:00+00:00",
+      "open": 0.3,
+      "high": 0.3,
+      "low": 0.29,
+      "close": 0.29,
+      "volume": 50
+    },
+    {
+      "time": "2026-12-29T16:20:00",
+      "epoch": 1798579200,
+      "time_utc": "2026-12-29T21:20:00+00:00",
+      "open": 0.29,
+      "high": 0.29,
+      "low": 0.29,
+      "close": 0.29,
+      "volume": 0
     }
   ]
 }
