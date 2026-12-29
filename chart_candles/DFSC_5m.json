@@ -2,10 +2,10 @@
   "symbol": "DFSC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T15:22:36.316202",
+  "generated_at": "2026-12-29T15:32:49.331072",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 214,
+  "bar_count": 216,
   "candles": [
     {
       "time": "2026-12-28T08:40:00",
@@ -2142,10 +2142,30 @@
       "epoch": 1798575600,
       "time_utc": "2026-12-29T20:20:00+00:00",
       "open": 12.77,
-      "high": 12.78,
+      "high": 12.79,
       "low": 12.77,
-      "close": 12.78,
-      "volume": 7
+      "close": 12.79,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-29T15:25:00",
+      "epoch": 1798575900,
+      "time_utc": "2026-12-29T20:25:00+00:00",
+      "open": 12.79,
+      "high": 12.79,
+      "low": 12.79,
+      "close": 12.79,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T15:30:00",
+      "epoch": 1798576200,
+      "time_utc": "2026-12-29T20:30:00+00:00",
+      "open": 12.55,
+      "high": 12.55,
+      "low": 12.31,
+      "close": 12.5,
+      "volume": 41
     }
   ]
 }

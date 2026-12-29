@@ -2,10 +2,10 @@
   "symbol": "XTNT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T15:22:02.714858",
+  "generated_at": "2026-12-29T15:32:02.777083",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 455,
+  "bar_count": 457,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4555,7 +4555,27 @@
       "high": 0.15,
       "low": 0.1499,
       "close": 0.15,
-      "volume": 78
+      "volume": 80
+    },
+    {
+      "time": "2026-12-29T15:25:00",
+      "epoch": 1798575900,
+      "time_utc": "2026-12-29T20:25:00+00:00",
+      "open": 0.15,
+      "high": 0.15,
+      "low": 0.15,
+      "close": 0.15,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-29T15:30:00",
+      "epoch": 1798576200,
+      "time_utc": "2026-12-29T20:30:00+00:00",
+      "open": 0.15,
+      "high": 0.15,
+      "low": 0.15,
+      "close": 0.15,
+      "volume": 1
     }
   ]
 }

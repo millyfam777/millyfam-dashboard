@@ -2,10 +2,10 @@
   "symbol": "MWG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T15:22:21.943573",
+  "generated_at": "2026-12-29T15:32:22.435067",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 265,
+  "bar_count": 267,
   "candles": [
     {
       "time": "2026-12-28T09:20:00",
@@ -2656,6 +2656,26 @@
       "low": 2.54,
       "close": 2.54,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T15:25:00",
+      "epoch": 1798575900,
+      "time_utc": "2026-12-29T20:25:00+00:00",
+      "open": 2.54,
+      "high": 2.54,
+      "low": 2.54,
+      "close": 2.54,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T15:30:00",
+      "epoch": 1798576200,
+      "time_utc": "2026-12-29T20:30:00+00:00",
+      "open": 2.415,
+      "high": 2.415,
+      "low": 2.415,
+      "close": 2.415,
+      "volume": 1
     }
   ]
 }
