@@ -2,10 +2,10 @@
   "symbol": "CURX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:13:31.646235",
+  "generated_at": "2026-12-29T09:23:31.452414",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 164,
+  "bar_count": 166,
   "candles": [
     {
       "time": "2026-12-28T09:35:00",
@@ -1646,6 +1646,26 @@
       "low": 3.64,
       "close": 3.64,
       "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:15:00",
+      "epoch": 1798553700,
+      "time_utc": "2026-12-29T14:15:00+00:00",
+      "open": 3.79,
+      "high": 3.83,
+      "low": 3.79,
+      "close": 3.81,
+      "volume": 16
+    },
+    {
+      "time": "2026-12-29T09:20:00",
+      "epoch": 1798554000,
+      "time_utc": "2026-12-29T14:20:00+00:00",
+      "open": 3.86,
+      "high": 3.86,
+      "low": 3.86,
+      "close": 3.86,
+      "volume": 1
     }
   ]
 }

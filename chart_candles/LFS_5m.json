@@ -2,10 +2,10 @@
   "symbol": "LFS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T09:12:11.645056",
+  "generated_at": "2026-12-29T09:22:02.347113",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 261,
+  "bar_count": 263,
   "candles": [
     {
       "time": "2026-12-27T23:15:00",
@@ -2611,6 +2611,26 @@
       "time": "2026-12-29T09:10:00",
       "epoch": 1798553400,
       "time_utc": "2026-12-29T14:10:00+00:00",
+      "open": 1.33,
+      "high": 1.33,
+      "low": 1.33,
+      "close": 1.33,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:15:00",
+      "epoch": 1798553700,
+      "time_utc": "2026-12-29T14:15:00+00:00",
+      "open": 1.33,
+      "high": 1.33,
+      "low": 1.33,
+      "close": 1.33,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T09:20:00",
+      "epoch": 1798554000,
+      "time_utc": "2026-12-29T14:20:00+00:00",
       "open": 1.33,
       "high": 1.33,
       "low": 1.33,
