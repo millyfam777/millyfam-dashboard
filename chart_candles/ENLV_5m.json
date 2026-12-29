@@ -2,10 +2,10 @@
   "symbol": "ENLV",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T11:22:17.681437",
+  "generated_at": "2026-12-29T11:27:04.980254",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 215,
+  "bar_count": 216,
   "candles": [
     {
       "time": "2026-12-28T08:00:00",
@@ -2156,6 +2156,16 @@
       "low": 1.5379,
       "close": 1.5379,
       "volume": 2
+    },
+    {
+      "time": "2026-12-29T11:25:00",
+      "epoch": 1798561500,
+      "time_utc": "2026-12-29T16:25:00+00:00",
+      "open": 1.53,
+      "high": 1.53,
+      "low": 1.53,
+      "close": 1.53,
+      "volume": 1
     }
   ]
 }

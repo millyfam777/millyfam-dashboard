@@ -2,10 +2,10 @@
   "symbol": "GEMI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T11:22:34.780402",
+  "generated_at": "2026-12-29T11:32:46.075758",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 430,
+  "bar_count": 432,
   "candles": [
     {
       "time": "2026-12-27T22:35:00",
@@ -4302,10 +4302,30 @@
       "epoch": 1798561200,
       "time_utc": "2026-12-29T16:20:00+00:00",
       "open": 1.62,
-      "high": 1.6277,
+      "high": 1.63,
+      "low": 1.6,
+      "close": 1.6253,
+      "volume": 1761
+    },
+    {
+      "time": "2026-12-29T11:25:00",
+      "epoch": 1798561500,
+      "time_utc": "2026-12-29T16:25:00+00:00",
+      "open": 1.63,
+      "high": 1.635,
       "low": 1.61,
       "close": 1.61,
-      "volume": 612
+      "volume": 1156
+    },
+    {
+      "time": "2026-12-29T11:30:00",
+      "epoch": 1798561800,
+      "time_utc": "2026-12-29T16:30:00+00:00",
+      "open": 1.6123,
+      "high": 1.62,
+      "low": 1.595,
+      "close": 1.6,
+      "volume": 1153
     }
   ]
 }

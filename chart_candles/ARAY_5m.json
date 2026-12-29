@@ -2,10 +2,10 @@
   "symbol": "ARAY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T11:22:15.334863",
+  "generated_at": "2026-12-29T11:32:23.991376",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 180,
+  "bar_count": 182,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -1802,10 +1802,30 @@
       "epoch": 1798561200,
       "time_utc": "2026-12-29T16:20:00+00:00",
       "open": 7.3197,
-      "high": 7.3197,
+      "high": 7.39,
       "low": 7.3197,
-      "close": 7.3197,
-      "volume": 1
+      "close": 7.39,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-29T11:25:00",
+      "epoch": 1798561500,
+      "time_utc": "2026-12-29T16:25:00+00:00",
+      "open": 7.4299,
+      "high": 7.4299,
+      "low": 7.314,
+      "close": 7.365,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-29T11:30:00",
+      "epoch": 1798561800,
+      "time_utc": "2026-12-29T16:30:00+00:00",
+      "open": 7.365,
+      "high": 7.365,
+      "low": 7.365,
+      "close": 7.365,
+      "volume": 0
     }
   ]
 }
