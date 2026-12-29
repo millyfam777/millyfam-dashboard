@@ -2,10 +2,10 @@
   "symbol": "SAGT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T11:52:40.500806",
+  "generated_at": "2026-12-29T12:02:31.064637",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 315,
+  "bar_count": 317,
   "candles": [
     {
       "time": "2026-12-28T01:45:00",
@@ -3152,10 +3152,30 @@
       "epoch": 1798563000,
       "time_utc": "2026-12-29T16:50:00+00:00",
       "open": 1.06,
-      "high": 1.0691,
+      "high": 1.07,
       "low": 1.05,
-      "close": 1.0526,
-      "volume": 75
+      "close": 1.06,
+      "volume": 213
+    },
+    {
+      "time": "2026-12-29T11:55:00",
+      "epoch": 1798563300,
+      "time_utc": "2026-12-29T16:55:00+00:00",
+      "open": 1.06,
+      "high": 1.07,
+      "low": 1.04,
+      "close": 1.0445,
+      "volume": 114
+    },
+    {
+      "time": "2026-12-29T12:00:00",
+      "epoch": 1798563600,
+      "time_utc": "2026-12-29T17:00:00+00:00",
+      "open": 1.06,
+      "high": 1.06,
+      "low": 1.05,
+      "close": 1.05,
+      "volume": 25
     }
   ]
 }
