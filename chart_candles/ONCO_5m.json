@@ -2,10 +2,10 @@
   "symbol": "ONCO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T18:22:43.972125",
+  "generated_at": "2026-12-29T18:32:42.584793",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 367,
+  "bar_count": 369,
   "candles": [
     {
       "time": "2026-12-28T04:35:00",
@@ -3676,6 +3676,26 @@
       "low": 1.1,
       "close": 1.1,
       "volume": 25
+    },
+    {
+      "time": "2026-12-29T18:25:00",
+      "epoch": 1798586700,
+      "time_utc": "2026-12-29T23:25:00+00:00",
+      "open": 1.09,
+      "high": 1.09,
+      "low": 1.08,
+      "close": 1.08,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-29T18:30:00",
+      "epoch": 1798587000,
+      "time_utc": "2026-12-29T23:30:00+00:00",
+      "open": 1.08,
+      "high": 1.08,
+      "low": 1.08,
+      "close": 1.08,
+      "volume": 0
     }
   ]
 }
