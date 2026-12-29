@@ -2,10 +2,10 @@
   "symbol": "BXBL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T17:43:19.859035",
+  "generated_at": "2026-12-29T17:53:21.121529",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 509,
+  "bar_count": 511,
   "candles": [
     {
       "time": "2026-12-27T22:20:00",
@@ -5095,6 +5095,26 @@
       "high": 0.72,
       "low": 0.72,
       "close": 0.72,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-29T17:45:00",
+      "epoch": 1798584300,
+      "time_utc": "2026-12-29T22:45:00+00:00",
+      "open": 0.7293,
+      "high": 0.7294,
+      "low": 0.7293,
+      "close": 0.7294,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-29T17:50:00",
+      "epoch": 1798584600,
+      "time_utc": "2026-12-29T22:50:00+00:00",
+      "open": 0.7294,
+      "high": 0.7294,
+      "low": 0.7294,
+      "close": 0.7294,
       "volume": 0
     }
   ]
