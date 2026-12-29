@@ -2,10 +2,10 @@
   "symbol": "SNTI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T14:13:36.942876",
+  "generated_at": "2026-12-29T14:23:34.542268",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 333,
+  "bar_count": 335,
   "candles": [
     {
       "time": "2026-12-28T09:30:00",
@@ -3332,10 +3332,30 @@
       "epoch": 1798571400,
       "time_utc": "2026-12-29T19:10:00+00:00",
       "open": 1.815,
-      "high": 1.8399,
+      "high": 1.84,
       "low": 1.79,
-      "close": 1.8367,
-      "volume": 537
+      "close": 1.8305,
+      "volume": 631
+    },
+    {
+      "time": "2026-12-29T14:15:00",
+      "epoch": 1798571700,
+      "time_utc": "2026-12-29T19:15:00+00:00",
+      "open": 1.84,
+      "high": 1.8685,
+      "low": 1.83,
+      "close": 1.855,
+      "volume": 683
+    },
+    {
+      "time": "2026-12-29T14:20:00",
+      "epoch": 1798572000,
+      "time_utc": "2026-12-29T19:20:00+00:00",
+      "open": 1.8512,
+      "high": 1.87,
+      "low": 1.84,
+      "close": 1.8603,
+      "volume": 335
     }
   ]
 }
