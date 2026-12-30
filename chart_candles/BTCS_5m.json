@@ -2,10 +2,10 @@
   "symbol": "BTCS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T13:22:27.620693+00:00",
+  "generated_at": "2026-12-30T13:27:24.618740+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 193,
+  "bar_count": 194,
   "candles": [
     {
       "time": "2026-12-29T07:00:00",
@@ -1933,9 +1933,19 @@
       "time_utc": "2026-12-30T13:20:00+00:00",
       "open": 0.5601,
       "high": 0.5699,
-      "low": 0.5601,
-      "close": 0.5699,
-      "volume": 7
+      "low": 0.56,
+      "close": 0.56,
+      "volume": 25
+    },
+    {
+      "time": "2026-12-30T08:25:00",
+      "epoch": 1798637100,
+      "time_utc": "2026-12-30T13:25:00+00:00",
+      "open": 0.5848,
+      "high": 0.5848,
+      "low": 0.55,
+      "close": 0.56,
+      "volume": 33
     }
   ]
 }
