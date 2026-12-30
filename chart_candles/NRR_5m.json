@@ -2,10 +2,10 @@
   "symbol": "NRR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:27:15.252469+00:00",
+  "generated_at": "2026-12-30T14:37:16.148688+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 334,
+  "bar_count": 336,
   "candles": [
     {
       "time": "2026-12-29T04:40:00",
@@ -3346,6 +3346,26 @@
       "low": 12.96,
       "close": 12.96,
       "volume": 0
+    },
+    {
+      "time": "2026-12-30T09:30:00",
+      "epoch": 1798641000,
+      "time_utc": "2026-12-30T14:30:00+00:00",
+      "open": 12.99,
+      "high": 13.02,
+      "low": 12.97,
+      "close": 12.97,
+      "volume": 15
+    },
+    {
+      "time": "2026-12-30T09:35:00",
+      "epoch": 1798641300,
+      "time_utc": "2026-12-30T14:35:00+00:00",
+      "open": 12.94,
+      "high": 12.95,
+      "low": 12.94,
+      "close": 12.94,
+      "volume": 19
     }
   ]
 }
