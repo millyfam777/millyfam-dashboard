@@ -2,10 +2,10 @@
   "symbol": "BDRX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:02:03.597058+00:00",
+  "generated_at": "2026-12-30T14:12:07.988863+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 265,
+  "bar_count": 267,
   "candles": [
     {
       "time": "2026-12-29T04:50:00",
@@ -2656,6 +2656,26 @@
       "low": 1.73,
       "close": 1.73,
       "volume": 0
+    },
+    {
+      "time": "2026-12-30T09:05:00",
+      "epoch": 1798639500,
+      "time_utc": "2026-12-30T14:05:00+00:00",
+      "open": 1.73,
+      "high": 1.73,
+      "low": 1.73,
+      "close": 1.73,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T09:10:00",
+      "epoch": 1798639800,
+      "time_utc": "2026-12-30T14:10:00+00:00",
+      "open": 1.7,
+      "high": 1.7,
+      "low": 1.7,
+      "close": 1.7,
+      "volume": 4
     }
   ]
 }
