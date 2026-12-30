@@ -2,10 +2,10 @@
   "symbol": "WHLR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T09:43:22.286300+00:00",
+  "generated_at": "2026-12-30T09:53:24.274131+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 369,
+  "bar_count": 371,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -3692,10 +3692,30 @@
       "epoch": 1798623600,
       "time_utc": "2026-12-30T09:40:00+00:00",
       "open": 0.287,
-      "high": 0.2878,
+      "high": 0.2883,
       "low": 0.2866,
-      "close": 0.2874,
-      "volume": 118
+      "close": 0.2879,
+      "volume": 183
+    },
+    {
+      "time": "2026-12-30T04:45:00",
+      "epoch": 1798623900,
+      "time_utc": "2026-12-30T09:45:00+00:00",
+      "open": 0.2884,
+      "high": 0.29,
+      "low": 0.2842,
+      "close": 0.2859,
+      "volume": 281
+    },
+    {
+      "time": "2026-12-30T04:50:00",
+      "epoch": 1798624200,
+      "time_utc": "2026-12-30T09:50:00+00:00",
+      "open": 0.2859,
+      "high": 0.2859,
+      "low": 0.256,
+      "close": 0.275,
+      "volume": 2028
     }
   ]
 }
