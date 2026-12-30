@@ -2,10 +2,10 @@
   "symbol": "PAVM",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:53:34.852656+00:00",
+  "generated_at": "2026-12-30T16:58:32.616160+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 927,
+  "bar_count": 930,
   "candles": [
     {
       "time": "2026-12-29T04:00:00",
@@ -9275,6 +9275,36 @@
       "high": 0.933,
       "low": 0.933,
       "close": 0.933,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T11:54:00",
+      "epoch": 1798649640,
+      "time_utc": "2026-12-30T16:54:00+00:00",
+      "open": 0.9333,
+      "high": 0.9399,
+      "low": 0.9311,
+      "close": 0.9311,
+      "volume": 16
+    },
+    {
+      "time": "2026-12-30T11:56:00",
+      "epoch": 1798649760,
+      "time_utc": "2026-12-30T16:56:00+00:00",
+      "open": 0.9311,
+      "high": 0.9311,
+      "low": 0.92,
+      "close": 0.9201,
+      "volume": 189
+    },
+    {
+      "time": "2026-12-30T11:58:00",
+      "epoch": 1798649880,
+      "time_utc": "2026-12-30T16:58:00+00:00",
+      "open": 0.9399,
+      "high": 0.9399,
+      "low": 0.9299,
+      "close": 0.9299,
       "volume": 2
     }
   ]

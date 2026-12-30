@@ -2,10 +2,10 @@
   "symbol": "AIOS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:52:28.314521+00:00",
+  "generated_at": "2026-12-30T16:57:20.333783+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 118,
+  "bar_count": 119,
   "candles": [
     {
       "time": "2026-12-29T12:35:00",
@@ -1181,10 +1181,20 @@
       "time": "2026-12-30T11:50:00",
       "epoch": 1798649400,
       "time_utc": "2026-12-30T16:50:00+00:00",
-      "open": 5.61,
-      "high": 5.61,
-      "low": 5.61,
-      "close": 5.61,
+      "open": 5.05,
+      "high": 5.05,
+      "low": 5.05,
+      "close": 5.05,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-30T11:55:00",
+      "epoch": 1798649700,
+      "time_utc": "2026-12-30T16:55:00+00:00",
+      "open": 5.05,
+      "high": 5.05,
+      "low": 5.05,
+      "close": 5.05,
       "volume": 0
     }
   ]
