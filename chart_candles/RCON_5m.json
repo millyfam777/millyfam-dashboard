@@ -2,10 +2,10 @@
   "symbol": "RCON",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T13:03:11.426947+00:00",
+  "generated_at": "2026-12-30T13:12:45.940729+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 176,
+  "bar_count": 178,
   "candles": [
     {
       "time": "2026-12-29T06:05:00",
@@ -1765,6 +1765,26 @@
       "high": 1.0505,
       "low": 1.0505,
       "close": 1.0505,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T08:05:00",
+      "epoch": 1798635900,
+      "time_utc": "2026-12-30T13:05:00+00:00",
+      "open": 1.0,
+      "high": 1.0,
+      "low": 1.0,
+      "close": 1.0,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T08:10:00",
+      "epoch": 1798636200,
+      "time_utc": "2026-12-30T13:10:00+00:00",
+      "open": 1.0,
+      "high": 1.0,
+      "low": 1.0,
+      "close": 1.0,
       "volume": 0
     }
   ]

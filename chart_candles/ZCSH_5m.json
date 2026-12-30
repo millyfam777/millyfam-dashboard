@@ -2,10 +2,10 @@
   "symbol": "ZCSH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T13:03:35.282592+00:00",
+  "generated_at": "2026-12-30T13:13:05.019191+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 409,
+  "bar_count": 411,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -4094,8 +4094,28 @@
       "open": 25.31,
       "high": 25.37,
       "low": 25.25,
-      "close": 25.28,
-      "volume": 88
+      "close": 25.29,
+      "volume": 90
+    },
+    {
+      "time": "2026-12-30T08:05:00",
+      "epoch": 1798635900,
+      "time_utc": "2026-12-30T13:05:00+00:00",
+      "open": 25.23,
+      "high": 25.32,
+      "low": 25.23,
+      "close": 25.32,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-30T08:10:00",
+      "epoch": 1798636200,
+      "time_utc": "2026-12-30T13:10:00+00:00",
+      "open": 25.32,
+      "high": 25.32,
+      "low": 25.32,
+      "close": 25.32,
+      "volume": 0
     }
   ]
 }

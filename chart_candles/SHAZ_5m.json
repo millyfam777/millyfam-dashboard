@@ -2,10 +2,10 @@
   "symbol": "SHAZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T13:03:13.771276+00:00",
+  "generated_at": "2026-12-30T13:12:43.067324+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 409,
+  "bar_count": 411,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -4094,8 +4094,28 @@
       "open": 33.51,
       "high": 34.0,
       "low": 33.51,
-      "close": 33.73,
-      "volume": 113
+      "close": 33.93,
+      "volume": 131
+    },
+    {
+      "time": "2026-12-30T08:05:00",
+      "epoch": 1798635900,
+      "time_utc": "2026-12-30T13:05:00+00:00",
+      "open": 33.7,
+      "high": 34.13,
+      "low": 33.3823,
+      "close": 33.9151,
+      "volume": 89
+    },
+    {
+      "time": "2026-12-30T08:10:00",
+      "epoch": 1798636200,
+      "time_utc": "2026-12-30T13:10:00+00:00",
+      "open": 33.68,
+      "high": 34.03,
+      "low": 33.68,
+      "close": 34.0,
+      "volume": 28
     }
   ]
 }
