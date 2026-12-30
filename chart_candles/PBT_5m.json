@@ -2,10 +2,10 @@
   "symbol": "PBT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:52:04.807431+00:00",
+  "generated_at": "2026-12-30T16:02:10.868889+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 155,
+  "bar_count": 157,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -1552,10 +1552,30 @@
       "epoch": 1798645800,
       "time_utc": "2026-12-30T15:50:00+00:00",
       "open": 32.41,
-      "high": 32.41,
+      "high": 32.69,
       "low": 32.41,
-      "close": 32.41,
-      "volume": 2
+      "close": 32.69,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-30T10:55:00",
+      "epoch": 1798646100,
+      "time_utc": "2026-12-30T15:55:00+00:00",
+      "open": 32.69,
+      "high": 32.84,
+      "low": 32.69,
+      "close": 32.71,
+      "volume": 19
+    },
+    {
+      "time": "2026-12-30T11:00:00",
+      "epoch": 1798646400,
+      "time_utc": "2026-12-30T16:00:00+00:00",
+      "open": 32.75,
+      "high": 32.83,
+      "low": 32.66,
+      "close": 32.66,
+      "volume": 6
     }
   ]
 }
