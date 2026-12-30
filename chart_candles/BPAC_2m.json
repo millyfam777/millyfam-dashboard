@@ -2,10 +2,10 @@
   "symbol": "BPAC",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T19:02:12.431847+00:00",
+  "generated_at": "2026-12-30T19:07:13.061426+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 486,
+  "bar_count": 488,
   "candles": [
     {
       "time": "2026-12-29T08:06:00",
@@ -4865,6 +4865,26 @@
       "high": 13.7,
       "low": 13.7,
       "close": 13.7,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T14:04:00",
+      "epoch": 1798657440,
+      "time_utc": "2026-12-30T19:04:00+00:00",
+      "open": 13.25,
+      "high": 13.25,
+      "low": 13.25,
+      "close": 13.25,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-30T14:06:00",
+      "epoch": 1798657560,
+      "time_utc": "2026-12-30T19:06:00+00:00",
+      "open": 13.25,
+      "high": 13.25,
+      "low": 13.25,
+      "close": 13.25,
       "volume": 0
     }
   ]
