@@ -2,10 +2,10 @@
   "symbol": "MTNB",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:22:34.878568+00:00",
+  "generated_at": "2026-12-30T14:32:33.512735+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 176,
+  "bar_count": 178,
   "candles": [
     {
       "time": "2026-12-29T06:25:00",
@@ -1766,6 +1766,26 @@
       "low": 1.0011,
       "close": 1.0011,
       "volume": 0
+    },
+    {
+      "time": "2026-12-30T09:25:00",
+      "epoch": 1798640700,
+      "time_utc": "2026-12-30T14:25:00+00:00",
+      "open": 1.0011,
+      "high": 1.0011,
+      "low": 1.0011,
+      "close": 1.0011,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T09:30:00",
+      "epoch": 1798641000,
+      "time_utc": "2026-12-30T14:30:00+00:00",
+      "open": 0.8935,
+      "high": 0.8935,
+      "low": 0.855,
+      "close": 0.855,
+      "volume": 37
     }
   ]
 }

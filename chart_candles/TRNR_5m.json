@@ -2,10 +2,10 @@
   "symbol": "TRNR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:22:39.907577+00:00",
+  "generated_at": "2026-12-30T14:32:47.338220+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 281,
+  "bar_count": 283,
   "candles": [
     {
       "time": "2026-12-29T09:00:00",
@@ -2812,10 +2812,30 @@
       "epoch": 1798640400,
       "time_utc": "2026-12-30T14:20:00+00:00",
       "open": 1.22,
-      "high": 1.23,
+      "high": 1.27,
       "low": 1.21,
-      "close": 1.23,
-      "volume": 14
+      "close": 1.27,
+      "volume": 103
+    },
+    {
+      "time": "2026-12-30T09:25:00",
+      "epoch": 1798640700,
+      "time_utc": "2026-12-30T14:25:00+00:00",
+      "open": 1.2772,
+      "high": 1.37,
+      "low": 1.25,
+      "close": 1.36,
+      "volume": 133
+    },
+    {
+      "time": "2026-12-30T09:30:00",
+      "epoch": 1798641000,
+      "time_utc": "2026-12-30T14:30:00+00:00",
+      "open": 1.36,
+      "high": 1.39,
+      "low": 1.29,
+      "close": 1.3408,
+      "volume": 614
     }
   ]
 }
