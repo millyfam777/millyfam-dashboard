@@ -2,10 +2,10 @@
   "symbol": "SVRN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:02:10.783024+00:00",
+  "generated_at": "2026-12-30T20:12:48.688842+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 223,
+  "bar_count": 225,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -2231,10 +2231,30 @@
       "time": "2026-12-30T15:00:00",
       "epoch": 1798660800,
       "time_utc": "2026-12-30T20:00:00+00:00",
-      "open": 18.2,
-      "high": 18.2,
-      "low": 18.2,
-      "close": 18.2,
+      "open": 19.19,
+      "high": 19.19,
+      "low": 19.19,
+      "close": 19.19,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-30T15:05:00",
+      "epoch": 1798661100,
+      "time_utc": "2026-12-30T20:05:00+00:00",
+      "open": 19.19,
+      "high": 19.19,
+      "low": 19.19,
+      "close": 19.19,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T15:10:00",
+      "epoch": 1798661400,
+      "time_utc": "2026-12-30T20:10:00+00:00",
+      "open": 19.19,
+      "high": 19.19,
+      "low": 19.19,
+      "close": 19.19,
       "volume": 0
     }
   ]
