@@ -2,10 +2,10 @@
   "symbol": "CHSN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:02:25.055491+00:00",
+  "generated_at": "2026-12-30T16:12:46.692762+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 303,
+  "bar_count": 305,
   "candles": [
     {
       "time": "2026-12-29T06:25:00",
@@ -3034,8 +3034,28 @@
       "open": 3.075,
       "high": 3.2,
       "low": 3.075,
-      "close": 3.2,
-      "volume": 32
+      "close": 3.1395,
+      "volume": 41
+    },
+    {
+      "time": "2026-12-30T11:05:00",
+      "epoch": 1798646700,
+      "time_utc": "2026-12-30T16:05:00+00:00",
+      "open": 3.18,
+      "high": 3.2,
+      "low": 3.1,
+      "close": 3.1,
+      "volume": 65
+    },
+    {
+      "time": "2026-12-30T11:10:00",
+      "epoch": 1798647000,
+      "time_utc": "2026-12-30T16:10:00+00:00",
+      "open": 3.0918,
+      "high": 3.095,
+      "low": 3.05,
+      "close": 3.05,
+      "volume": 58
     }
   ]
 }

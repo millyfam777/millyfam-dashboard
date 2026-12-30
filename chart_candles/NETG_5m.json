@@ -2,10 +2,10 @@
   "symbol": "NETG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:02:31.776852+00:00",
+  "generated_at": "2026-12-30T16:12:12.910339+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 258,
+  "bar_count": 260,
   "candles": [
     {
       "time": "2026-12-29T05:20:00",
@@ -2584,8 +2584,28 @@
       "open": 29.55,
       "high": 29.6,
       "low": 29.52,
-      "close": 29.6,
-      "volume": 6
+      "close": 29.52,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-30T11:05:00",
+      "epoch": 1798646700,
+      "time_utc": "2026-12-30T16:05:00+00:00",
+      "open": 29.52,
+      "high": 29.54,
+      "low": 29.45,
+      "close": 29.45,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-30T11:10:00",
+      "epoch": 1798647000,
+      "time_utc": "2026-12-30T16:10:00+00:00",
+      "open": 29.38,
+      "high": 29.39,
+      "low": 29.29,
+      "close": 29.35,
+      "volume": 86
     }
   ]
 }

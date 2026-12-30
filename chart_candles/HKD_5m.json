@@ -2,10 +2,10 @@
   "symbol": "HKD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:03:36.469893+00:00",
+  "generated_at": "2026-12-30T16:13:34.191712+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 407,
+  "bar_count": 409,
   "candles": [
     {
       "time": "2026-12-28T23:25:00",
@@ -4072,10 +4072,30 @@
       "epoch": 1798646400,
       "time_utc": "2026-12-30T16:00:00+00:00",
       "open": 0.2268,
-      "high": 0.2312,
+      "high": 0.2339,
       "low": 0.2251,
-      "close": 0.2277,
-      "volume": 3244
+      "close": 0.2298,
+      "volume": 4242
+    },
+    {
+      "time": "2026-12-30T11:05:00",
+      "epoch": 1798646700,
+      "time_utc": "2026-12-30T16:05:00+00:00",
+      "open": 0.2294,
+      "high": 0.2334,
+      "low": 0.2272,
+      "close": 0.2319,
+      "volume": 3180
+    },
+    {
+      "time": "2026-12-30T11:10:00",
+      "epoch": 1798647000,
+      "time_utc": "2026-12-30T16:10:00+00:00",
+      "open": 0.2299,
+      "high": 0.234,
+      "low": 0.2261,
+      "close": 0.232,
+      "volume": 3086
     }
   ]
 }
