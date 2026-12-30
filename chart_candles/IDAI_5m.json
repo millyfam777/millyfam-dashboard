@@ -2,10 +2,10 @@
   "symbol": "IDAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:02:22.939602+00:00",
+  "generated_at": "2026-12-30T15:12:23.023919+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 132,
+  "bar_count": 134,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -1321,6 +1321,26 @@
       "time": "2026-12-30T10:00:00",
       "epoch": 1798642800,
       "time_utc": "2026-12-30T15:00:00+00:00",
+      "open": 2.55,
+      "high": 2.55,
+      "low": 2.55,
+      "close": 2.55,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T10:05:00",
+      "epoch": 1798643100,
+      "time_utc": "2026-12-30T15:05:00+00:00",
+      "open": 2.55,
+      "high": 2.55,
+      "low": 2.55,
+      "close": 2.55,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T10:10:00",
+      "epoch": 1798643400,
+      "time_utc": "2026-12-30T15:10:00+00:00",
       "open": 2.55,
       "high": 2.55,
       "low": 2.55,

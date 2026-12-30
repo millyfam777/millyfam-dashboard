@@ -2,10 +2,10 @@
   "symbol": "CEPL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:02:50.767098+00:00",
+  "generated_at": "2026-12-30T15:13:30.718094+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 133,
+  "bar_count": 135,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -1332,10 +1332,30 @@
       "epoch": 1798642800,
       "time_utc": "2026-12-30T15:00:00+00:00",
       "open": 3.15,
+      "high": 3.22,
+      "low": 3.14,
+      "close": 3.14,
+      "volume": 120
+    },
+    {
+      "time": "2026-12-30T10:05:00",
+      "epoch": 1798643100,
+      "time_utc": "2026-12-30T15:05:00+00:00",
+      "open": 3.14,
       "high": 3.15,
-      "low": 3.15,
-      "close": 3.15,
-      "volume": 7
+      "low": 3.11,
+      "close": 3.13,
+      "volume": 21
+    },
+    {
+      "time": "2026-12-30T10:10:00",
+      "epoch": 1798643400,
+      "time_utc": "2026-12-30T15:10:00+00:00",
+      "open": 3.11,
+      "high": 3.12,
+      "low": 3.03,
+      "close": 3.03,
+      "volume": 79
     }
   ]
 }

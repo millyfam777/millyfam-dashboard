@@ -2,10 +2,10 @@
   "symbol": "AKAL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:02:13.714598+00:00",
+  "generated_at": "2026-12-30T15:07:07.397000+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 194,
+  "bar_count": 195,
   "candles": [
     {
       "time": "2026-12-29T09:35:00",
@@ -1943,9 +1943,19 @@
       "time_utc": "2026-12-30T15:00:00+00:00",
       "open": 22.93,
       "high": 22.93,
-      "low": 22.88,
-      "close": 22.88,
-      "volume": 11
+      "low": 22.65,
+      "close": 22.7,
+      "volume": 41
+    },
+    {
+      "time": "2026-12-30T10:05:00",
+      "epoch": 1798643100,
+      "time_utc": "2026-12-30T15:05:00+00:00",
+      "open": 22.46,
+      "high": 22.46,
+      "low": 22.46,
+      "close": 22.46,
+      "volume": 1
     }
   ]
 }
