@@ -2,10 +2,10 @@
   "symbol": "TPST",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T09:12:12.626795+00:00",
+  "generated_at": "2026-12-30T09:22:16.063399+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 335,
+  "bar_count": 337,
   "candles": [
     {
       "time": "2026-12-28T22:20:00",
@@ -3351,6 +3351,26 @@
       "time": "2026-12-30T04:10:00",
       "epoch": 1798621800,
       "time_utc": "2026-12-30T09:10:00+00:00",
+      "open": 0.29,
+      "high": 0.29,
+      "low": 0.29,
+      "close": 0.29,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T04:15:00",
+      "epoch": 1798622100,
+      "time_utc": "2026-12-30T09:15:00+00:00",
+      "open": 0.29,
+      "high": 0.29,
+      "low": 0.29,
+      "close": 0.29,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T04:20:00",
+      "epoch": 1798622400,
+      "time_utc": "2026-12-30T09:20:00+00:00",
       "open": 0.29,
       "high": 0.29,
       "low": 0.29,

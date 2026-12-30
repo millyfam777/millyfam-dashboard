@@ -2,10 +2,10 @@
   "symbol": "MEDS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T09:07:03.305257+00:00",
+  "generated_at": "2026-12-30T09:17:06.824803+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 344,
+  "bar_count": 346,
   "candles": [
     {
       "time": "2026-12-28T22:30:00",
@@ -3445,6 +3445,26 @@
       "high": 0.5339,
       "low": 0.5339,
       "close": 0.5339,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T04:10:00",
+      "epoch": 1798621800,
+      "time_utc": "2026-12-30T09:10:00+00:00",
+      "open": 0.5335,
+      "high": 0.5335,
+      "low": 0.5215,
+      "close": 0.53,
+      "volume": 49
+    },
+    {
+      "time": "2026-12-30T04:15:00",
+      "epoch": 1798622100,
+      "time_utc": "2026-12-30T09:15:00+00:00",
+      "open": 0.53,
+      "high": 0.53,
+      "low": 0.53,
+      "close": 0.53,
       "volume": 0
     }
   ]
