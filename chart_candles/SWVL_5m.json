@@ -2,10 +2,10 @@
   "symbol": "SWVL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:32:15.796665+00:00",
+  "generated_at": "2026-12-30T15:37:24.972958+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 149,
+  "bar_count": 150,
   "candles": [
     {
       "time": "2026-12-29T09:25:00",
@@ -1491,10 +1491,20 @@
       "time": "2026-12-30T10:30:00",
       "epoch": 1798644600,
       "time_utc": "2026-12-30T15:30:00+00:00",
-      "open": 5.05,
-      "high": 5.05,
-      "low": 5.05,
-      "close": 5.05,
+      "open": 4.8,
+      "high": 4.8,
+      "low": 4.8,
+      "close": 4.8,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T10:35:00",
+      "epoch": 1798644900,
+      "time_utc": "2026-12-30T15:35:00+00:00",
+      "open": 4.8,
+      "high": 4.8,
+      "low": 4.8,
+      "close": 4.8,
       "volume": 0
     }
   ]

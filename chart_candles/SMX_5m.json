@@ -2,10 +2,10 @@
   "symbol": "SMX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:32:18.046309+00:00",
+  "generated_at": "2026-12-30T15:42:08.743187+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 368,
+  "bar_count": 370,
   "candles": [
     {
       "time": "2026-12-29T01:20:00",
@@ -3683,9 +3683,29 @@
       "time_utc": "2026-12-30T15:30:00+00:00",
       "open": 9.4,
       "high": 9.43,
-      "low": 9.37,
-      "close": 9.38,
-      "volume": 4
+      "low": 9.3,
+      "close": 9.3,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-30T10:35:00",
+      "epoch": 1798644900,
+      "time_utc": "2026-12-30T15:35:00+00:00",
+      "open": 9.3,
+      "high": 9.45,
+      "low": 9.3,
+      "close": 9.44,
+      "volume": 33
+    },
+    {
+      "time": "2026-12-30T10:40:00",
+      "epoch": 1798645200,
+      "time_utc": "2026-12-30T15:40:00+00:00",
+      "open": 9.43,
+      "high": 9.67,
+      "low": 9.43,
+      "close": 9.63,
+      "volume": 43
     }
   ]
 }
