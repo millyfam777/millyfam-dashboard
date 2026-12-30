@@ -2,10 +2,10 @@
   "symbol": "OKTG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:42:40.876410+00:00",
+  "generated_at": "2026-12-30T14:53:17.166125+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 301,
+  "bar_count": 303,
   "candles": [
     {
       "time": "2026-12-29T07:40:00",
@@ -3014,8 +3014,28 @@
       "open": 72.75,
       "high": 73.5,
       "low": 71.75,
-      "close": 71.9,
-      "volume": 126
+      "close": 72.5,
+      "volume": 138
+    },
+    {
+      "time": "2026-12-30T09:45:00",
+      "epoch": 1798641900,
+      "time_utc": "2026-12-30T14:45:00+00:00",
+      "open": 72.1,
+      "high": 72.47,
+      "low": 71.8,
+      "close": 71.81,
+      "volume": 20
+    },
+    {
+      "time": "2026-12-30T09:50:00",
+      "epoch": 1798642200,
+      "time_utc": "2026-12-30T14:50:00+00:00",
+      "open": 71.97,
+      "high": 72.08,
+      "low": 71.59,
+      "close": 71.59,
+      "volume": 13
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "VRXA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:42:59.648240+00:00",
+  "generated_at": "2026-12-30T14:48:06.694259+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 241,
+  "bar_count": 242,
   "candles": [
     {
       "time": "2026-12-29T08:15:00",
@@ -2414,8 +2414,18 @@
       "open": 1.5699,
       "high": 1.65,
       "low": 1.46,
-      "close": 1.6224,
-      "volume": 383
+      "close": 1.64,
+      "volume": 477
+    },
+    {
+      "time": "2026-12-30T09:45:00",
+      "epoch": 1798641900,
+      "time_utc": "2026-12-30T14:45:00+00:00",
+      "open": 1.555,
+      "high": 1.555,
+      "low": 1.525,
+      "close": 1.54,
+      "volume": 37
     }
   ]
 }
