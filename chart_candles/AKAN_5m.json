@@ -2,10 +2,10 @@
   "symbol": "AKAN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T10:03:24.696570+00:00",
+  "generated_at": "2026-12-30T10:12:08.236167+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 373,
+  "bar_count": 375,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -3733,9 +3733,29 @@
       "time_utc": "2026-12-30T10:00:00+00:00",
       "open": 0.9745,
       "high": 0.9799,
-      "low": 0.97,
-      "close": 0.9731,
-      "volume": 604
+      "low": 0.95,
+      "close": 0.962,
+      "volume": 1013
+    },
+    {
+      "time": "2026-12-30T05:05:00",
+      "epoch": 1798625100,
+      "time_utc": "2026-12-30T10:05:00+00:00",
+      "open": 0.9621,
+      "high": 0.99,
+      "low": 0.9402,
+      "close": 0.9468,
+      "volume": 996
+    },
+    {
+      "time": "2026-12-30T05:10:00",
+      "epoch": 1798625400,
+      "time_utc": "2026-12-30T10:10:00+00:00",
+      "open": 0.9469,
+      "high": 0.9675,
+      "low": 0.9463,
+      "close": 0.9675,
+      "volume": 161
     }
   ]
 }
