@@ -2,10 +2,10 @@
   "symbol": "WETH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T12:53:30.230945+00:00",
+  "generated_at": "2026-12-30T13:03:57.965744+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 137,
+  "bar_count": 139,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -1371,6 +1371,26 @@
       "time": "2026-12-30T07:50:00",
       "epoch": 1798635000,
       "time_utc": "2026-12-30T12:50:00+00:00",
+      "open": 0.76,
+      "high": 0.76,
+      "low": 0.76,
+      "close": 0.76,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T07:55:00",
+      "epoch": 1798635300,
+      "time_utc": "2026-12-30T12:55:00+00:00",
+      "open": 0.76,
+      "high": 0.76,
+      "low": 0.76,
+      "close": 0.76,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T08:00:00",
+      "epoch": 1798635600,
+      "time_utc": "2026-12-30T13:00:00+00:00",
       "open": 0.76,
       "high": 0.76,
       "low": 0.76,
