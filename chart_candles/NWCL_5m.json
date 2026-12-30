@@ -2,10 +2,10 @@
   "symbol": "NWCL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:32:37.743171+00:00",
+  "generated_at": "2026-12-30T18:42:38.904674+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 205,
+  "bar_count": 207,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -2054,8 +2054,28 @@
       "open": 4.41,
       "high": 4.48,
       "low": 4.41,
-      "close": 4.45,
-      "volume": 18
+      "close": 4.46,
+      "volume": 67
+    },
+    {
+      "time": "2026-12-30T13:35:00",
+      "epoch": 1798655700,
+      "time_utc": "2026-12-30T18:35:00+00:00",
+      "open": 4.46,
+      "high": 4.5482,
+      "low": 4.45,
+      "close": 4.47,
+      "volume": 50
+    },
+    {
+      "time": "2026-12-30T13:40:00",
+      "epoch": 1798656000,
+      "time_utc": "2026-12-30T18:40:00+00:00",
+      "open": 4.47,
+      "high": 4.483,
+      "low": 4.4301,
+      "close": 4.4301,
+      "volume": 12
     }
   ]
 }

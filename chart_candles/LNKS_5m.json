@@ -2,10 +2,10 @@
   "symbol": "LNKS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:33:37.795254+00:00",
+  "generated_at": "2026-12-30T18:43:39.739572+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 368,
+  "bar_count": 370,
   "candles": [
     {
       "time": "2026-12-29T05:55:00",
@@ -3684,8 +3684,28 @@
       "open": 0.5107,
       "high": 0.52,
       "low": 0.5107,
-      "close": 0.5199,
-      "volume": 117
+      "close": 0.52,
+      "volume": 120
+    },
+    {
+      "time": "2026-12-30T13:35:00",
+      "epoch": 1798655700,
+      "time_utc": "2026-12-30T18:35:00+00:00",
+      "open": 0.52,
+      "high": 0.52,
+      "low": 0.52,
+      "close": 0.52,
+      "volume": 14
+    },
+    {
+      "time": "2026-12-30T13:40:00",
+      "epoch": 1798656000,
+      "time_utc": "2026-12-30T18:40:00+00:00",
+      "open": 0.526,
+      "high": 0.526,
+      "low": 0.526,
+      "close": 0.526,
+      "volume": 5
     }
   ]
 }
