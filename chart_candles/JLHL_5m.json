@@ -2,10 +2,10 @@
   "symbol": "JLHL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:53:51.735907+00:00",
+  "generated_at": "2026-12-30T15:02:32.741350+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 317,
+  "bar_count": 319,
   "candles": [
     {
       "time": "2026-12-29T04:00:00",
@@ -3175,6 +3175,26 @@
       "high": 12.28,
       "low": 12.28,
       "close": 12.28,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T09:55:00",
+      "epoch": 1798642500,
+      "time_utc": "2026-12-30T14:55:00+00:00",
+      "open": 11.42,
+      "high": 12.56,
+      "low": 11.25,
+      "close": 12.56,
+      "volume": 321
+    },
+    {
+      "time": "2026-12-30T10:00:00",
+      "epoch": 1798642800,
+      "time_utc": "2026-12-30T15:00:00+00:00",
+      "open": 12.56,
+      "high": 12.56,
+      "low": 12.56,
+      "close": 12.56,
       "volume": 0
     }
   ]

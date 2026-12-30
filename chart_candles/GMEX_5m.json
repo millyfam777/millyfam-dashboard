@@ -2,10 +2,10 @@
   "symbol": "GMEX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T14:53:26.170876+00:00",
+  "generated_at": "2026-12-30T15:03:07.187359+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 431,
+  "bar_count": 433,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -4314,8 +4314,28 @@
       "open": 0.4816,
       "high": 0.504,
       "low": 0.4816,
-      "close": 0.5003,
-      "volume": 697
+      "close": 0.4951,
+      "volume": 1126
+    },
+    {
+      "time": "2026-12-30T09:55:00",
+      "epoch": 1798642500,
+      "time_utc": "2026-12-30T14:55:00+00:00",
+      "open": 0.4963,
+      "high": 0.4964,
+      "low": 0.4867,
+      "close": 0.4877,
+      "volume": 765
+    },
+    {
+      "time": "2026-12-30T10:00:00",
+      "epoch": 1798642800,
+      "time_utc": "2026-12-30T15:00:00+00:00",
+      "open": 0.4908,
+      "high": 0.53,
+      "low": 0.4899,
+      "close": 0.513,
+      "volume": 3229
     }
   ]
 }
