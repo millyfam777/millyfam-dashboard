@@ -2,10 +2,10 @@
   "symbol": "ZTG",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:12:33.302262+00:00",
+  "generated_at": "2026-12-30T20:17:20.923416+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 1167,
+  "bar_count": 1169,
   "candles": [
     {
       "time": "2026-12-28T23:20:00",
@@ -11676,6 +11676,26 @@
       "low": 0.3442,
       "close": 0.3442,
       "volume": 15
+    },
+    {
+      "time": "2026-12-30T15:14:00",
+      "epoch": 1798661640,
+      "time_utc": "2026-12-30T20:14:00+00:00",
+      "open": 0.3392,
+      "high": 0.3393,
+      "low": 0.3385,
+      "close": 0.3393,
+      "volume": 8
+    },
+    {
+      "time": "2026-12-30T15:16:00",
+      "epoch": 1798661760,
+      "time_utc": "2026-12-30T20:16:00+00:00",
+      "open": 0.3385,
+      "high": 0.3393,
+      "low": 0.3226,
+      "close": 0.3226,
+      "volume": 25
     }
   ]
 }

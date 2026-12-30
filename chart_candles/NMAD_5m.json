@@ -2,10 +2,10 @@
   "symbol": "NMAD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:12:04.162142+00:00",
+  "generated_at": "2026-12-30T20:22:04.008349+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 420,
+  "bar_count": 422,
   "candles": [
     {
       "time": "2026-12-29T03:15:00",
@@ -4201,11 +4201,31 @@
       "time": "2026-12-30T15:10:00",
       "epoch": 1798661400,
       "time_utc": "2026-12-30T20:10:00+00:00",
-      "open": 3.52,
-      "high": 3.52,
-      "low": 3.52,
-      "close": 3.52,
-      "volume": 0
+      "open": 3.5,
+      "high": 3.5,
+      "low": 3.5,
+      "close": 3.5,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-30T15:15:00",
+      "epoch": 1798661700,
+      "time_utc": "2026-12-30T20:15:00+00:00",
+      "open": 3.51,
+      "high": 3.51,
+      "low": 3.5,
+      "close": 3.5,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T15:20:00",
+      "epoch": 1798662000,
+      "time_utc": "2026-12-30T20:20:00+00:00",
+      "open": 3.495,
+      "high": 3.5,
+      "low": 3.49,
+      "close": 3.5,
+      "volume": 16
     }
   ]
 }
