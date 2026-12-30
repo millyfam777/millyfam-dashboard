@@ -2,10 +2,10 @@
   "symbol": "IVA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:14:04.481477+00:00",
+  "generated_at": "2026-12-30T18:23:32.595794+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 463,
+  "bar_count": 465,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -4636,6 +4636,26 @@
       "low": 0.7591,
       "close": 0.7591,
       "volume": 113
+    },
+    {
+      "time": "2026-12-30T13:15:00",
+      "epoch": 1798654500,
+      "time_utc": "2026-12-30T18:15:00+00:00",
+      "open": 0.7656,
+      "high": 0.7656,
+      "low": 0.7591,
+      "close": 0.7642,
+      "volume": 360
+    },
+    {
+      "time": "2026-12-30T13:20:00",
+      "epoch": 1798654800,
+      "time_utc": "2026-12-30T18:20:00+00:00",
+      "open": 0.764,
+      "high": 0.7693,
+      "low": 0.7624,
+      "close": 0.7651,
+      "volume": 343
     }
   ]
 }
