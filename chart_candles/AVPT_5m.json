@@ -2,10 +2,10 @@
   "symbol": "AVPT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:42:23.365421+00:00",
+  "generated_at": "2026-12-30T18:47:17.194404+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 474,
+  "bar_count": 475,
   "candles": [
     {
       "time": "2026-12-28T21:15:00",
@@ -4742,10 +4742,20 @@
       "epoch": 1798656000,
       "time_utc": "2026-12-30T18:40:00+00:00",
       "open": 22.67,
-      "high": 22.69,
+      "high": 22.7,
       "low": 22.64,
-      "close": 22.66,
-      "volume": 572
+      "close": 22.68,
+      "volume": 830
+    },
+    {
+      "time": "2026-12-30T13:45:00",
+      "epoch": 1798656300,
+      "time_utc": "2026-12-30T18:45:00+00:00",
+      "open": 22.67,
+      "high": 22.68,
+      "low": 22.45,
+      "close": 22.48,
+      "volume": 1148
     }
   ]
 }
