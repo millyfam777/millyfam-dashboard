@@ -2,10 +2,10 @@
   "symbol": "CRAC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-29T19:02:42.446536",
+  "generated_at": "2026-12-30T00:12:51.424266+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 23,
+  "bar_count": 25,
   "candles": [
     {
       "time": "2026-12-29T17:10:00",
@@ -236,6 +236,26 @@
       "low": 13.7,
       "close": 13.7,
       "volume": 1
+    },
+    {
+      "time": "2026-12-29T19:05:00",
+      "epoch": 1798589100,
+      "time_utc": "2026-12-30T00:05:00+00:00",
+      "open": 13.05,
+      "high": 13.05,
+      "low": 12.8,
+      "close": 12.8,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-29T19:10:00",
+      "epoch": 1798589400,
+      "time_utc": "2026-12-30T00:10:00+00:00",
+      "open": 12.8,
+      "high": 12.8,
+      "low": 12.8,
+      "close": 12.8,
+      "volume": 0
     }
   ]
 }
