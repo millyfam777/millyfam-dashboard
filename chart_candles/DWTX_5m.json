@@ -2,10 +2,10 @@
   "symbol": "DWTX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:42:39.963754+00:00",
+  "generated_at": "2026-12-30T16:52:40.243128+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 328,
+  "bar_count": 330,
   "candles": [
     {
       "time": "2026-12-29T07:05:00",
@@ -3282,10 +3282,30 @@
       "epoch": 1798648800,
       "time_utc": "2026-12-30T16:40:00+00:00",
       "open": 0.6733,
-      "high": 0.6733,
-      "low": 0.6732,
-      "close": 0.6733,
-      "volume": 8
+      "high": 0.6775,
+      "low": 0.6718,
+      "close": 0.6753,
+      "volume": 37
+    },
+    {
+      "time": "2026-12-30T11:45:00",
+      "epoch": 1798649100,
+      "time_utc": "2026-12-30T16:45:00+00:00",
+      "open": 0.6718,
+      "high": 0.6736,
+      "low": 0.6677,
+      "close": 0.668,
+      "volume": 60
+    },
+    {
+      "time": "2026-12-30T11:50:00",
+      "epoch": 1798649400,
+      "time_utc": "2026-12-30T16:50:00+00:00",
+      "open": 0.672,
+      "high": 0.6776,
+      "low": 0.672,
+      "close": 0.6776,
+      "volume": 15
     }
   ]
 }
