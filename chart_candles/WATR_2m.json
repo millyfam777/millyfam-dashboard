@@ -2,10 +2,10 @@
   "symbol": "WATR",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T10:53:15.498264+00:00",
+  "generated_at": "2026-12-30T10:57:12.997415+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 463,
+  "bar_count": 465,
   "candles": [
     {
       "time": "2026-12-29T04:42:00",
@@ -4634,8 +4634,28 @@
       "open": 0.74,
       "high": 0.74,
       "low": 0.73,
-      "close": 0.73,
-      "volume": 2
+      "close": 0.7359,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-30T05:54:00",
+      "epoch": 1798628040,
+      "time_utc": "2026-12-30T10:54:00+00:00",
+      "open": 0.7359,
+      "high": 0.7359,
+      "low": 0.7359,
+      "close": 0.7359,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:56:00",
+      "epoch": 1798628160,
+      "time_utc": "2026-12-30T10:56:00+00:00",
+      "open": 0.71,
+      "high": 0.71,
+      "low": 0.6602,
+      "close": 0.6602,
+      "volume": 15
     }
   ]
 }
