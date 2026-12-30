@@ -2,10 +2,10 @@
   "symbol": "FGC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:32:50.954069+00:00",
+  "generated_at": "2026-12-30T20:42:52.312940+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 206,
+  "bar_count": 208,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -2062,10 +2062,30 @@
       "epoch": 1798662600,
       "time_utc": "2026-12-30T20:30:00+00:00",
       "open": 4.81,
-      "high": 4.81,
+      "high": 4.82,
+      "low": 4.72,
+      "close": 4.78,
+      "volume": 34
+    },
+    {
+      "time": "2026-12-30T15:35:00",
+      "epoch": 1798662900,
+      "time_utc": "2026-12-30T20:35:00+00:00",
+      "open": 4.73,
+      "high": 4.83,
+      "low": 4.73,
+      "close": 4.83,
+      "volume": 23
+    },
+    {
+      "time": "2026-12-30T15:40:00",
+      "epoch": 1798663200,
+      "time_utc": "2026-12-30T20:40:00+00:00",
+      "open": 4.84,
+      "high": 4.84,
       "low": 4.72,
       "close": 4.72,
-      "volume": 14
+      "volume": 35
     }
   ]
 }

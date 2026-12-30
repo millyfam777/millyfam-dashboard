@@ -2,10 +2,10 @@
   "symbol": "RDZN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:33:00.567468+00:00",
+  "generated_at": "2026-12-30T20:42:54.625055+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 205,
+  "bar_count": 207,
   "candles": [
     {
       "time": "2026-12-29T09:05:00",
@@ -2053,9 +2053,29 @@
       "time_utc": "2026-12-30T20:30:00+00:00",
       "open": 0.9464,
       "high": 0.9504,
-      "low": 0.9393,
-      "close": 0.9487,
-      "volume": 386
+      "low": 0.9243,
+      "close": 0.9338,
+      "volume": 513
+    },
+    {
+      "time": "2026-12-30T15:35:00",
+      "epoch": 1798662900,
+      "time_utc": "2026-12-30T20:35:00+00:00",
+      "open": 0.9355,
+      "high": 0.9355,
+      "low": 0.9166,
+      "close": 0.9242,
+      "volume": 118
+    },
+    {
+      "time": "2026-12-30T15:40:00",
+      "epoch": 1798663200,
+      "time_utc": "2026-12-30T20:40:00+00:00",
+      "open": 0.93,
+      "high": 0.93,
+      "low": 0.9295,
+      "close": 0.9295,
+      "volume": 8
     }
   ]
 }

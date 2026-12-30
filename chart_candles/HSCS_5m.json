@@ -2,10 +2,10 @@
   "symbol": "HSCS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:32:58.361865+00:00",
+  "generated_at": "2026-12-30T20:43:01.361616+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 360,
+  "bar_count": 362,
   "candles": [
     {
       "time": "2026-12-29T04:30:00",
@@ -3603,9 +3603,29 @@
       "time_utc": "2026-12-30T20:30:00+00:00",
       "open": 2.23,
       "high": 2.2389,
+      "low": 2.21,
+      "close": 2.235,
+      "volume": 77
+    },
+    {
+      "time": "2026-12-30T15:35:00",
+      "epoch": 1798662900,
+      "time_utc": "2026-12-30T20:35:00+00:00",
+      "open": 2.23,
+      "high": 2.25,
       "low": 2.22,
-      "close": 2.2389,
-      "volume": 4
+      "close": 2.24,
+      "volume": 53
+    },
+    {
+      "time": "2026-12-30T15:40:00",
+      "epoch": 1798663200,
+      "time_utc": "2026-12-30T20:40:00+00:00",
+      "open": 2.25,
+      "high": 2.25,
+      "low": 2.19,
+      "close": 2.215,
+      "volume": 95
     }
   ]
 }
