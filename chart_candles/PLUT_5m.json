@@ -2,10 +2,10 @@
   "symbol": "PLUT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T21:43:17.957625+00:00",
+  "generated_at": "2026-12-30T21:53:19.410571+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 216,
+  "bar_count": 218,
   "candles": [
     {
       "time": "2026-12-29T08:45:00",
@@ -2166,6 +2166,26 @@
       "low": 0.9816,
       "close": 1.0,
       "volume": 2
+    },
+    {
+      "time": "2026-12-30T16:45:00",
+      "epoch": 1798667100,
+      "time_utc": "2026-12-30T21:45:00+00:00",
+      "open": 1.0,
+      "high": 1.0,
+      "low": 0.94,
+      "close": 0.94,
+      "volume": 39
+    },
+    {
+      "time": "2026-12-30T16:50:00",
+      "epoch": 1798667400,
+      "time_utc": "2026-12-30T21:50:00+00:00",
+      "open": 0.94,
+      "high": 0.94,
+      "low": 0.94,
+      "close": 0.94,
+      "volume": 0
     }
   ]
 }
