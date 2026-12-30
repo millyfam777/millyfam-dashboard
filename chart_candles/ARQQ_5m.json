@@ -2,10 +2,10 @@
   "symbol": "ARQQ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:52:13.278126+00:00",
+  "generated_at": "2026-12-30T20:57:10.498521+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 503,
+  "bar_count": 504,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -5032,10 +5032,20 @@
       "epoch": 1798663800,
       "time_utc": "2026-12-30T20:50:00+00:00",
       "open": 22.69,
-      "high": 22.76,
+      "high": 22.83,
       "low": 22.66,
-      "close": 22.66,
-      "volume": 16
+      "close": 22.76,
+      "volume": 344
+    },
+    {
+      "time": "2026-12-30T15:55:00",
+      "epoch": 1798664100,
+      "time_utc": "2026-12-30T20:55:00+00:00",
+      "open": 22.76,
+      "high": 22.79,
+      "low": 22.64,
+      "close": 22.64,
+      "volume": 198
     }
   ]
 }
