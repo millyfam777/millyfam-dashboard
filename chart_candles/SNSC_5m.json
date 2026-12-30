@@ -2,10 +2,10 @@
   "symbol": "SNSC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:52:37.027909+00:00",
+  "generated_at": "2026-12-30T18:57:29.782260+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 346,
+  "bar_count": 347,
   "candles": [
     {
       "time": "2026-12-29T08:05:00",
@@ -3463,9 +3463,19 @@
       "time_utc": "2026-12-30T18:50:00+00:00",
       "open": 0.226,
       "high": 0.2295,
-      "low": 0.226,
-      "close": 0.2264,
-      "volume": 466
+      "low": 0.2204,
+      "close": 0.2204,
+      "volume": 821
+    },
+    {
+      "time": "2026-12-30T13:55:00",
+      "epoch": 1798656900,
+      "time_utc": "2026-12-30T18:55:00+00:00",
+      "open": 0.2204,
+      "high": 0.2209,
+      "low": 0.2041,
+      "close": 0.2101,
+      "volume": 1374
     }
   ]
 }
