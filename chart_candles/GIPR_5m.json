@@ -2,10 +2,10 @@
   "symbol": "GIPR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T11:52:55.720158+00:00",
+  "generated_at": "2026-12-30T11:57:13.569316+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 395,
+  "bar_count": 396,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -3954,8 +3954,18 @@
       "open": 0.1735,
       "high": 0.1818,
       "low": 0.165,
-      "close": 0.1715,
-      "volume": 128
+      "close": 0.1661,
+      "volume": 382
+    },
+    {
+      "time": "2026-12-30T06:55:00",
+      "epoch": 1798631700,
+      "time_utc": "2026-12-30T11:55:00+00:00",
+      "open": 0.1777,
+      "high": 0.1777,
+      "low": 0.1662,
+      "close": 0.1689,
+      "volume": 132
     }
   ]
 }

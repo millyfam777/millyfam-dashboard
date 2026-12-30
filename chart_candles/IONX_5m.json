@@ -2,10 +2,10 @@
   "symbol": "IONX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T11:52:19.712898+00:00",
+  "generated_at": "2026-12-30T12:02:47.187686+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 395,
+  "bar_count": 397,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -3952,10 +3952,30 @@
       "epoch": 1798631400,
       "time_utc": "2026-12-30T11:50:00+00:00",
       "open": 10.88,
-      "high": 10.88,
+      "high": 11.05,
       "low": 10.84,
-      "close": 10.85,
-      "volume": 58
+      "close": 11.05,
+      "volume": 248
+    },
+    {
+      "time": "2026-12-30T06:55:00",
+      "epoch": 1798631700,
+      "time_utc": "2026-12-30T11:55:00+00:00",
+      "open": 11.06,
+      "high": 11.06,
+      "low": 10.98,
+      "close": 11.01,
+      "volume": 133
+    },
+    {
+      "time": "2026-12-30T07:00:00",
+      "epoch": 1798632000,
+      "time_utc": "2026-12-30T12:00:00+00:00",
+      "open": 11.01,
+      "high": 11.03,
+      "low": 10.79,
+      "close": 10.82,
+      "volume": 153
     }
   ]
 }

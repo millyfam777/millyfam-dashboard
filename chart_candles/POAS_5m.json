@@ -2,10 +2,10 @@
   "symbol": "POAS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T11:52:44.470992+00:00",
+  "generated_at": "2026-12-30T12:02:42.732599+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 326,
+  "bar_count": 328,
   "candles": [
     {
       "time": "2026-12-29T02:45:00",
@@ -3262,10 +3262,30 @@
       "epoch": 1798631400,
       "time_utc": "2026-12-30T11:50:00+00:00",
       "open": 1.09,
-      "high": 1.09,
+      "high": 1.0902,
       "low": 1.09,
-      "close": 1.09,
-      "volume": 2
+      "close": 1.0902,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-30T06:55:00",
+      "epoch": 1798631700,
+      "time_utc": "2026-12-30T11:55:00+00:00",
+      "open": 1.1,
+      "high": 1.1,
+      "low": 1.0902,
+      "close": 1.0902,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-30T07:00:00",
+      "epoch": 1798632000,
+      "time_utc": "2026-12-30T12:00:00+00:00",
+      "open": 1.0998,
+      "high": 1.1,
+      "low": 1.0902,
+      "close": 1.0998,
+      "volume": 10
     }
   ]
 }
