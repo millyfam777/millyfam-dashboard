@@ -2,10 +2,10 @@
   "symbol": "EXYN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T12:12:59.000238+00:00",
+  "generated_at": "2026-12-30T12:23:28.453191+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 212,
+  "bar_count": 214,
   "candles": [
     {
       "time": "2026-12-29T04:00:00",
@@ -2122,10 +2122,30 @@
       "epoch": 1798632600,
       "time_utc": "2026-12-30T12:10:00+00:00",
       "open": 0.83,
-      "high": 0.84,
+      "high": 0.85,
       "low": 0.793,
-      "close": 0.793,
-      "volume": 5
+      "close": 0.85,
+      "volume": 30
+    },
+    {
+      "time": "2026-12-30T07:15:00",
+      "epoch": 1798632900,
+      "time_utc": "2026-12-30T12:15:00+00:00",
+      "open": 0.87,
+      "high": 0.88,
+      "low": 0.859,
+      "close": 0.88,
+      "volume": 154
+    },
+    {
+      "time": "2026-12-30T07:20:00",
+      "epoch": 1798633200,
+      "time_utc": "2026-12-30T12:20:00+00:00",
+      "open": 0.8483,
+      "high": 0.8799,
+      "low": 0.81,
+      "close": 0.83,
+      "volume": 132
     }
   ]
 }
