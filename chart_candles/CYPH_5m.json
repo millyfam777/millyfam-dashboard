@@ -2,10 +2,10 @@
   "symbol": "CYPH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:22:56.933363+00:00",
+  "generated_at": "2026-12-30T20:32:46.447772+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 470,
+  "bar_count": 472,
   "candles": [
     {
       "time": "2026-12-28T23:15:00",
@@ -4704,8 +4704,28 @@
       "open": 20.23,
       "high": 20.59,
       "low": 20.21,
-      "close": 20.59,
-      "volume": 98
+      "close": 20.38,
+      "volume": 212
+    },
+    {
+      "time": "2026-12-30T15:25:00",
+      "epoch": 1798662300,
+      "time_utc": "2026-12-30T20:25:00+00:00",
+      "open": 20.34,
+      "high": 20.36,
+      "low": 19.87,
+      "close": 20.08,
+      "volume": 421
+    },
+    {
+      "time": "2026-12-30T15:30:00",
+      "epoch": 1798662600,
+      "time_utc": "2026-12-30T20:30:00+00:00",
+      "open": 20.09,
+      "high": 20.25,
+      "low": 20.02,
+      "close": 20.12,
+      "volume": 182
     }
   ]
 }
