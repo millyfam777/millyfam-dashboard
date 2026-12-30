@@ -2,10 +2,10 @@
   "symbol": "SKIL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T17:32:21.815232+00:00",
+  "generated_at": "2026-12-30T17:42:25.914661+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 315,
+  "bar_count": 317,
   "candles": [
     {
       "time": "2026-12-29T00:30:00",
@@ -3156,6 +3156,26 @@
       "low": 5.57,
       "close": 5.58,
       "volume": 27
+    },
+    {
+      "time": "2026-12-30T12:35:00",
+      "epoch": 1798652100,
+      "time_utc": "2026-12-30T17:35:00+00:00",
+      "open": 5.57,
+      "high": 5.57,
+      "low": 5.57,
+      "close": 5.57,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-30T12:40:00",
+      "epoch": 1798652400,
+      "time_utc": "2026-12-30T17:40:00+00:00",
+      "open": 5.56,
+      "high": 5.575,
+      "low": 5.53,
+      "close": 5.57,
+      "volume": 10
     }
   ]
 }
