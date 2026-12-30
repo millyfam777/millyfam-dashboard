@@ -2,10 +2,10 @@
   "symbol": "BTMD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:03:00.906644+00:00",
+  "generated_at": "2026-12-30T18:12:51.603193+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 200,
+  "bar_count": 202,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -2004,8 +2004,28 @@
       "open": 0.834,
       "high": 0.8867,
       "low": 0.834,
-      "close": 0.8867,
-      "volume": 2
+      "close": 0.88,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-30T13:05:00",
+      "epoch": 1798653900,
+      "time_utc": "2026-12-30T18:05:00+00:00",
+      "open": 0.8499,
+      "high": 0.9,
+      "low": 0.8442,
+      "close": 0.8926,
+      "volume": 21
+    },
+    {
+      "time": "2026-12-30T13:10:00",
+      "epoch": 1798654200,
+      "time_utc": "2026-12-30T18:10:00+00:00",
+      "open": 0.8899,
+      "high": 0.8899,
+      "low": 0.8665,
+      "close": 0.87,
+      "volume": 7
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "INLF",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T18:02:09.130954+00:00",
+  "generated_at": "2026-12-30T18:13:09.001246+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 457,
+  "bar_count": 459,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -4573,9 +4573,29 @@
       "time_utc": "2026-12-30T18:00:00+00:00",
       "open": 1.45,
       "high": 1.54,
-      "low": 1.445,
-      "close": 1.486,
-      "volume": 506
+      "low": 1.43,
+      "close": 1.51,
+      "volume": 1060
+    },
+    {
+      "time": "2026-12-30T13:05:00",
+      "epoch": 1798653900,
+      "time_utc": "2026-12-30T18:05:00+00:00",
+      "open": 1.505,
+      "high": 1.77,
+      "low": 1.4001,
+      "close": 1.4995,
+      "volume": 5296
+    },
+    {
+      "time": "2026-12-30T13:10:00",
+      "epoch": 1798654200,
+      "time_utc": "2026-12-30T18:10:00+00:00",
+      "open": 1.48,
+      "high": 1.62,
+      "low": 1.4301,
+      "close": 1.4951,
+      "volume": 1304
     }
   ]
 }
