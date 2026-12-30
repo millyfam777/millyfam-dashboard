@@ -2,10 +2,10 @@
   "symbol": "RMTX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:12:44.450246+00:00",
+  "generated_at": "2026-12-30T16:22:57.202582+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 139,
+  "bar_count": 141,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -1391,10 +1391,30 @@
       "time": "2026-12-30T11:10:00",
       "epoch": 1798647000,
       "time_utc": "2026-12-30T16:10:00+00:00",
-      "open": 35.4,
-      "high": 35.4,
-      "low": 35.4,
-      "close": 35.4,
+      "open": 36.0,
+      "high": 36.0,
+      "low": 35.72,
+      "close": 35.72,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-30T11:15:00",
+      "epoch": 1798647300,
+      "time_utc": "2026-12-30T16:15:00+00:00",
+      "open": 36.3,
+      "high": 36.3,
+      "low": 36.3,
+      "close": 36.3,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-30T11:20:00",
+      "epoch": 1798647600,
+      "time_utc": "2026-12-30T16:20:00+00:00",
+      "open": 36.3,
+      "high": 36.3,
+      "low": 36.3,
+      "close": 36.3,
       "volume": 0
     }
   ]

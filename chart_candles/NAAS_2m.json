@@ -2,10 +2,10 @@
   "symbol": "NAAS",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:12:16.465568+00:00",
+  "generated_at": "2026-12-30T16:17:15.920989+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 363,
+  "bar_count": 365,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -3635,6 +3635,26 @@
       "high": 1.802,
       "low": 1.802,
       "close": 1.802,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T11:14:00",
+      "epoch": 1798647240,
+      "time_utc": "2026-12-30T16:14:00+00:00",
+      "open": 1.597,
+      "high": 1.597,
+      "low": 1.597,
+      "close": 1.597,
+      "volume": 6
+    },
+    {
+      "time": "2026-12-30T11:16:00",
+      "epoch": 1798647360,
+      "time_utc": "2026-12-30T16:16:00+00:00",
+      "open": 1.597,
+      "high": 1.597,
+      "low": 1.597,
+      "close": 1.597,
       "volume": 0
     }
   ]
