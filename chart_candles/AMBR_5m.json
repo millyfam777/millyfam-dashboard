@@ -2,10 +2,10 @@
   "symbol": "AMBR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T10:12:44.609627+00:00",
+  "generated_at": "2026-12-30T10:22:44.606313+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 163,
+  "bar_count": 165,
   "candles": [
     {
       "time": "2026-12-29T07:40:00",
@@ -1635,7 +1635,27 @@
       "high": 0.5147,
       "low": 0.5147,
       "close": 0.5147,
-      "volume": 4
+      "volume": 9
+    },
+    {
+      "time": "2026-12-30T05:15:00",
+      "epoch": 1798625700,
+      "time_utc": "2026-12-30T10:15:00+00:00",
+      "open": 0.5147,
+      "high": 0.5147,
+      "low": 0.5147,
+      "close": 0.5147,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:20:00",
+      "epoch": 1798626000,
+      "time_utc": "2026-12-30T10:20:00+00:00",
+      "open": 0.5147,
+      "high": 0.5147,
+      "low": 0.5147,
+      "close": 0.5147,
+      "volume": 0
     }
   ]
 }
