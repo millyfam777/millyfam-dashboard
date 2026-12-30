@@ -2,10 +2,10 @@
   "symbol": "RKTO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T22:12:20.757332+00:00",
+  "generated_at": "2026-12-30T22:22:20.380681+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 502,
+  "bar_count": 504,
   "candles": [
     {
       "time": "2026-12-28T22:25:00",
@@ -5022,10 +5022,30 @@
       "epoch": 1798668600,
       "time_utc": "2026-12-30T22:10:00+00:00",
       "open": 0.254,
-      "high": 0.2548,
+      "high": 0.26,
+      "low": 0.2511,
+      "close": 0.2599,
+      "volume": 37
+    },
+    {
+      "time": "2026-12-30T17:15:00",
+      "epoch": 1798668900,
+      "time_utc": "2026-12-30T22:15:00+00:00",
+      "open": 0.2512,
+      "high": 0.2512,
       "low": 0.2511,
       "close": 0.2511,
-      "volume": 11
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T17:20:00",
+      "epoch": 1798669200,
+      "time_utc": "2026-12-30T22:20:00+00:00",
+      "open": 0.2511,
+      "high": 0.2511,
+      "low": 0.2511,
+      "close": 0.2511,
+      "volume": 0
     }
   ]
 }
