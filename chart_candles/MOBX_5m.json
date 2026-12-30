@@ -2,10 +2,10 @@
   "symbol": "MOBX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T00:52:19.623773+00:00",
+  "generated_at": "2026-12-30T01:02:16.039899+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 478,
+  "bar_count": 479,
   "candles": [
     {
       "time": "2026-12-27T21:00:00",
@@ -4783,9 +4783,19 @@
       "time_utc": "2026-12-30T00:50:00+00:00",
       "open": 1.28,
       "high": 1.28,
-      "low": 1.28,
-      "close": 1.28,
-      "volume": 2
+      "low": 1.2784,
+      "close": 1.2784,
+      "volume": 17
+    },
+    {
+      "time": "2026-12-29T19:55:00",
+      "epoch": 1798592100,
+      "time_utc": "2026-12-30T00:55:00+00:00",
+      "open": 1.28,
+      "high": 1.28,
+      "low": 1.27,
+      "close": 1.27,
+      "volume": 36
     }
   ]
 }
