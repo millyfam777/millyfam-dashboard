@@ -2,10 +2,10 @@
   "symbol": "AMTX",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T16:22:15.065950+00:00",
+  "generated_at": "2026-12-30T16:27:02.555142+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 499,
+  "bar_count": 501,
   "candles": [
     {
       "time": "2026-12-29T07:10:00",
@@ -4991,11 +4991,31 @@
       "time": "2026-12-30T11:22:00",
       "epoch": 1798647720,
       "time_utc": "2026-12-30T16:22:00+00:00",
-      "open": 0.9727,
-      "high": 0.9727,
-      "low": 0.9727,
-      "close": 0.9727,
-      "volume": 0
+      "open": 0.9659,
+      "high": 0.9725,
+      "low": 0.965,
+      "close": 0.9724,
+      "volume": 205
+    },
+    {
+      "time": "2026-12-30T11:24:00",
+      "epoch": 1798647840,
+      "time_utc": "2026-12-30T16:24:00+00:00",
+      "open": 0.9664,
+      "high": 0.9664,
+      "low": 0.9508,
+      "close": 0.9513,
+      "volume": 154
+    },
+    {
+      "time": "2026-12-30T11:26:00",
+      "epoch": 1798647960,
+      "time_utc": "2026-12-30T16:26:00+00:00",
+      "open": 0.9512,
+      "high": 0.9512,
+      "low": 0.9512,
+      "close": 0.9512,
+      "volume": 21
     }
   ]
 }
