@@ -2,10 +2,10 @@
   "symbol": "CRWL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T10:22:13.121159+00:00",
+  "generated_at": "2026-12-30T10:32:12.582581+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 364,
+  "bar_count": 366,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -3646,6 +3646,26 @@
       "low": 90.5,
       "close": 90.5,
       "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:25:00",
+      "epoch": 1798626300,
+      "time_utc": "2026-12-30T10:25:00+00:00",
+      "open": 90.5,
+      "high": 90.5,
+      "low": 90.5,
+      "close": 90.5,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:30:00",
+      "epoch": 1798626600,
+      "time_utc": "2026-12-30T10:30:00+00:00",
+      "open": 90.4,
+      "high": 90.4,
+      "low": 90.4,
+      "close": 90.4,
+      "volume": 1
     }
   ]
 }

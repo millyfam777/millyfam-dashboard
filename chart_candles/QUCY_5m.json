@@ -2,10 +2,10 @@
   "symbol": "QUCY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T10:23:07.122969+00:00",
+  "generated_at": "2026-12-30T10:33:08.335578+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 214,
+  "bar_count": 216,
   "candles": [
     {
       "time": "2026-12-29T07:10:00",
@@ -2141,6 +2141,26 @@
       "time": "2026-12-30T05:20:00",
       "epoch": 1798626000,
       "time_utc": "2026-12-30T10:20:00+00:00",
+      "open": 0.665,
+      "high": 0.665,
+      "low": 0.665,
+      "close": 0.665,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:25:00",
+      "epoch": 1798626300,
+      "time_utc": "2026-12-30T10:25:00+00:00",
+      "open": 0.665,
+      "high": 0.665,
+      "low": 0.665,
+      "close": 0.665,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:30:00",
+      "epoch": 1798626600,
+      "time_utc": "2026-12-30T10:30:00+00:00",
       "open": 0.665,
       "high": 0.665,
       "low": 0.665,

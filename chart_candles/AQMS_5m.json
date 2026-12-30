@@ -2,10 +2,10 @@
   "symbol": "AQMS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T10:23:22.627651+00:00",
+  "generated_at": "2026-12-30T10:33:19.934978+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 253,
+  "bar_count": 255,
   "candles": [
     {
       "time": "2026-12-29T02:10:00",
@@ -2535,6 +2535,26 @@
       "high": 0.519,
       "low": 0.519,
       "close": 0.519,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T05:25:00",
+      "epoch": 1798626300,
+      "time_utc": "2026-12-30T10:25:00+00:00",
+      "open": 0.45,
+      "high": 0.45,
+      "low": 0.45,
+      "close": 0.45,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-30T05:30:00",
+      "epoch": 1798626600,
+      "time_utc": "2026-12-30T10:30:00+00:00",
+      "open": 0.45,
+      "high": 0.45,
+      "low": 0.45,
+      "close": 0.45,
       "volume": 0
     }
   ]
