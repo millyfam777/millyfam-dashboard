@@ -2,10 +2,10 @@
   "symbol": "GCTS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T23:12:19.690323+00:00",
+  "generated_at": "2026-12-30T23:22:17.996080+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 531,
+  "bar_count": 533,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -5315,7 +5315,27 @@
       "high": 1.56,
       "low": 1.56,
       "close": 1.56,
-      "volume": 0
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T18:15:00",
+      "epoch": 1798672500,
+      "time_utc": "2026-12-30T23:15:00+00:00",
+      "open": 1.57,
+      "high": 1.58,
+      "low": 1.55,
+      "close": 1.5503,
+      "volume": 45
+    },
+    {
+      "time": "2026-12-30T18:20:00",
+      "epoch": 1798672800,
+      "time_utc": "2026-12-30T23:20:00+00:00",
+      "open": 1.55,
+      "high": 1.5505,
+      "low": 1.55,
+      "close": 1.5504,
+      "volume": 22
     }
   ]
 }
