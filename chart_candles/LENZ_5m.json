@@ -2,10 +2,10 @@
   "symbol": "LENZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T09:32:05.906090+00:00",
+  "generated_at": "2026-12-30T09:37:07.203528+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 273,
+  "bar_count": 274,
   "candles": [
     {
       "time": "2026-12-29T04:30:00",
@@ -2731,6 +2731,16 @@
       "time": "2026-12-30T04:30:00",
       "epoch": 1798623000,
       "time_utc": "2026-12-30T09:30:00+00:00",
+      "open": 2.9,
+      "high": 2.9,
+      "low": 2.9,
+      "close": 2.9,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T04:35:00",
+      "epoch": 1798623300,
+      "time_utc": "2026-12-30T09:35:00+00:00",
       "open": 2.9,
       "high": 2.9,
       "low": 2.9,
