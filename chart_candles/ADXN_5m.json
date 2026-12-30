@@ -2,10 +2,10 @@
   "symbol": "ADXN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T09:23:10.325615+00:00",
+  "generated_at": "2026-12-30T09:33:06.460505+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 135,
+  "bar_count": 137,
   "candles": [
     {
       "time": "2026-12-29T09:10:00",
@@ -1356,6 +1356,26 @@
       "low": 3.4,
       "close": 3.4,
       "volume": 0
+    },
+    {
+      "time": "2026-12-30T04:25:00",
+      "epoch": 1798622700,
+      "time_utc": "2026-12-30T09:25:00+00:00",
+      "open": 3.4,
+      "high": 3.4,
+      "low": 3.4,
+      "close": 3.4,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-30T04:30:00",
+      "epoch": 1798623000,
+      "time_utc": "2026-12-30T09:30:00+00:00",
+      "open": 3.43,
+      "high": 3.44,
+      "low": 3.43,
+      "close": 3.44,
+      "volume": 6
     }
   ]
 }
