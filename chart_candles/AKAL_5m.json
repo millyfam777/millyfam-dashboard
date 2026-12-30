@@ -2,10 +2,10 @@
   "symbol": "AKAL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:07:07.397000+00:00",
+  "generated_at": "2026-12-30T15:22:16.889424+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 195,
+  "bar_count": 198,
   "candles": [
     {
       "time": "2026-12-29T09:35:00",
@@ -1952,10 +1952,40 @@
       "epoch": 1798643100,
       "time_utc": "2026-12-30T15:05:00+00:00",
       "open": 22.46,
-      "high": 22.46,
+      "high": 22.79,
       "low": 22.46,
-      "close": 22.46,
-      "volume": 1
+      "close": 22.7,
+      "volume": 78
+    },
+    {
+      "time": "2026-12-30T10:10:00",
+      "epoch": 1798643400,
+      "time_utc": "2026-12-30T15:10:00+00:00",
+      "open": 22.8,
+      "high": 22.8,
+      "low": 22.8,
+      "close": 22.8,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-30T10:15:00",
+      "epoch": 1798643700,
+      "time_utc": "2026-12-30T15:15:00+00:00",
+      "open": 22.9,
+      "high": 22.96,
+      "low": 22.9,
+      "close": 22.96,
+      "volume": 24
+    },
+    {
+      "time": "2026-12-30T10:20:00",
+      "epoch": 1798644000,
+      "time_utc": "2026-12-30T15:20:00+00:00",
+      "open": 22.96,
+      "high": 22.96,
+      "low": 22.96,
+      "close": 22.96,
+      "volume": 0
     }
   ]
 }

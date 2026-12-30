@@ -2,10 +2,10 @@
   "symbol": "BIOT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T15:13:21.470382+00:00",
+  "generated_at": "2026-12-30T15:22:24.871710+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 241,
+  "bar_count": 243,
   "candles": [
     {
       "time": "2026-12-29T04:30:00",
@@ -2413,9 +2413,29 @@
       "time_utc": "2026-12-30T15:10:00+00:00",
       "open": 0.1974,
       "high": 0.1974,
-      "low": 0.1894,
+      "low": 0.1876,
+      "close": 0.1926,
+      "volume": 127
+    },
+    {
+      "time": "2026-12-30T10:15:00",
+      "epoch": 1798643700,
+      "time_utc": "2026-12-30T15:15:00+00:00",
+      "open": 0.1842,
+      "high": 0.195,
+      "low": 0.1812,
       "close": 0.195,
-      "volume": 124
+      "volume": 42
+    },
+    {
+      "time": "2026-12-30T10:20:00",
+      "epoch": 1798644000,
+      "time_utc": "2026-12-30T15:20:00+00:00",
+      "open": 0.195,
+      "high": 0.195,
+      "low": 0.195,
+      "close": 0.195,
+      "volume": 0
     }
   ]
 }
