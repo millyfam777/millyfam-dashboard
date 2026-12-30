@@ -2,10 +2,10 @@
   "symbol": "APWC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:43:03.842110+00:00",
+  "generated_at": "2026-12-30T20:53:04.392480+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 351,
+  "bar_count": 353,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -3514,8 +3514,28 @@
       "open": 1.24,
       "high": 1.25,
       "low": 1.23,
-      "close": 1.25,
-      "volume": 25
+      "close": 1.24,
+      "volume": 79
+    },
+    {
+      "time": "2026-12-30T15:45:00",
+      "epoch": 1798663500,
+      "time_utc": "2026-12-30T20:45:00+00:00",
+      "open": 1.24,
+      "high": 1.25,
+      "low": 1.23,
+      "close": 1.235,
+      "volume": 242
+    },
+    {
+      "time": "2026-12-30T15:50:00",
+      "epoch": 1798663800,
+      "time_utc": "2026-12-30T20:50:00+00:00",
+      "open": 1.23,
+      "high": 1.2351,
+      "low": 1.21,
+      "close": 1.22,
+      "volume": 212
     }
   ]
 }

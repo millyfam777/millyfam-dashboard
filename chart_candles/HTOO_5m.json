@@ -2,10 +2,10 @@
   "symbol": "HTOO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-30T20:42:12.778911+00:00",
+  "generated_at": "2026-12-30T20:52:18.283177+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 240,
+  "bar_count": 242,
   "candles": [
     {
       "time": "2026-12-29T09:30:00",
@@ -2401,6 +2401,26 @@
       "time": "2026-12-30T15:40:00",
       "epoch": 1798663200,
       "time_utc": "2026-12-30T20:40:00+00:00",
+      "open": 1.04,
+      "high": 1.05,
+      "low": 1.04,
+      "close": 1.0427,
+      "volume": 28
+    },
+    {
+      "time": "2026-12-30T15:45:00",
+      "epoch": 1798663500,
+      "time_utc": "2026-12-30T20:45:00+00:00",
+      "open": 1.04,
+      "high": 1.04,
+      "low": 1.04,
+      "close": 1.04,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-30T15:50:00",
+      "epoch": 1798663800,
+      "time_utc": "2026-12-30T20:50:00+00:00",
       "open": 1.04,
       "high": 1.04,
       "low": 1.04,
