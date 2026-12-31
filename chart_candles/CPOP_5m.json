@@ -2,10 +2,10 @@
   "symbol": "CPOP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:13:33.803531+00:00",
+  "generated_at": "2026-12-31T16:18:32.038656+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 162,
+  "bar_count": 163,
   "candles": [
     {
       "time": "2026-12-30T08:15:00",
@@ -1621,11 +1621,21 @@
       "time": "2026-12-31T11:10:00",
       "epoch": 1798733400,
       "time_utc": "2026-12-31T16:10:00+00:00",
-      "open": 2.81,
-      "high": 2.81,
-      "low": 2.81,
-      "close": 2.81,
-      "volume": 0
+      "open": 2.62,
+      "high": 2.8,
+      "low": 2.44,
+      "close": 2.52,
+      "volume": 1230
+    },
+    {
+      "time": "2026-12-31T11:15:00",
+      "epoch": 1798733700,
+      "time_utc": "2026-12-31T16:15:00+00:00",
+      "open": 2.515,
+      "high": 3.3,
+      "low": 2.429,
+      "close": 3.07,
+      "volume": 7074
     }
   ]
 }
