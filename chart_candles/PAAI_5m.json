@@ -2,10 +2,10 @@
   "symbol": "PAAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T20:52:16.268905+00:00",
+  "generated_at": "2026-12-31T20:57:10.574778+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 416,
+  "bar_count": 417,
   "candles": [
     {
       "time": "2026-12-30T04:15:00",
@@ -4162,10 +4162,20 @@
       "epoch": 1798750200,
       "time_utc": "2026-12-31T20:50:00+00:00",
       "open": 0.3697,
-      "high": 0.3698,
+      "high": 0.37,
       "low": 0.3601,
-      "close": 0.3601,
-      "volume": 164
+      "close": 0.37,
+      "volume": 216
+    },
+    {
+      "time": "2026-12-31T15:55:00",
+      "epoch": 1798750500,
+      "time_utc": "2026-12-31T20:55:00+00:00",
+      "open": 0.3514,
+      "high": 0.3637,
+      "low": 0.3514,
+      "close": 0.3637,
+      "volume": 50
     }
   ]
 }

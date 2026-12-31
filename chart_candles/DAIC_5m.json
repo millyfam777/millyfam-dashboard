@@ -2,10 +2,10 @@
   "symbol": "DAIC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T20:52:46.350602+00:00",
+  "generated_at": "2026-12-31T20:57:55.401764+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 503,
+  "bar_count": 504,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -5034,8 +5034,18 @@
       "open": 0.1662,
       "high": 0.1832,
       "low": 0.1655,
-      "close": 0.1727,
-      "volume": 5696
+      "close": 0.1672,
+      "volume": 9534
+    },
+    {
+      "time": "2026-12-31T15:55:00",
+      "epoch": 1798750500,
+      "time_utc": "2026-12-31T20:55:00+00:00",
+      "open": 0.167,
+      "high": 0.1675,
+      "low": 0.1614,
+      "close": 0.1616,
+      "volume": 3132
     }
   ]
 }
