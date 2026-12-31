@@ -2,10 +2,10 @@
   "symbol": "FAMI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T19:42:36.149379+00:00",
+  "generated_at": "2026-12-31T19:47:41.427391+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 482,
+  "bar_count": 483,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4824,8 +4824,18 @@
       "open": 0.2926,
       "high": 0.293,
       "low": 0.2849,
-      "close": 0.2881,
-      "volume": 2266
+      "close": 0.2863,
+      "volume": 3382
+    },
+    {
+      "time": "2026-12-31T14:45:00",
+      "epoch": 1798746300,
+      "time_utc": "2026-12-31T19:45:00+00:00",
+      "open": 0.2863,
+      "high": 0.2863,
+      "low": 0.28,
+      "close": 0.281,
+      "volume": 1848
     }
   ]
 }

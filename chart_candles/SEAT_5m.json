@@ -2,10 +2,10 @@
   "symbol": "SEAT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T19:42:47.566596+00:00",
+  "generated_at": "2026-12-31T19:52:49.199272+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 255,
+  "bar_count": 257,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -2551,10 +2551,30 @@
       "time": "2026-12-31T14:40:00",
       "epoch": 1798746000,
       "time_utc": "2026-12-31T19:40:00+00:00",
-      "open": 1.735,
-      "high": 1.735,
-      "low": 1.735,
-      "close": 1.735,
+      "open": 1.74,
+      "high": 1.75,
+      "low": 1.72,
+      "close": 1.75,
+      "volume": 180
+    },
+    {
+      "time": "2026-12-31T14:45:00",
+      "epoch": 1798746300,
+      "time_utc": "2026-12-31T19:45:00+00:00",
+      "open": 1.74,
+      "high": 1.74,
+      "low": 1.73,
+      "close": 1.74,
+      "volume": 36
+    },
+    {
+      "time": "2026-12-31T14:50:00",
+      "epoch": 1798746600,
+      "time_utc": "2026-12-31T19:50:00+00:00",
+      "open": 1.74,
+      "high": 1.74,
+      "low": 1.74,
+      "close": 1.74,
       "volume": 0
     }
   ]
