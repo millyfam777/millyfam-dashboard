@@ -2,10 +2,10 @@
   "symbol": "WNW",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T21:43:30.046203+00:00",
+  "generated_at": "2026-12-31T21:53:29.476885+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 513,
+  "bar_count": 515,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -5134,8 +5134,28 @@
       "open": 6.5506,
       "high": 6.71,
       "low": 6.34,
-      "close": 6.48,
-      "volume": 1414
+      "close": 6.4706,
+      "volume": 2018
+    },
+    {
+      "time": "2026-12-31T16:45:00",
+      "epoch": 1798753500,
+      "time_utc": "2026-12-31T21:45:00+00:00",
+      "open": 6.47,
+      "high": 6.99,
+      "low": 6.47,
+      "close": 6.92,
+      "volume": 3130
+    },
+    {
+      "time": "2026-12-31T16:50:00",
+      "epoch": 1798753800,
+      "time_utc": "2026-12-31T21:50:00+00:00",
+      "open": 6.91,
+      "high": 7.8699,
+      "low": 6.91,
+      "close": 7.8308,
+      "volume": 4706
     }
   ]
 }
