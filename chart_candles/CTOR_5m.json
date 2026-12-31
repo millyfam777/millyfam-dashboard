@@ -2,10 +2,10 @@
   "symbol": "CTOR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T13:42:49.625373+00:00",
+  "generated_at": "2026-12-31T13:47:50.816030+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 164,
+  "bar_count": 165,
   "candles": [
     {
       "time": "2026-12-30T06:55:00",
@@ -1645,6 +1645,16 @@
       "high": 0.5886,
       "low": 0.5886,
       "close": 0.5886,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-31T08:45:00",
+      "epoch": 1798724700,
+      "time_utc": "2026-12-31T13:45:00+00:00",
+      "open": 0.56,
+      "high": 0.56,
+      "low": 0.56,
+      "close": 0.56,
       "volume": 1
     }
   ]

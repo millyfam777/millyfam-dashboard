@@ -2,10 +2,10 @@
   "symbol": "NVX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T13:42:35.925944+00:00",
+  "generated_at": "2026-12-31T13:47:41.848886+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 276,
+  "bar_count": 277,
   "candles": [
     {
       "time": "2026-12-29T22:40:00",
@@ -2761,10 +2761,20 @@
       "time": "2026-12-31T08:40:00",
       "epoch": 1798724400,
       "time_utc": "2026-12-31T13:40:00+00:00",
-      "open": 1.76,
-      "high": 1.76,
-      "low": 1.76,
-      "close": 1.76,
+      "open": 1.72,
+      "high": 1.72,
+      "low": 1.72,
+      "close": 1.72,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-31T08:45:00",
+      "epoch": 1798724700,
+      "time_utc": "2026-12-31T13:45:00+00:00",
+      "open": 1.72,
+      "high": 1.72,
+      "low": 1.72,
+      "close": 1.72,
       "volume": 0
     }
   ]
