@@ -2,10 +2,10 @@
   "symbol": "NAK",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T15:32:09.822127+00:00",
+  "generated_at": "2026-12-31T15:42:16.076028+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 329,
+  "bar_count": 331,
   "candles": [
     {
       "time": "2026-12-30T02:05:00",
@@ -3292,10 +3292,30 @@
       "epoch": 1798731000,
       "time_utc": "2026-12-31T15:30:00+00:00",
       "open": 0.3005,
-      "high": 0.3013,
+      "high": 0.3032,
       "low": 0.2977,
-      "close": 0.3008,
-      "volume": 64
+      "close": 0.3012,
+      "volume": 589
+    },
+    {
+      "time": "2026-12-31T10:35:00",
+      "epoch": 1798731300,
+      "time_utc": "2026-12-31T15:35:00+00:00",
+      "open": 0.3012,
+      "high": 0.3031,
+      "low": 0.2965,
+      "close": 0.2999,
+      "volume": 647
+    },
+    {
+      "time": "2026-12-31T10:40:00",
+      "epoch": 1798731600,
+      "time_utc": "2026-12-31T15:40:00+00:00",
+      "open": 0.2974,
+      "high": 0.3025,
+      "low": 0.2974,
+      "close": 0.299,
+      "volume": 1039
     }
   ]
 }
