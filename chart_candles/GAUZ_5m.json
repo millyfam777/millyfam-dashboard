@@ -2,10 +2,10 @@
   "symbol": "GAUZ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T19:52:20.905203+00:00",
+  "generated_at": "2026-12-31T20:02:25.150427+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 234,
+  "bar_count": 236,
   "candles": [
     {
       "time": "2026-12-30T04:05:00",
@@ -2346,6 +2346,26 @@
       "low": 2.37,
       "close": 2.37,
       "volume": 0
+    },
+    {
+      "time": "2026-12-31T14:55:00",
+      "epoch": 1798746900,
+      "time_utc": "2026-12-31T19:55:00+00:00",
+      "open": 2.37,
+      "high": 2.37,
+      "low": 2.37,
+      "close": 2.37,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-31T15:00:00",
+      "epoch": 1798747200,
+      "time_utc": "2026-12-31T20:00:00+00:00",
+      "open": 2.36,
+      "high": 2.37,
+      "low": 2.36,
+      "close": 2.37,
+      "volume": 3
     }
   ]
 }

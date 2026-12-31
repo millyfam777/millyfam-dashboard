@@ -2,10 +2,10 @@
   "symbol": "OPTH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T19:52:46.929975+00:00",
+  "generated_at": "2026-12-31T20:02:45.398833+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 189,
+  "bar_count": 191,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -1896,6 +1896,26 @@
       "low": 3.64,
       "close": 3.64,
       "volume": 3
+    },
+    {
+      "time": "2026-12-31T14:55:00",
+      "epoch": 1798746900,
+      "time_utc": "2026-12-31T19:55:00+00:00",
+      "open": 3.64,
+      "high": 3.64,
+      "low": 3.64,
+      "close": 3.64,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T15:00:00",
+      "epoch": 1798747200,
+      "time_utc": "2026-12-31T20:00:00+00:00",
+      "open": 3.64,
+      "high": 3.64,
+      "low": 3.64,
+      "close": 3.64,
+      "volume": 0
     }
   ]
 }
