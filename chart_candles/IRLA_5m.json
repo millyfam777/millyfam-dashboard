@@ -2,10 +2,10 @@
   "symbol": "IRLA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T11:22:38.124449+00:00",
+  "generated_at": "2026-12-31T11:32:37.772557+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 155,
+  "bar_count": 157,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -1551,6 +1551,26 @@
       "time": "2026-12-31T06:20:00",
       "epoch": 1798716000,
       "time_utc": "2026-12-31T11:20:00+00:00",
+      "open": 65.5,
+      "high": 65.5,
+      "low": 65.5,
+      "close": 65.5,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T06:25:00",
+      "epoch": 1798716300,
+      "time_utc": "2026-12-31T11:25:00+00:00",
+      "open": 65.5,
+      "high": 65.5,
+      "low": 65.5,
+      "close": 65.5,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T06:30:00",
+      "epoch": 1798716600,
+      "time_utc": "2026-12-31T11:30:00+00:00",
       "open": 65.5,
       "high": 65.5,
       "low": 65.5,
