@@ -2,10 +2,10 @@
   "symbol": "GWAV",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:22:28.067682+00:00",
+  "generated_at": "2026-12-31T16:32:26.111341+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 299,
+  "bar_count": 301,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -2996,6 +2996,26 @@
       "low": 1.7126,
       "close": 1.7126,
       "volume": 0
+    },
+    {
+      "time": "2026-12-31T11:25:00",
+      "epoch": 1798734300,
+      "time_utc": "2026-12-31T16:25:00+00:00",
+      "open": 1.52,
+      "high": 1.645,
+      "low": 1.52,
+      "close": 1.645,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-31T11:30:00",
+      "epoch": 1798734600,
+      "time_utc": "2026-12-31T16:30:00+00:00",
+      "open": 1.5578,
+      "high": 1.5578,
+      "low": 1.5578,
+      "close": 1.5578,
+      "volume": 7
     }
   ]
 }

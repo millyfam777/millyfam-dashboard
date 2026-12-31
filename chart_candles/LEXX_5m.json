@@ -2,10 +2,10 @@
   "symbol": "LEXX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:22:12.109570+00:00",
+  "generated_at": "2026-12-31T16:32:28.307222+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 146,
+  "bar_count": 148,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -1466,6 +1466,26 @@
       "low": 4.32,
       "close": 4.32,
       "volume": 1
+    },
+    {
+      "time": "2026-12-31T11:25:00",
+      "epoch": 1798734300,
+      "time_utc": "2026-12-31T16:25:00+00:00",
+      "open": 4.26,
+      "high": 4.26,
+      "low": 4.26,
+      "close": 4.26,
+      "volume": 9
+    },
+    {
+      "time": "2026-12-31T11:30:00",
+      "epoch": 1798734600,
+      "time_utc": "2026-12-31T16:30:00+00:00",
+      "open": 4.26,
+      "high": 4.26,
+      "low": 4.26,
+      "close": 4.26,
+      "volume": 0
     }
   ]
 }
