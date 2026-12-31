@@ -2,10 +2,10 @@
   "symbol": "UPAL",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T15:42:12.599568+00:00",
+  "generated_at": "2026-12-31T15:47:11.898791+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 423,
+  "bar_count": 425,
   "candles": [
     {
       "time": "2026-12-30T07:00:00",
@@ -4235,6 +4235,26 @@
       "high": 11.13,
       "low": 11.13,
       "close": 11.13,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T10:44:00",
+      "epoch": 1798731840,
+      "time_utc": "2026-12-31T15:44:00+00:00",
+      "open": 11.03,
+      "high": 11.04,
+      "low": 11.03,
+      "close": 11.03,
+      "volume": 34
+    },
+    {
+      "time": "2026-12-31T10:46:00",
+      "epoch": 1798731960,
+      "time_utc": "2026-12-31T15:46:00+00:00",
+      "open": 11.03,
+      "high": 11.03,
+      "low": 11.03,
+      "close": 11.03,
       "volume": 0
     }
   ]

@@ -2,10 +2,10 @@
   "symbol": "RADX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T15:42:49.021726+00:00",
+  "generated_at": "2026-12-31T15:47:44.718406+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 340,
+  "bar_count": 341,
   "candles": [
     {
       "time": "2026-12-30T05:25:00",
@@ -3403,8 +3403,18 @@
       "time_utc": "2026-12-31T15:40:00+00:00",
       "open": 0.4099,
       "high": 0.4099,
-      "low": 0.4098,
-      "close": 0.4099,
+      "low": 0.4088,
+      "close": 0.4088,
+      "volume": 23
+    },
+    {
+      "time": "2026-12-31T10:45:00",
+      "epoch": 1798731900,
+      "time_utc": "2026-12-31T15:45:00+00:00",
+      "open": 0.3326,
+      "high": 0.3326,
+      "low": 0.3326,
+      "close": 0.3326,
       "volume": 13
     }
   ]
