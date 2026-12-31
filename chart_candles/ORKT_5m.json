@@ -2,10 +2,10 @@
   "symbol": "ORKT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:12:41.598519+00:00",
+  "generated_at": "2026-12-31T18:22:35.051304+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 326,
+  "bar_count": 328,
   "candles": [
     {
       "time": "2026-12-30T06:35:00",
@@ -3263,9 +3263,29 @@
       "time_utc": "2026-12-31T18:10:00+00:00",
       "open": 0.96,
       "high": 0.9715,
-      "low": 0.96,
-      "close": 0.96,
-      "volume": 54
+      "low": 0.9401,
+      "close": 0.9401,
+      "volume": 86
+    },
+    {
+      "time": "2026-12-31T13:15:00",
+      "epoch": 1798740900,
+      "time_utc": "2026-12-31T18:15:00+00:00",
+      "open": 0.95,
+      "high": 0.95,
+      "low": 0.9402,
+      "close": 0.9402,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-31T13:20:00",
+      "epoch": 1798741200,
+      "time_utc": "2026-12-31T18:20:00+00:00",
+      "open": 0.945,
+      "high": 0.9453,
+      "low": 0.945,
+      "close": 0.9453,
+      "volume": 19
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "SAEN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:12:48.562756+00:00",
+  "generated_at": "2026-12-31T18:17:44.608656+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 431,
+  "bar_count": 432,
   "candles": [
     {
       "time": "2026-12-29T21:35:00",
@@ -4315,6 +4315,16 @@
       "high": 0.3189,
       "low": 0.3189,
       "close": 0.3189,
+      "volume": 10
+    },
+    {
+      "time": "2026-12-31T13:15:00",
+      "epoch": 1798740900,
+      "time_utc": "2026-12-31T18:15:00+00:00",
+      "open": 0.2901,
+      "high": 0.2901,
+      "low": 0.2901,
+      "close": 0.2901,
       "volume": 10
     }
   ]
