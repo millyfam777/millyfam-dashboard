@@ -2,10 +2,10 @@
   "symbol": "DTCX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:32:44.069870+00:00",
+  "generated_at": "2026-12-31T18:42:52.792766+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 175,
+  "bar_count": 177,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -1755,7 +1755,27 @@
       "high": 0.95,
       "low": 0.9331,
       "close": 0.95,
-      "volume": 13
+      "volume": 14
+    },
+    {
+      "time": "2026-12-31T13:35:00",
+      "epoch": 1798742100,
+      "time_utc": "2026-12-31T18:35:00+00:00",
+      "open": 0.9475,
+      "high": 0.9799,
+      "low": 0.9475,
+      "close": 0.9799,
+      "volume": 312
+    },
+    {
+      "time": "2026-12-31T13:40:00",
+      "epoch": 1798742400,
+      "time_utc": "2026-12-31T18:40:00+00:00",
+      "open": 0.9662,
+      "high": 0.98,
+      "low": 0.9259,
+      "close": 0.9259,
+      "volume": 125
     }
   ]
 }

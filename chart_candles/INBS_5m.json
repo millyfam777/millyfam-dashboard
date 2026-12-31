@@ -2,10 +2,10 @@
   "symbol": "INBS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:32:19.169976+00:00",
+  "generated_at": "2026-12-31T18:42:10.183628+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 329,
+  "bar_count": 331,
   "candles": [
     {
       "time": "2026-12-30T08:40:00",
@@ -3292,10 +3292,30 @@
       "epoch": 1798741800,
       "time_utc": "2026-12-31T18:30:00+00:00",
       "open": 1.7798,
-      "high": 1.81,
+      "high": 1.8297,
       "low": 1.7798,
-      "close": 1.81,
-      "volume": 50
+      "close": 1.815,
+      "volume": 58
+    },
+    {
+      "time": "2026-12-31T13:35:00",
+      "epoch": 1798742100,
+      "time_utc": "2026-12-31T18:35:00+00:00",
+      "open": 1.8,
+      "high": 1.84,
+      "low": 1.795,
+      "close": 1.83,
+      "volume": 34
+    },
+    {
+      "time": "2026-12-31T13:40:00",
+      "epoch": 1798742400,
+      "time_utc": "2026-12-31T18:40:00+00:00",
+      "open": 1.82,
+      "high": 1.82,
+      "low": 1.7908,
+      "close": 1.7908,
+      "volume": 4
     }
   ]
 }
