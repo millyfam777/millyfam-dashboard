@@ -2,10 +2,10 @@
   "symbol": "KATT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T14:52:44.342937+00:00",
+  "generated_at": "2026-12-31T14:57:16.586725+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 165,
+  "bar_count": 166,
   "candles": [
     {
       "time": "2026-12-30T09:55:00",
@@ -1651,10 +1651,20 @@
       "time": "2026-12-31T09:50:00",
       "epoch": 1798728600,
       "time_utc": "2026-12-31T14:50:00+00:00",
-      "open": 8.1,
-      "high": 8.1,
-      "low": 8.1,
-      "close": 8.1,
+      "open": 7.89,
+      "high": 7.89,
+      "low": 7.89,
+      "close": 7.89,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-31T09:55:00",
+      "epoch": 1798728900,
+      "time_utc": "2026-12-31T14:55:00+00:00",
+      "open": 7.89,
+      "high": 7.89,
+      "low": 7.89,
+      "close": 7.89,
       "volume": 0
     }
   ]

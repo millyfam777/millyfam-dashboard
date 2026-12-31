@@ -2,10 +2,10 @@
   "symbol": "BATL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T14:52:30.169456+00:00",
+  "generated_at": "2026-12-31T15:02:26.816774+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 431,
+  "bar_count": 433,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4313,9 +4313,29 @@
       "time_utc": "2026-12-31T14:50:00+00:00",
       "open": 0.678,
       "high": 0.6785,
-      "low": 0.6566,
-      "close": 0.6625,
-      "volume": 399
+      "low": 0.6344,
+      "close": 0.67,
+      "volume": 2167
+    },
+    {
+      "time": "2026-12-31T09:55:00",
+      "epoch": 1798728900,
+      "time_utc": "2026-12-31T14:55:00+00:00",
+      "open": 0.6553,
+      "high": 0.6743,
+      "low": 0.6553,
+      "close": 0.6651,
+      "volume": 573
+    },
+    {
+      "time": "2026-12-31T10:00:00",
+      "epoch": 1798729200,
+      "time_utc": "2026-12-31T15:00:00+00:00",
+      "open": 0.6698,
+      "high": 0.6698,
+      "low": 0.6555,
+      "close": 0.6555,
+      "volume": 262
     }
   ]
 }

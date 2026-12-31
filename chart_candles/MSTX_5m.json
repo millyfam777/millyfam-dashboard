@@ -2,10 +2,10 @@
   "symbol": "MSTX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T14:52:15.566174+00:00",
+  "generated_at": "2026-12-31T15:02:08.095946+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 431,
+  "bar_count": 433,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4313,9 +4313,29 @@
       "time_utc": "2026-12-31T14:50:00+00:00",
       "open": 2.59,
       "high": 2.595,
-      "low": 2.544,
-      "close": 2.55,
-      "volume": 5884
+      "low": 2.5201,
+      "close": 2.58,
+      "volume": 14742
+    },
+    {
+      "time": "2026-12-31T09:55:00",
+      "epoch": 1798728900,
+      "time_utc": "2026-12-31T14:55:00+00:00",
+      "open": 2.58,
+      "high": 2.61,
+      "low": 2.55,
+      "close": 2.6,
+      "volume": 10604
+    },
+    {
+      "time": "2026-12-31T10:00:00",
+      "epoch": 1798729200,
+      "time_utc": "2026-12-31T15:00:00+00:00",
+      "open": 2.6,
+      "high": 2.6099,
+      "low": 2.5749,
+      "close": 2.595,
+      "volume": 4694
     }
   ]
 }
