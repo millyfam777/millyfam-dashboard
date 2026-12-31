@@ -2,10 +2,10 @@
   "symbol": "JEM",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T21:03:22.339262+00:00",
+  "generated_at": "2026-12-31T21:13:18.591044+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 420,
+  "bar_count": 422,
   "candles": [
     {
       "time": "2026-12-30T04:05:00",
@@ -4202,10 +4202,30 @@
       "epoch": 1798750800,
       "time_utc": "2026-12-31T21:00:00+00:00",
       "open": 5.83,
-      "high": 6.6847,
+      "high": 6.7,
       "low": 5.83,
-      "close": 6.5148,
-      "volume": 1088
+      "close": 6.21,
+      "volume": 1593
+    },
+    {
+      "time": "2026-12-31T16:05:00",
+      "epoch": 1798751100,
+      "time_utc": "2026-12-31T21:05:00+00:00",
+      "open": 6.23,
+      "high": 6.37,
+      "low": 5.89,
+      "close": 5.91,
+      "volume": 447
+    },
+    {
+      "time": "2026-12-31T16:10:00",
+      "epoch": 1798751400,
+      "time_utc": "2026-12-31T21:10:00+00:00",
+      "open": 5.91,
+      "high": 6.08,
+      "low": 5.86,
+      "close": 5.92,
+      "volume": 187
     }
   ]
 }
