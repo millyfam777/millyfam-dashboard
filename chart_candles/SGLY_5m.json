@@ -2,10 +2,10 @@
   "symbol": "SGLY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T00:42:59.935057+00:00",
+  "generated_at": "2026-12-31T00:53:01.070775+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 544,
+  "bar_count": 546,
   "candles": [
     {
       "time": "2026-12-28T21:25:00",
@@ -5441,11 +5441,31 @@
       "time": "2026-12-30T19:40:00",
       "epoch": 1798677600,
       "time_utc": "2026-12-31T00:40:00+00:00",
-      "open": 8.2499,
-      "high": 8.2499,
-      "low": 8.2499,
-      "close": 8.2499,
-      "volume": 0
+      "open": 8.1501,
+      "high": 8.1501,
+      "low": 8.11,
+      "close": 8.11,
+      "volume": 2
+    },
+    {
+      "time": "2026-12-30T19:45:00",
+      "epoch": 1798677900,
+      "time_utc": "2026-12-31T00:45:00+00:00",
+      "open": 8.13,
+      "high": 8.14,
+      "low": 8.1023,
+      "close": 8.1325,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-30T19:50:00",
+      "epoch": 1798678200,
+      "time_utc": "2026-12-31T00:50:00+00:00",
+      "open": 8.1,
+      "high": 8.11,
+      "low": 8.1,
+      "close": 8.11,
+      "volume": 4
     }
   ]
 }
