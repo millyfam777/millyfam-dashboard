@@ -2,10 +2,10 @@
   "symbol": "AUST",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T22:22:08.333505+00:00",
+  "generated_at": "2026-12-31T22:32:08.527294+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 278,
+  "bar_count": 280,
   "candles": [
     {
       "time": "2026-12-30T07:00:00",
@@ -2783,9 +2783,29 @@
       "time_utc": "2026-12-31T22:20:00+00:00",
       "open": 0.5602,
       "high": 0.5746,
-      "low": 0.5599,
-      "close": 0.5746,
-      "volume": 40
+      "low": 0.5561,
+      "close": 0.5561,
+      "volume": 45
+    },
+    {
+      "time": "2026-12-31T17:25:00",
+      "epoch": 1798755900,
+      "time_utc": "2026-12-31T22:25:00+00:00",
+      "open": 0.562,
+      "high": 0.5733,
+      "low": 0.562,
+      "close": 0.5733,
+      "volume": 5
+    },
+    {
+      "time": "2026-12-31T17:30:00",
+      "epoch": 1798756200,
+      "time_utc": "2026-12-31T22:30:00+00:00",
+      "open": 0.5733,
+      "high": 0.5733,
+      "low": 0.5733,
+      "close": 0.5733,
+      "volume": 0
     }
   ]
 }
