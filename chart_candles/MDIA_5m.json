@@ -2,10 +2,10 @@
   "symbol": "MDIA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T19:12:46.056788+00:00",
+  "generated_at": "2026-12-31T19:22:40.139575+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 232,
+  "bar_count": 234,
   "candles": [
     {
       "time": "2026-12-30T05:25:00",
@@ -2325,6 +2325,26 @@
       "high": 0.4821,
       "low": 0.4821,
       "close": 0.4821,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T14:15:00",
+      "epoch": 1798744500,
+      "time_utc": "2026-12-31T19:15:00+00:00",
+      "open": 0.4533,
+      "high": 0.4533,
+      "low": 0.45,
+      "close": 0.45,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-31T14:20:00",
+      "epoch": 1798744800,
+      "time_utc": "2026-12-31T19:20:00+00:00",
+      "open": 0.45,
+      "high": 0.45,
+      "low": 0.45,
+      "close": 0.45,
       "volume": 0
     }
   ]

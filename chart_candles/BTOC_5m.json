@@ -2,10 +2,10 @@
   "symbol": "BTOC",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T19:13:07.570696+00:00",
+  "generated_at": "2026-12-31T19:23:02.662864+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 179,
+  "bar_count": 181,
   "candles": [
     {
       "time": "2026-12-30T09:25:00",
@@ -1792,10 +1792,30 @@
       "epoch": 1798744200,
       "time_utc": "2026-12-31T19:10:00+00:00",
       "open": 1.9085,
-      "high": 1.9099,
+      "high": 1.92,
       "low": 1.86,
-      "close": 1.88,
-      "volume": 79
+      "close": 1.9106,
+      "volume": 144
+    },
+    {
+      "time": "2026-12-31T14:15:00",
+      "epoch": 1798744500,
+      "time_utc": "2026-12-31T19:15:00+00:00",
+      "open": 1.9571,
+      "high": 1.9599,
+      "low": 1.8604,
+      "close": 1.8604,
+      "volume": 114
+    },
+    {
+      "time": "2026-12-31T14:20:00",
+      "epoch": 1798744800,
+      "time_utc": "2026-12-31T19:20:00+00:00",
+      "open": 1.87,
+      "high": 1.87,
+      "low": 1.86,
+      "close": 1.8601,
+      "volume": 10
     }
   ]
 }
