@@ -2,10 +2,10 @@
   "symbol": "VTIX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T11:02:41.497038+00:00",
+  "generated_at": "2026-12-31T11:12:44.748546+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 241,
+  "bar_count": 243,
   "candles": [
     {
       "time": "2026-12-30T05:55:00",
@@ -2411,6 +2411,26 @@
       "time": "2026-12-31T06:00:00",
       "epoch": 1798714800,
       "time_utc": "2026-12-31T11:00:00+00:00",
+      "open": 0.31,
+      "high": 0.31,
+      "low": 0.31,
+      "close": 0.31,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T06:05:00",
+      "epoch": 1798715100,
+      "time_utc": "2026-12-31T11:05:00+00:00",
+      "open": 0.31,
+      "high": 0.31,
+      "low": 0.31,
+      "close": 0.31,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T06:10:00",
+      "epoch": 1798715400,
+      "time_utc": "2026-12-31T11:10:00+00:00",
       "open": 0.31,
       "high": 0.31,
       "low": 0.31,
