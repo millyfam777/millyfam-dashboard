@@ -2,10 +2,10 @@
   "symbol": "YDDL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T15:23:43.500843+00:00",
+  "generated_at": "2026-12-31T15:33:43.095642+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 437,
+  "bar_count": 439,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4372,10 +4372,30 @@
       "epoch": 1798730400,
       "time_utc": "2026-12-31T15:20:00+00:00",
       "open": 1.165,
-      "high": 1.19,
+      "high": 1.195,
       "low": 1.15,
       "close": 1.19,
-      "volume": 32
+      "volume": 39
+    },
+    {
+      "time": "2026-12-31T10:25:00",
+      "epoch": 1798730700,
+      "time_utc": "2026-12-31T15:25:00+00:00",
+      "open": 1.15,
+      "high": 1.15,
+      "low": 1.15,
+      "close": 1.15,
+      "volume": 3
+    },
+    {
+      "time": "2026-12-31T10:30:00",
+      "epoch": 1798731000,
+      "time_utc": "2026-12-31T15:30:00+00:00",
+      "open": 1.17,
+      "high": 1.17,
+      "low": 1.1559,
+      "close": 1.1559,
+      "volume": 2
     }
   ]
 }

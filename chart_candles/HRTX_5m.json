@@ -2,10 +2,10 @@
   "symbol": "HRTX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T15:22:15.000057+00:00",
+  "generated_at": "2026-12-31T15:27:09.521993+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 325,
+  "bar_count": 326,
   "candles": [
     {
       "time": "2026-12-29T23:20:00",
@@ -3253,9 +3253,19 @@
       "time_utc": "2026-12-31T15:20:00+00:00",
       "open": 0.2259,
       "high": 0.2288,
-      "low": 0.225,
-      "close": 0.2267,
-      "volume": 454
+      "low": 0.2225,
+      "close": 0.2225,
+      "volume": 832
+    },
+    {
+      "time": "2026-12-31T10:25:00",
+      "epoch": 1798730700,
+      "time_utc": "2026-12-31T15:25:00+00:00",
+      "open": 0.2248,
+      "high": 0.225,
+      "low": 0.2225,
+      "close": 0.2247,
+      "volume": 40
     }
   ]
 }
