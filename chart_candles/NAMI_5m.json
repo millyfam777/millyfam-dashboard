@@ -2,10 +2,10 @@
   "symbol": "NAMI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T17:03:30.732122+00:00",
+  "generated_at": "2026-12-31T17:13:29.012740+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 457,
+  "bar_count": 459,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4574,8 +4574,28 @@
       "open": 0.7589,
       "high": 0.8004,
       "low": 0.7589,
-      "close": 0.797,
-      "volume": 1740
+      "close": 0.796,
+      "volume": 2695
+    },
+    {
+      "time": "2026-12-31T12:05:00",
+      "epoch": 1798736700,
+      "time_utc": "2026-12-31T17:05:00+00:00",
+      "open": 0.7951,
+      "high": 0.7989,
+      "low": 0.7841,
+      "close": 0.7979,
+      "volume": 2115
+    },
+    {
+      "time": "2026-12-31T12:10:00",
+      "epoch": 1798737000,
+      "time_utc": "2026-12-31T17:10:00+00:00",
+      "open": 0.797,
+      "high": 0.7976,
+      "low": 0.7899,
+      "close": 0.7964,
+      "volume": 774
     }
   ]
 }
