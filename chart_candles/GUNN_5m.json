@@ -2,10 +2,10 @@
   "symbol": "GUNN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:53:18.958126+00:00",
+  "generated_at": "2026-12-31T19:03:19.865115+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 265,
+  "bar_count": 267,
   "candles": [
     {
       "time": "2026-12-30T07:50:00",
@@ -2656,6 +2656,26 @@
       "low": 7.43,
       "close": 7.43,
       "volume": 20
+    },
+    {
+      "time": "2026-12-31T13:55:00",
+      "epoch": 1798743300,
+      "time_utc": "2026-12-31T18:55:00+00:00",
+      "open": 7.43,
+      "high": 7.43,
+      "low": 7.43,
+      "close": 7.43,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T14:00:00",
+      "epoch": 1798743600,
+      "time_utc": "2026-12-31T19:00:00+00:00",
+      "open": 7.48,
+      "high": 7.48,
+      "low": 7.48,
+      "close": 7.48,
+      "volume": 2
     }
   ]
 }

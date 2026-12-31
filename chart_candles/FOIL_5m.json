@@ -2,10 +2,10 @@
   "symbol": "FOIL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:52:07.368716+00:00",
+  "generated_at": "2026-12-31T19:02:35.176410+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 179,
+  "bar_count": 181,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -1795,6 +1795,26 @@
       "high": 21.58,
       "low": 21.58,
       "close": 21.58,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T13:55:00",
+      "epoch": 1798743300,
+      "time_utc": "2026-12-31T18:55:00+00:00",
+      "open": 22.26,
+      "high": 22.26,
+      "low": 22.26,
+      "close": 22.26,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-31T14:00:00",
+      "epoch": 1798743600,
+      "time_utc": "2026-12-31T19:00:00+00:00",
+      "open": 22.26,
+      "high": 22.26,
+      "low": 22.26,
+      "close": 22.26,
       "volume": 0
     }
   ]
