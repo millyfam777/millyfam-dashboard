@@ -2,10 +2,10 @@
   "symbol": "BOXL",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T17:42:38.640970+00:00",
+  "generated_at": "2026-12-31T17:47:07.492351+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 1049,
+  "bar_count": 1051,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -10495,7 +10495,27 @@
       "high": 1.8,
       "low": 1.75,
       "close": 1.75,
-      "volume": 25
+      "volume": 53
+    },
+    {
+      "time": "2026-12-31T12:44:00",
+      "epoch": 1798739040,
+      "time_utc": "2026-12-31T17:44:00+00:00",
+      "open": 1.75,
+      "high": 1.79,
+      "low": 1.73,
+      "close": 1.7768,
+      "volume": 56
+    },
+    {
+      "time": "2026-12-31T12:46:00",
+      "epoch": 1798739160,
+      "time_utc": "2026-12-31T17:46:00+00:00",
+      "open": 1.79,
+      "high": 1.79,
+      "low": 1.79,
+      "close": 1.79,
+      "volume": 12
     }
   ]
 }
