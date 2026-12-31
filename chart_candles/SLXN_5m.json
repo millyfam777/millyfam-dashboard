@@ -2,10 +2,10 @@
   "symbol": "SLXN",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T12:02:03.941048+00:00",
+  "generated_at": "2026-12-31T12:12:18.225018+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 275,
+  "bar_count": 277,
   "candles": [
     {
       "time": "2026-12-30T07:00:00",
@@ -2751,6 +2751,26 @@
       "time": "2026-12-31T07:00:00",
       "epoch": 1798718400,
       "time_utc": "2026-12-31T12:00:00+00:00",
+      "open": 1.38,
+      "high": 1.38,
+      "low": 1.38,
+      "close": 1.38,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T07:05:00",
+      "epoch": 1798718700,
+      "time_utc": "2026-12-31T12:05:00+00:00",
+      "open": 1.38,
+      "high": 1.38,
+      "low": 1.38,
+      "close": 1.38,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T07:10:00",
+      "epoch": 1798719000,
+      "time_utc": "2026-12-31T12:10:00+00:00",
       "open": 1.38,
       "high": 1.38,
       "low": 1.38,
