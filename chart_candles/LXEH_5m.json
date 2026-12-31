@@ -2,10 +2,10 @@
   "symbol": "LXEH",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T21:12:59.432857+00:00",
+  "generated_at": "2026-12-31T21:22:57.733962+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 507,
+  "bar_count": 509,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -5076,6 +5076,26 @@
       "low": 1.1807,
       "close": 1.1807,
       "volume": 1
+    },
+    {
+      "time": "2026-12-31T16:15:00",
+      "epoch": 1798751700,
+      "time_utc": "2026-12-31T21:15:00+00:00",
+      "open": 1.1807,
+      "high": 1.1807,
+      "low": 1.1807,
+      "close": 1.1807,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T16:20:00",
+      "epoch": 1798752000,
+      "time_utc": "2026-12-31T21:20:00+00:00",
+      "open": 1.1807,
+      "high": 1.1807,
+      "low": 1.1807,
+      "close": 1.1807,
+      "volume": 0
     }
   ]
 }
