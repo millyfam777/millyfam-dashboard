@@ -2,10 +2,10 @@
   "symbol": "CPER",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T09:12:03.831194+00:00",
+  "generated_at": "2026-12-31T09:17:06.435933+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 311,
+  "bar_count": 312,
   "candles": [
     {
       "time": "2026-12-30T00:35:00",
@@ -3111,6 +3111,16 @@
       "time": "2026-12-31T04:10:00",
       "epoch": 1798708200,
       "time_utc": "2026-12-31T09:10:00+00:00",
+      "open": 36.0,
+      "high": 36.0,
+      "low": 36.0,
+      "close": 36.0,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T04:15:00",
+      "epoch": 1798708500,
+      "time_utc": "2026-12-31T09:15:00+00:00",
       "open": 36.0,
       "high": 36.0,
       "low": 36.0,
