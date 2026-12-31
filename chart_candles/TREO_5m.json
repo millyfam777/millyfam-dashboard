@@ -2,10 +2,10 @@
   "symbol": "TREO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T13:03:28.726486+00:00",
+  "generated_at": "2026-12-31T13:13:27.708869+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 151,
+  "bar_count": 153,
   "candles": [
     {
       "time": "2026-12-30T07:55:00",
@@ -1516,6 +1516,26 @@
       "low": 3.8,
       "close": 3.8,
       "volume": 0
+    },
+    {
+      "time": "2026-12-31T08:05:00",
+      "epoch": 1798722300,
+      "time_utc": "2026-12-31T13:05:00+00:00",
+      "open": 3.8,
+      "high": 3.8,
+      "low": 3.8,
+      "close": 3.8,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T08:10:00",
+      "epoch": 1798722600,
+      "time_utc": "2026-12-31T13:10:00+00:00",
+      "open": 3.75,
+      "high": 3.75,
+      "low": 3.75,
+      "close": 3.75,
+      "volume": 1
     }
   ]
 }
