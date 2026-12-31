@@ -2,10 +2,10 @@
   "symbol": "UONE",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T12:33:07.084400+00:00",
+  "generated_at": "2026-12-31T12:38:13.544075+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 198,
+  "bar_count": 199,
   "candles": [
     {
       "time": "2026-12-30T07:00:00",
@@ -1986,6 +1986,16 @@
       "low": 1.68,
       "close": 1.68,
       "volume": 0
+    },
+    {
+      "time": "2026-12-31T07:35:00",
+      "epoch": 1798720500,
+      "time_utc": "2026-12-31T12:35:00+00:00",
+      "open": 1.47,
+      "high": 1.47,
+      "low": 1.47,
+      "close": 1.47,
+      "volume": 1
     }
   ]
 }
