@@ -2,10 +2,10 @@
   "symbol": "CVRX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T20:02:56.527223+00:00",
+  "generated_at": "2026-12-31T20:12:48.996177+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 259,
+  "bar_count": 261,
   "candles": [
     {
       "time": "2026-12-30T04:00:00",
@@ -2594,8 +2594,28 @@
       "open": 0.5382,
       "high": 0.5382,
       "low": 0.5341,
-      "close": 0.5341,
-      "volume": 6
+      "close": 0.5377,
+      "volume": 73
+    },
+    {
+      "time": "2026-12-31T15:05:00",
+      "epoch": 1798747500,
+      "time_utc": "2026-12-31T20:05:00+00:00",
+      "open": 0.5377,
+      "high": 0.5378,
+      "low": 0.5318,
+      "close": 0.533,
+      "volume": 83
+    },
+    {
+      "time": "2026-12-31T15:10:00",
+      "epoch": 1798747800,
+      "time_utc": "2026-12-31T20:10:00+00:00",
+      "open": 0.5322,
+      "high": 0.5322,
+      "low": 0.5317,
+      "close": 0.5318,
+      "volume": 13
     }
   ]
 }
