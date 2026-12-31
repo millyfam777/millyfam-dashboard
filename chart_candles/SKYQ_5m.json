@@ -2,10 +2,10 @@
   "symbol": "SKYQ",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T15:12:10.892926+00:00",
+  "generated_at": "2026-12-31T15:22:38.504560+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 435,
+  "bar_count": 437,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4352,10 +4352,30 @@
       "epoch": 1798729800,
       "time_utc": "2026-12-31T15:10:00+00:00",
       "open": 0.8235,
-      "high": 0.8236,
+      "high": 0.8299,
       "low": 0.8151,
-      "close": 0.8151,
-      "volume": 9
+      "close": 0.8299,
+      "volume": 17
+    },
+    {
+      "time": "2026-12-31T10:15:00",
+      "epoch": 1798730100,
+      "time_utc": "2026-12-31T15:15:00+00:00",
+      "open": 0.8299,
+      "high": 0.8441,
+      "low": 0.8238,
+      "close": 0.8384,
+      "volume": 469
+    },
+    {
+      "time": "2026-12-31T10:20:00",
+      "epoch": 1798730400,
+      "time_utc": "2026-12-31T15:20:00+00:00",
+      "open": 0.8327,
+      "high": 0.8327,
+      "low": 0.8327,
+      "close": 0.8327,
+      "volume": 5
     }
   ]
 }
