@@ -2,10 +2,10 @@
   "symbol": "CISO",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T00:12:11.261518+00:00",
+  "generated_at": "2026-12-31T00:22:11.225665+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 543,
+  "bar_count": 545,
   "candles": [
     {
       "time": "2026-12-28T21:00:00",
@@ -5433,9 +5433,29 @@
       "time_utc": "2026-12-31T00:10:00+00:00",
       "open": 0.14,
       "high": 0.1418,
-      "low": 0.1356,
-      "close": 0.14,
-      "volume": 1636
+      "low": 0.132,
+      "close": 0.1347,
+      "volume": 3737
+    },
+    {
+      "time": "2026-12-30T19:15:00",
+      "epoch": 1798676100,
+      "time_utc": "2026-12-31T00:15:00+00:00",
+      "open": 0.1347,
+      "high": 0.1371,
+      "low": 0.1286,
+      "close": 0.132,
+      "volume": 3998
+    },
+    {
+      "time": "2026-12-30T19:20:00",
+      "epoch": 1798676400,
+      "time_utc": "2026-12-31T00:20:00+00:00",
+      "open": 0.1309,
+      "high": 0.1318,
+      "low": 0.1288,
+      "close": 0.1288,
+      "volume": 1647
     }
   ]
 }
