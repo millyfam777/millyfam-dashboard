@@ -2,10 +2,10 @@
   "symbol": "CIGL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:32:49.209901+00:00",
+  "generated_at": "2026-12-31T16:42:34.082700+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 214,
+  "bar_count": 216,
   "candles": [
     {
       "time": "2026-12-30T09:45:00",
@@ -2146,6 +2146,26 @@
       "low": 7.1,
       "close": 7.1,
       "volume": 13
+    },
+    {
+      "time": "2026-12-31T11:35:00",
+      "epoch": 1798734900,
+      "time_utc": "2026-12-31T16:35:00+00:00",
+      "open": 7.1,
+      "high": 7.1,
+      "low": 7.1,
+      "close": 7.1,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T11:40:00",
+      "epoch": 1798735200,
+      "time_utc": "2026-12-31T16:40:00+00:00",
+      "open": 7.1,
+      "high": 7.1,
+      "low": 7.1,
+      "close": 7.1,
+      "volume": 0
     }
   ]
 }

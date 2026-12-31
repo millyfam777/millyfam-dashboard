@@ -2,10 +2,10 @@
   "symbol": "UPLT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:32:04.972188+00:00",
+  "generated_at": "2026-12-31T16:42:06.720850+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 12,
+  "bar_count": 14,
   "candles": [
     {
       "time": "2026-12-31T10:35:00",
@@ -126,6 +126,26 @@
       "low": 15.01,
       "close": 15.01,
       "volume": 0
+    },
+    {
+      "time": "2026-12-31T11:35:00",
+      "epoch": 1798734900,
+      "time_utc": "2026-12-31T16:35:00+00:00",
+      "open": 15.01,
+      "high": 15.01,
+      "low": 15.01,
+      "close": 15.01,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T11:40:00",
+      "epoch": 1798735200,
+      "time_utc": "2026-12-31T16:40:00+00:00",
+      "open": 14.82,
+      "high": 14.83,
+      "low": 14.81,
+      "close": 14.81,
+      "volume": 11
     }
   ]
 }

@@ -2,10 +2,10 @@
   "symbol": "DFLI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:33:20.688502+00:00",
+  "generated_at": "2026-12-31T16:43:12.552909+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 325,
+  "bar_count": 327,
   "candles": [
     {
       "time": "2026-12-30T07:30:00",
@@ -3252,10 +3252,30 @@
       "epoch": 1798734600,
       "time_utc": "2026-12-31T16:30:00+00:00",
       "open": 5.0501,
-      "high": 5.1,
+      "high": 5.12,
       "low": 5.0,
-      "close": 5.07,
-      "volume": 1418
+      "close": 5.0514,
+      "volume": 2272
+    },
+    {
+      "time": "2026-12-31T11:35:00",
+      "epoch": 1798734900,
+      "time_utc": "2026-12-31T16:35:00+00:00",
+      "open": 5.07,
+      "high": 5.15,
+      "low": 4.96,
+      "close": 5.0,
+      "volume": 2270
+    },
+    {
+      "time": "2026-12-31T11:40:00",
+      "epoch": 1798735200,
+      "time_utc": "2026-12-31T16:40:00+00:00",
+      "open": 5.02,
+      "high": 5.0695,
+      "low": 4.97,
+      "close": 5.0087,
+      "volume": 1068
     }
   ]
 }

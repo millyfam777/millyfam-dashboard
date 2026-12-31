@@ -2,10 +2,10 @@
   "symbol": "MSTC",
   "timeframe": "2m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:32:22.207522+00:00",
+  "generated_at": "2026-12-31T16:37:12.082142+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 56,
+  "bar_count": 58,
   "candles": [
     {
       "time": "2026-12-31T09:42:00",
@@ -565,6 +565,26 @@
       "high": 8.11,
       "low": 8.11,
       "close": 8.11,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T11:34:00",
+      "epoch": 1798734840,
+      "time_utc": "2026-12-31T16:34:00+00:00",
+      "open": 7.7,
+      "high": 7.7,
+      "low": 7.7,
+      "close": 7.7,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-31T11:36:00",
+      "epoch": 1798734960,
+      "time_utc": "2026-12-31T16:36:00+00:00",
+      "open": 7.7,
+      "high": 7.7,
+      "low": 7.7,
+      "close": 7.7,
       "volume": 0
     }
   ]
