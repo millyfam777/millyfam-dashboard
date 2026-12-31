@@ -2,10 +2,10 @@
   "symbol": "PTHS",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T22:42:27.058042+00:00",
+  "generated_at": "2026-12-31T22:52:26.643999+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 225,
+  "bar_count": 227,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -2256,6 +2256,26 @@
       "low": 9.2,
       "close": 9.2,
       "volume": 1
+    },
+    {
+      "time": "2026-12-31T17:45:00",
+      "epoch": 1798757100,
+      "time_utc": "2026-12-31T22:45:00+00:00",
+      "open": 9.2,
+      "high": 9.2,
+      "low": 9.2,
+      "close": 9.2,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T17:50:00",
+      "epoch": 1798757400,
+      "time_utc": "2026-12-31T22:50:00+00:00",
+      "open": 8.99,
+      "high": 8.99,
+      "low": 8.99,
+      "close": 8.99,
+      "volume": 8
     }
   ]
 }
