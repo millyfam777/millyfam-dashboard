@@ -2,10 +2,10 @@
   "symbol": "TONX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T20:23:28.212047+00:00",
+  "generated_at": "2026-12-31T20:33:19.898553+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 219,
+  "bar_count": 221,
   "candles": [
     {
       "time": "2026-12-30T08:40:00",
@@ -2192,10 +2192,30 @@
       "epoch": 1798748400,
       "time_utc": "2026-12-31T20:20:00+00:00",
       "open": 1.89,
-      "high": 1.9,
+      "high": 1.9099,
       "low": 1.88,
-      "close": 1.8976,
-      "volume": 417
+      "close": 1.8901,
+      "volume": 543
+    },
+    {
+      "time": "2026-12-31T15:25:00",
+      "epoch": 1798748700,
+      "time_utc": "2026-12-31T20:25:00+00:00",
+      "open": 1.895,
+      "high": 1.9,
+      "low": 1.8811,
+      "close": 1.885,
+      "volume": 236
+    },
+    {
+      "time": "2026-12-31T15:30:00",
+      "epoch": 1798749000,
+      "time_utc": "2026-12-31T20:30:00+00:00",
+      "open": 1.885,
+      "high": 1.91,
+      "low": 1.88,
+      "close": 1.895,
+      "volume": 399
     }
   ]
 }
