@@ -2,10 +2,10 @@
   "symbol": "ASSX",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T14:32:07.457113+00:00",
+  "generated_at": "2026-12-31T14:37:09.995757+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 420,
+  "bar_count": 421,
   "candles": [
     {
       "time": "2026-12-29T21:35:00",
@@ -4203,9 +4203,19 @@
       "time_utc": "2026-12-31T14:30:00+00:00",
       "open": 3.25,
       "high": 3.33,
-      "low": 3.24,
-      "close": 3.33,
-      "volume": 389
+      "low": 3.22,
+      "close": 3.22,
+      "volume": 450
+    },
+    {
+      "time": "2026-12-31T09:35:00",
+      "epoch": 1798727700,
+      "time_utc": "2026-12-31T14:35:00+00:00",
+      "open": 3.255,
+      "high": 3.285,
+      "low": 3.25,
+      "close": 3.27,
+      "volume": 65
     }
   ]
 }
