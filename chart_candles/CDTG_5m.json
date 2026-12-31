@@ -2,10 +2,10 @@
   "symbol": "CDTG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:02:22.950403+00:00",
+  "generated_at": "2026-12-31T16:12:50.830778+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 258,
+  "bar_count": 260,
   "candles": [
     {
       "time": "2026-12-30T00:05:00",
@@ -2581,10 +2581,30 @@
       "time": "2026-12-31T11:00:00",
       "epoch": 1798732800,
       "time_utc": "2026-12-31T16:00:00+00:00",
-      "open": 0.75,
-      "high": 0.75,
-      "low": 0.75,
-      "close": 0.75,
+      "open": 0.7502,
+      "high": 0.7502,
+      "low": 0.7502,
+      "close": 0.7502,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-31T11:05:00",
+      "epoch": 1798733100,
+      "time_utc": "2026-12-31T16:05:00+00:00",
+      "open": 0.7758,
+      "high": 0.7758,
+      "low": 0.7758,
+      "close": 0.7758,
+      "volume": 1
+    },
+    {
+      "time": "2026-12-31T11:10:00",
+      "epoch": 1798733400,
+      "time_utc": "2026-12-31T16:10:00+00:00",
+      "open": 0.7758,
+      "high": 0.7758,
+      "low": 0.7758,
+      "close": 0.7758,
       "volume": 0
     }
   ]
