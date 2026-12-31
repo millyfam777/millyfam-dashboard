@@ -2,10 +2,10 @@
   "symbol": "VIVK",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T23:13:53.410315+00:00",
+  "generated_at": "2026-12-31T23:23:23.410923+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 531,
+  "bar_count": 533,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -5315,7 +5315,27 @@
       "high": 1.05,
       "low": 1.03,
       "close": 1.05,
-      "volume": 196
+      "volume": 214
+    },
+    {
+      "time": "2026-12-31T18:15:00",
+      "epoch": 1798758900,
+      "time_utc": "2026-12-31T23:15:00+00:00",
+      "open": 1.04,
+      "high": 1.07,
+      "low": 1.04,
+      "close": 1.07,
+      "volume": 139
+    },
+    {
+      "time": "2026-12-31T18:20:00",
+      "epoch": 1798759200,
+      "time_utc": "2026-12-31T23:20:00+00:00",
+      "open": 1.07,
+      "high": 1.08,
+      "low": 1.05,
+      "close": 1.05,
+      "volume": 303
     }
   ]
 }

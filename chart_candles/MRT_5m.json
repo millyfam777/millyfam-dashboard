@@ -2,10 +2,10 @@
   "symbol": "MRT",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T23:13:22.394388+00:00",
+  "generated_at": "2026-12-31T23:22:52.684701+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 282,
+  "bar_count": 284,
   "candles": [
     {
       "time": "2026-12-30T05:10:00",
@@ -2825,6 +2825,26 @@
       "high": 1.84,
       "low": 1.84,
       "close": 1.84,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T18:15:00",
+      "epoch": 1798758900,
+      "time_utc": "2026-12-31T23:15:00+00:00",
+      "open": 1.84,
+      "high": 1.84,
+      "low": 1.83,
+      "close": 1.835,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-31T18:20:00",
+      "epoch": 1798759200,
+      "time_utc": "2026-12-31T23:20:00+00:00",
+      "open": 1.835,
+      "high": 1.835,
+      "low": 1.835,
+      "close": 1.835,
       "volume": 0
     }
   ]
