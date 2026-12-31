@@ -2,10 +2,10 @@
   "symbol": "BMNG",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T11:32:04.132723+00:00",
+  "generated_at": "2026-12-31T11:37:09.125579+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 366,
+  "bar_count": 367,
   "candles": [
     {
       "time": "2026-12-29T23:05:00",
@@ -3661,6 +3661,16 @@
       "time": "2026-12-31T06:30:00",
       "epoch": 1798716600,
       "time_utc": "2026-12-31T11:30:00+00:00",
+      "open": 5.42,
+      "high": 5.42,
+      "low": 5.42,
+      "close": 5.42,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T06:35:00",
+      "epoch": 1798716900,
+      "time_utc": "2026-12-31T11:35:00+00:00",
       "open": 5.42,
       "high": 5.42,
       "low": 5.42,
