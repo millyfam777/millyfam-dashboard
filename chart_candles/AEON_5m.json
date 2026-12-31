@@ -2,10 +2,10 @@
   "symbol": "AEON",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T21:32:19.865123+00:00",
+  "generated_at": "2026-12-31T21:42:19.819856+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 341,
+  "bar_count": 343,
   "candles": [
     {
       "time": "2026-12-30T04:15:00",
@@ -3415,6 +3415,26 @@
       "high": 0.192,
       "low": 0.192,
       "close": 0.192,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T16:35:00",
+      "epoch": 1798752900,
+      "time_utc": "2026-12-31T21:35:00+00:00",
+      "open": 0.1869,
+      "high": 0.1869,
+      "low": 0.1851,
+      "close": 0.1851,
+      "volume": 202
+    },
+    {
+      "time": "2026-12-31T16:40:00",
+      "epoch": 1798753200,
+      "time_utc": "2026-12-31T21:40:00+00:00",
+      "open": 0.1851,
+      "high": 0.1851,
+      "low": 0.1851,
+      "close": 0.1851,
       "volume": 0
     }
   ]
