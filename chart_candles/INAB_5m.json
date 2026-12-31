@@ -2,10 +2,10 @@
   "symbol": "INAB",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T10:23:17.674800+00:00",
+  "generated_at": "2026-12-31T10:32:43.983843+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 323,
+  "bar_count": 325,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -3236,6 +3236,26 @@
       "low": 0.1966,
       "close": 0.1966,
       "volume": 4
+    },
+    {
+      "time": "2026-12-31T05:25:00",
+      "epoch": 1798712700,
+      "time_utc": "2026-12-31T10:25:00+00:00",
+      "open": 0.1966,
+      "high": 0.1966,
+      "low": 0.1922,
+      "close": 0.1931,
+      "volume": 12
+    },
+    {
+      "time": "2026-12-31T05:30:00",
+      "epoch": 1798713000,
+      "time_utc": "2026-12-31T10:30:00+00:00",
+      "open": 0.1931,
+      "high": 0.1931,
+      "low": 0.1931,
+      "close": 0.1931,
+      "volume": 0
     }
   ]
 }
