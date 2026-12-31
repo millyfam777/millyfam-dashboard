@@ -2,10 +2,10 @@
   "symbol": "ANTD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:42:04.259513+00:00",
+  "generated_at": "2026-12-31T16:52:27.189465+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 453,
+  "bar_count": 455,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -4532,10 +4532,30 @@
       "epoch": 1798735200,
       "time_utc": "2026-12-31T16:40:00+00:00",
       "open": 4.14,
-      "high": 4.16,
+      "high": 4.17,
       "low": 4.13,
       "close": 4.15,
-      "volume": 3669
+      "volume": 13461
+    },
+    {
+      "time": "2026-12-31T11:45:00",
+      "epoch": 1798735500,
+      "time_utc": "2026-12-31T16:45:00+00:00",
+      "open": 4.15,
+      "high": 4.17,
+      "low": 4.14,
+      "close": 4.17,
+      "volume": 11256
+    },
+    {
+      "time": "2026-12-31T11:50:00",
+      "epoch": 1798735800,
+      "time_utc": "2026-12-31T16:50:00+00:00",
+      "open": 4.17,
+      "high": 4.18,
+      "low": 4.16,
+      "close": 4.16,
+      "volume": 5578
     }
   ]
 }
