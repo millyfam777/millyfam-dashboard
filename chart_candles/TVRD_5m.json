@@ -2,10 +2,10 @@
   "symbol": "TVRD",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T16:53:39.171169+00:00",
+  "generated_at": "2026-12-31T17:03:38.927320+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 360,
+  "bar_count": 362,
   "candles": [
     {
       "time": "2026-12-30T04:55:00",
@@ -3602,10 +3602,30 @@
       "epoch": 1798735800,
       "time_utc": "2026-12-31T16:50:00+00:00",
       "open": 1.27,
-      "high": 1.31,
+      "high": 1.315,
       "low": 1.27,
-      "close": 1.31,
-      "volume": 95
+      "close": 1.315,
+      "volume": 100
+    },
+    {
+      "time": "2026-12-31T11:55:00",
+      "epoch": 1798736100,
+      "time_utc": "2026-12-31T16:55:00+00:00",
+      "open": 1.325,
+      "high": 1.33,
+      "low": 1.32,
+      "close": 1.32,
+      "volume": 11
+    },
+    {
+      "time": "2026-12-31T12:00:00",
+      "epoch": 1798736400,
+      "time_utc": "2026-12-31T17:00:00+00:00",
+      "open": 1.31,
+      "high": 1.32,
+      "low": 1.31,
+      "close": 1.32,
+      "volume": 16
     }
   ]
 }
