@@ -2,10 +2,10 @@
   "symbol": "YTRA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:42:04.441223+00:00",
+  "generated_at": "2026-12-31T18:47:09.060769+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 242,
+  "bar_count": 243,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -2421,6 +2421,16 @@
       "time": "2026-12-31T13:40:00",
       "epoch": 1798742400,
       "time_utc": "2026-12-31T18:40:00+00:00",
+      "open": 1.105,
+      "high": 1.105,
+      "low": 1.105,
+      "close": 1.105,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T13:45:00",
+      "epoch": 1798742700,
+      "time_utc": "2026-12-31T18:45:00+00:00",
       "open": 1.105,
       "high": 1.105,
       "low": 1.105,

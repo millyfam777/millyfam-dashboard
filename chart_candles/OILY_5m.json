@@ -2,10 +2,10 @@
   "symbol": "OILY",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:42:12.568542+00:00",
+  "generated_at": "2026-12-31T18:52:14.392884+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 112,
+  "bar_count": 114,
   "candles": [
     {
       "time": "2026-12-30T14:20:00",
@@ -1125,6 +1125,26 @@
       "high": 47.4,
       "low": 47.4,
       "close": 47.4,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T13:45:00",
+      "epoch": 1798742700,
+      "time_utc": "2026-12-31T18:45:00+00:00",
+      "open": 46.67,
+      "high": 46.68,
+      "low": 46.67,
+      "close": 46.68,
+      "volume": 4
+    },
+    {
+      "time": "2026-12-31T13:50:00",
+      "epoch": 1798743000,
+      "time_utc": "2026-12-31T18:50:00+00:00",
+      "open": 46.68,
+      "high": 46.68,
+      "low": 46.68,
+      "close": 46.68,
       "volume": 0
     }
   ]
