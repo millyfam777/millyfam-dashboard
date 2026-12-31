@@ -2,10 +2,10 @@
   "symbol": "FCHL",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T18:22:09.649600+00:00",
+  "generated_at": "2026-12-31T18:32:21.424514+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 378,
+  "bar_count": 380,
   "candles": [
     {
       "time": "2026-12-30T04:55:00",
@@ -3782,10 +3782,30 @@
       "epoch": 1798741200,
       "time_utc": "2026-12-31T18:20:00+00:00",
       "open": 0.9345,
-      "high": 0.9369,
+      "high": 0.9425,
       "low": 0.9345,
       "close": 0.9368,
-      "volume": 41
+      "volume": 66
+    },
+    {
+      "time": "2026-12-31T13:25:00",
+      "epoch": 1798741500,
+      "time_utc": "2026-12-31T18:25:00+00:00",
+      "open": 0.9313,
+      "high": 0.9425,
+      "low": 0.9313,
+      "close": 0.9425,
+      "volume": 15
+    },
+    {
+      "time": "2026-12-31T13:30:00",
+      "epoch": 1798741800,
+      "time_utc": "2026-12-31T18:30:00+00:00",
+      "open": 0.9399,
+      "high": 0.94,
+      "low": 0.861,
+      "close": 0.9,
+      "volume": 44
     }
   ]
 }
