@@ -2,10 +2,10 @@
   "symbol": "SCOP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T10:02:43.803884+00:00",
+  "generated_at": "2026-12-31T10:12:49.622582+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 196,
+  "bar_count": 198,
   "candles": [
     {
       "time": "2026-12-30T09:30:00",
@@ -1961,6 +1961,26 @@
       "time": "2026-12-31T05:00:00",
       "epoch": 1798711200,
       "time_utc": "2026-12-31T10:00:00+00:00",
+      "open": 11.01,
+      "high": 11.01,
+      "low": 11.01,
+      "close": 11.01,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T05:05:00",
+      "epoch": 1798711500,
+      "time_utc": "2026-12-31T10:05:00+00:00",
+      "open": 11.01,
+      "high": 11.01,
+      "low": 11.01,
+      "close": 11.01,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T05:10:00",
+      "epoch": 1798711800,
+      "time_utc": "2026-12-31T10:10:00+00:00",
       "open": 11.01,
       "high": 11.01,
       "low": 11.01,
