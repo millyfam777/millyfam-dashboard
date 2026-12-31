@@ -2,10 +2,10 @@
   "symbol": "VEEA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T14:23:29.926695+00:00",
+  "generated_at": "2026-12-31T14:33:36.961574+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 392,
+  "bar_count": 394,
   "candles": [
     {
       "time": "2026-12-29T23:45:00",
@@ -3924,8 +3924,28 @@
       "open": 2.9,
       "high": 2.95,
       "low": 2.9,
-      "close": 2.93,
-      "volume": 418
+      "close": 2.9399,
+      "volume": 520
+    },
+    {
+      "time": "2026-12-31T09:25:00",
+      "epoch": 1798727100,
+      "time_utc": "2026-12-31T14:25:00+00:00",
+      "open": 2.94,
+      "high": 2.95,
+      "low": 2.87,
+      "close": 2.89,
+      "volume": 912
+    },
+    {
+      "time": "2026-12-31T09:30:00",
+      "epoch": 1798727400,
+      "time_utc": "2026-12-31T14:30:00+00:00",
+      "open": 2.91,
+      "high": 2.92,
+      "low": 2.51,
+      "close": 2.63,
+      "volume": 8271
     }
   ]
 }
