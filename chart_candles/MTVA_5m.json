@@ -2,10 +2,10 @@
   "symbol": "MTVA",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T10:42:14.872105+00:00",
+  "generated_at": "2026-12-31T10:47:10.557777+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 332,
+  "bar_count": 333,
   "candles": [
     {
       "time": "2026-12-29T21:15:00",
@@ -3321,10 +3321,20 @@
       "time": "2026-12-31T05:40:00",
       "epoch": 1798713600,
       "time_utc": "2026-12-31T10:40:00+00:00",
-      "open": 0.5689,
-      "high": 0.5689,
-      "low": 0.5689,
-      "close": 0.5689,
+      "open": 0.5505,
+      "high": 0.5505,
+      "low": 0.5505,
+      "close": 0.5505,
+      "volume": 7
+    },
+    {
+      "time": "2026-12-31T05:45:00",
+      "epoch": 1798713900,
+      "time_utc": "2026-12-31T10:45:00+00:00",
+      "open": 0.5505,
+      "high": 0.5505,
+      "low": 0.5505,
+      "close": 0.5505,
       "volume": 0
     }
   ]

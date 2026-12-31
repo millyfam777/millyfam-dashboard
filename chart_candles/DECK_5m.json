@@ -2,10 +2,10 @@
   "symbol": "DECK",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T10:42:33.414763+00:00",
+  "generated_at": "2026-12-31T10:52:24.333097+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 381,
+  "bar_count": 383,
   "candles": [
     {
       "time": "2026-12-29T21:00:00",
@@ -3811,6 +3811,26 @@
       "time": "2026-12-31T05:40:00",
       "epoch": 1798713600,
       "time_utc": "2026-12-31T10:40:00+00:00",
+      "open": 82.28,
+      "high": 82.28,
+      "low": 82.28,
+      "close": 82.28,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T05:45:00",
+      "epoch": 1798713900,
+      "time_utc": "2026-12-31T10:45:00+00:00",
+      "open": 82.28,
+      "high": 82.28,
+      "low": 82.28,
+      "close": 82.28,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T05:50:00",
+      "epoch": 1798714200,
+      "time_utc": "2026-12-31T10:50:00+00:00",
       "open": 82.28,
       "high": 82.28,
       "low": 82.28,
