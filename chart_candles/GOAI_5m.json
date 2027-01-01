@@ -2,10 +2,10 @@
   "symbol": "GOAI",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2027-01-01T00:32:03.600302+00:00",
+  "generated_at": "2027-01-01T00:42:03.627838+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 278,
+  "bar_count": 280,
   "candles": [
     {
       "time": "2026-12-30T07:00:00",
@@ -2781,6 +2781,26 @@
       "time": "2026-12-31T19:30:00",
       "epoch": 1798763400,
       "time_utc": "2027-01-01T00:30:00+00:00",
+      "open": 0.7806,
+      "high": 0.7806,
+      "low": 0.7806,
+      "close": 0.7806,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T19:35:00",
+      "epoch": 1798763700,
+      "time_utc": "2027-01-01T00:35:00+00:00",
+      "open": 0.7806,
+      "high": 0.7806,
+      "low": 0.7806,
+      "close": 0.7806,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T19:40:00",
+      "epoch": 1798764000,
+      "time_utc": "2027-01-01T00:40:00+00:00",
       "open": 0.7806,
       "high": 0.7806,
       "low": 0.7806,
