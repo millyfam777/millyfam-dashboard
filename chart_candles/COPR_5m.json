@@ -2,10 +2,10 @@
   "symbol": "COPR",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2027-01-01T00:23:27.381511+00:00",
+  "generated_at": "2027-01-01T00:33:25.717433+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 313,
+  "bar_count": 315,
   "candles": [
     {
       "time": "2026-12-30T08:55:00",
@@ -3134,8 +3134,28 @@
       "open": 1.52,
       "high": 1.53,
       "low": 1.51,
-      "close": 1.5216,
-      "volume": 62
+      "close": 1.52,
+      "volume": 190
+    },
+    {
+      "time": "2026-12-31T19:25:00",
+      "epoch": 1798763100,
+      "time_utc": "2027-01-01T00:25:00+00:00",
+      "open": 1.51,
+      "high": 1.54,
+      "low": 1.51,
+      "close": 1.5299,
+      "volume": 243
+    },
+    {
+      "time": "2026-12-31T19:30:00",
+      "epoch": 1798763400,
+      "time_utc": "2027-01-01T00:30:00+00:00",
+      "open": 1.51,
+      "high": 1.53,
+      "low": 1.51,
+      "close": 1.52,
+      "volume": 64
     }
   ]
 }
