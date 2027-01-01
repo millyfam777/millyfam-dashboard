@@ -2,10 +2,10 @@
   "symbol": "UCOP",
   "timeframe": "5m",
   "source": "IBKR",
-  "generated_at": "2026-12-31T23:52:08.270982+00:00",
+  "generated_at": "2027-01-01T00:02:05.945262+00:00",
   "clock_schema": "IBKR_EPOCH_UTC_V1",
   "request_complete": true,
-  "bar_count": 367,
+  "bar_count": 369,
   "candles": [
     {
       "time": "2026-12-30T10:30:00",
@@ -3671,6 +3671,26 @@
       "time": "2026-12-31T18:50:00",
       "epoch": 1798761000,
       "time_utc": "2026-12-31T23:50:00+00:00",
+      "open": 31.46,
+      "high": 31.46,
+      "low": 31.46,
+      "close": 31.46,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T18:55:00",
+      "epoch": 1798761300,
+      "time_utc": "2026-12-31T23:55:00+00:00",
+      "open": 31.46,
+      "high": 31.46,
+      "low": 31.46,
+      "close": 31.46,
+      "volume": 0
+    },
+    {
+      "time": "2026-12-31T19:00:00",
+      "epoch": 1798761600,
+      "time_utc": "2027-01-01T00:00:00+00:00",
       "open": 31.46,
       "high": 31.46,
       "low": 31.46,
